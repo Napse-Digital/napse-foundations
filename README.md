@@ -33,6 +33,7 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 | [design/visual-qa-checklist.md](./design/visual-qa-checklist.md) | Gate de qualidade visual, responsividade e acessibilidade. |
 | [design/mockup-rationale.md](./design/mockup-rationale.md) | Racional atualizado; mockups anteriores supersedidos. |
 | [references/agent-skills-stack.md](./references/agent-skills-stack.md) | Skills de design/frontend, motion, 3D, accessibility e QA pesquisadas em inglês. |
+| [references/landing-page-handoff.md](./references/landing-page-handoff.md) | Requisitos de implementação para o repositório landing-page. |
 | [ux/sitemap.md](./ux/sitemap.md) | Arquitetura inicial da informação. |
 | [ux/interaction-spec.md](./ux/interaction-spec.md) | Comportamento dos elementos interativos. |
 | [interfaces/background](./interfaces/background/) | Estudos de background contínuo em SVG, por viewport. |
