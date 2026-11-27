@@ -107,35 +107,35 @@
 <text x="22" y="3030" class="mh2">solução em produção.</text>
 <text x="22" y="3075" class="mBody">Etapas definidas conforme o escopo de cada projeto.</text>
 <g>
- <rect x="22" y="3270" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
- <circle cx="55" cy="3312" r="19" fill="#E7F2EC"/><text x="55" y="3317" text-anchor="middle" class="stepno">01</text>
- <text x="88" y="3317" class="mobstepname">Entendimento</text>
- <text x="42" y="3364" class="mobstepbody">Contexto, processo, regras e necessidade.</text>
- <text x="42" y="3380" class="meta">ETAPA DO PROJETO</text>
+ <rect x="22" y="3170" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3212" r="19" fill="#E7F2EC"/><text x="55" y="3217" text-anchor="middle" class="stepno">01</text>
+ <text x="88" y="3217" class="mobstepname">Entendimento</text>
+ <text x="42" y="3264" class="mobstepbody">Contexto, processo, regras e necessidade.</text>
+ <text x="42" y="3280" class="meta">ETAPA DO PROJETO</text>
 </g><g>
- <rect x="22" y="3420" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
- <circle cx="55" cy="3462" r="19" fill="#E7F2EC"/><text x="55" y="3467" text-anchor="middle" class="stepno">02</text>
- <text x="88" y="3467" class="mobstepname">Arquitetura</text>
- <text x="42" y="3514" class="mobstepbody">Abordagem técnica, componentes, limites e critérios.</text>
- <text x="42" y="3530" class="meta">ETAPA DO PROJETO</text>
+ <rect x="22" y="3320" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3362" r="19" fill="#E7F2EC"/><text x="55" y="3367" text-anchor="middle" class="stepno">02</text>
+ <text x="88" y="3367" class="mobstepname">Arquitetura</text>
+ <text x="42" y="3414" class="mobstepbody">Abordagem técnica, componentes, limites e critérios.</text>
+ <text x="42" y="3430" class="meta">ETAPA DO PROJETO</text>
 </g><g>
- <rect x="22" y="3570" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
- <circle cx="55" cy="3612" r="19" fill="#E7F2EC"/><text x="55" y="3617" text-anchor="middle" class="stepno">03</text>
- <text x="88" y="3617" class="mobstepname">Desenvolvimento</text>
- <text x="42" y="3664" class="mobstepbody">Agentes, automações, sistemas e integrações.</text>
- <text x="42" y="3680" class="meta">ETAPA DO PROJETO</text>
+ <rect x="22" y="3470" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3512" r="19" fill="#E7F2EC"/><text x="55" y="3517" text-anchor="middle" class="stepno">03</text>
+ <text x="88" y="3517" class="mobstepname">Desenvolvimento</text>
+ <text x="42" y="3564" class="mobstepbody">Agentes, automações, sistemas e integrações.</text>
+ <text x="42" y="3580" class="meta">ETAPA DO PROJETO</text>
 </g><g>
- <rect x="22" y="3720" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
- <circle cx="55" cy="3762" r="19" fill="#E7F2EC"/><text x="55" y="3767" text-anchor="middle" class="stepno">04</text>
- <text x="88" y="3767" class="mobstepname">Avaliação e implantação</text>
- <text x="42" y="3814" class="mobstepbody">Testes, validação e entrada em produção.</text>
- <text x="42" y="3830" class="meta">ETAPA DO PROJETO</text>
+ <rect x="22" y="3620" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3662" r="19" fill="#E7F2EC"/><text x="55" y="3667" text-anchor="middle" class="stepno">04</text>
+ <text x="88" y="3667" class="mobstepname">Avaliação e implantação</text>
+ <text x="42" y="3714" class="mobstepbody">Testes, validação e entrada em produção.</text>
+ <text x="42" y="3730" class="meta">ETAPA DO PROJETO</text>
 </g><g>
- <rect x="22" y="3870" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
- <circle cx="55" cy="3912" r="19" fill="#E7F2EC"/><text x="55" y="3917" text-anchor="middle" class="stepno">05</text>
- <text x="88" y="3917" class="mobstepname">Manutenção e evolução</text>
- <text x="42" y="3964" class="mobstepbody">Acompanhamento técnico quando contratado.</text>
- <text x="42" y="3980" class="meta">QUANDO CONTRATADA</text>
+ <rect x="22" y="3770" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3812" r="19" fill="#E7F2EC"/><text x="55" y="3817" text-anchor="middle" class="stepno">05</text>
+ <text x="88" y="3817" class="mobstepname">Manutenção e evolução</text>
+ <text x="42" y="3864" class="mobstepbody">Acompanhamento técnico quando contratado.</text>
+ <text x="42" y="3880" class="meta">QUANDO CONTRATADA</text>
 </g>
 <rect x="22" y="4040" width="346" height="1" fill="#DCE7E2"/>
 
