@@ -2,7 +2,7 @@
 <title id="title-tablet">Napse emerald ambient field — tablet</title>
 <desc id="desc-tablet">Continuous deep-forest atmosphere with softly illuminated organic emerald wave contours and subtle peripheral texture.</desc>
 <defs>
- <linearGradient id="base-tablet" x1="0" y1="0" x2="768" y2="1024" gradientUnits="userSpaceOnUse"><stop stop-color="#081715"/><stop offset=".52" stop-color="#0B201B"/><stop offset="1" stop-color="#081715"/></linearGradient>
+ <linearGradient id="base-tablet" x1="0" y1="0" x2="768" y2="1024" gradientUnits="userSpaceOnUse"><stop stop-color="#081715"/><stop offset=".52" stop-color="#081715"/><stop offset="1" stop-color="#081715"/></linearGradient>
  <radialGradient id="ambient-tablet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(599.04 696.32) rotate(90) scale(471.04 460.79999999999995)"><stop stop-color="#6D9E8F" stop-opacity=".50"/><stop offset=".36" stop-color="#305B4F" stop-opacity=".25"/><stop offset=".74" stop-color="#1E443A" stop-opacity=".08"/><stop offset="1" stop-color="#081715" stop-opacity="0"/></radialGradient>
  <radialGradient id="ambient-left-tablet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(153.60000000000002 860.16) rotate(90) scale(389.12 337.92)"><stop stop-color="#1E443A" stop-opacity=".32"/><stop offset="1" stop-color="#081715" stop-opacity="0"/></radialGradient>
  <linearGradient id="light-tablet" x1="0" y1="512" x2="768" y2="409.6" gradientUnits="userSpaceOnUse"><stop stop-color="#6D9E8F" stop-opacity=".52"/><stop offset=".38" stop-color="#9BC7B8" stop-opacity=".92"/><stop offset=".68" stop-color="#B2D6C9" stop-opacity=".98"/><stop offset="1" stop-color="#6D9E8F" stop-opacity=".56"/></linearGradient>
