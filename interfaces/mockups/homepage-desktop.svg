@@ -50,8 +50,8 @@
 <text x="112" y="325" class="hero-h1">Engenharia de IA para</text>
 <text x="112" y="397" class="hero-h1">transformar processos em</text>
 <text x="112" y="469" class="hero-h1" style="fill:#B2D6C9">capacidades operacionais.</text>
-<text x="114" y="527" class="body-light">Desenvolvemos agentes de IA, automações e integrações sob medida</text>
-<text x="114" y="554" class="body-light">para conectar inteligência aos processos da sua empresa — da</text>
+<text x="114" y="527" class="body-light">Desenvolvemos agentes de IA, automações e integrações</text>
+<text x="114" y="554" class="body-light">sob medida para conectar sistemas, dados e processos — da</text>
 <text x="114" y="581" class="body-light">arquitetura à implantação.</text>
 <a href="https://wa.me/5518991657817" target="_blank"><rect x="112" y="625" width="246" height="58" rx="12" fill="url(#mint)"/>
 <text x="235" y="661" font-size="13" font-weight="700" fill="#09231A" text-anchor="middle">Conversar sobre meu projeto</text></a>
@@ -71,9 +71,10 @@
 <text x="120" y="1005" class="section-h2">Não basta adicionar IA.</text>
 <text x="120" y="1058" class="section-h2">É preciso fazê-la funcionar</text>
 <text x="120" y="1111" class="section-h2">no contexto da operação.</text>
-<text x="120" y="1172" class="body">Uma solução só gera valor quando entende o processo,</text>
-<text x="120" y="1200" class="body">se integra aos sistemas existentes e respeita as regras</text>
-<text x="120" y="1228" class="body">do negócio.</text>
+<text x="120" y="1172" class="body">Um agente precisa considerar o processo,</text>
+<text x="120" y="1200" class="body">acessar as informações certas e respeitar</text>
+<text x="120" y="1228" class="body">permissões, regras e exceções.</text>
+<text x="120" y="1256" class="body">Cada projeto começa pelo contexto da empresa.</text>
 <text x="120" y="1300" font-size="13" font-weight="600" fill="#305B4F">PROCESSO + SISTEMAS + DADOS + REGRAS</text>
 <path d="M120 1322h420" stroke="#9BC7B8" stroke-width="2"/>
 <g>
@@ -226,11 +227,11 @@
 <path d="M-80 4700 C220 4520 380 4860 710 4650 S1200 4520 1520 4700" fill="none" stroke="#9BC7B8" stroke-opacity=".12" stroke-width="3"/>
 <path d="M-80 4760 C220 4580 380 4920 710 4710 S1200 4580 1520 4760" fill="none" stroke="#9BC7B8" stroke-opacity=".08" stroke-width="3"/>
 <text x="120" y="4170" class="eyebrow-light">CONSTRUÍDO PARA EVOLUIR</text>
-<text x="120" y="4250" class="section-h2-light">Cada solução pode abrir</text>
-<text x="120" y="4305" class="section-h2-light">caminho para a próxima.</text>
-<text x="120" y="4370" class="body-light">A engenharia identifica componentes, integrações</text>
-<text x="120" y="4398" class="body-light">e padrões que podem ser reutilizados quando há</text>
-<text x="120" y="4426" class="body-light">repetição real e viabilidade técnica.</text>
+<text x="120" y="4250" class="section-h2-light">Cada projeto pode revelar</text>
+<text x="120" y="4305" class="section-h2-light">componentes para o próximo.</text>
+<text x="120" y="4370" class="body-light">A engenharia identifica padrões, integrações</text>
+<text x="120" y="4398" class="body-light">e componentes reutilizáveis quando há repetição</text>
+<text x="120" y="4426" class="body-light">real e viabilidade técnica.</text>
 <text x="120" y="4520" font-size="13" font-weight="600" fill="#B2D6C9">REUTILIZAÇÃO NÃO É UM PRESSUPOSTO.</text>
 <text x="120" y="4550" font-size="13" fill="#D4E3DC">É uma oportunidade construída a partir de projetos reais.</text>
 <g>
