@@ -159,7 +159,7 @@ checksums = [f"{sha256(source)}  {source_map[source]}" for source in (HERO, LOGO
 
 manifest_lines = ["# Generated asset manifest", "", "Original PNG masters are preserved in the parent assets/ directory.", ""]
 for item in sorted(OUT.iterdir()):
-    if item.is_file():
+    if item.is_file() and item.suffix.lower() in {".webp", ".png", ".jpg", ".jpeg"}:
         with Image.open(item) as image:
             dimensions = f"{image.width}x{image.height}"
         manifest_lines.append(f"- `{item.name}` — {dimensions}, {item.stat().st_size:,} bytes, SHA-256 `{sha256(item)}`")
