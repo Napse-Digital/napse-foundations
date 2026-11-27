@@ -1,102 +1,111 @@
-# Inventário de ativos de marca — Napse
+# Inventário de ativos — Napse
 
-> **Escopo:** materiais visuais recebidos para orientar a presença digital institucional.  
-> **Status:** inventário inicial; a seleção dos arquivos finais de produção será feita durante a preparação dos assets.
+> **Escopo:** materiais de marca e referências visuais recebidos para o projeto institucional.  
+> **Status:** inventário dos materiais disponíveis nesta etapa.
 
 ## 1. Objetivo
 
-Registrar os ativos visuais disponibilizados para o projeto, identificar sua função e preservar a distinção entre arquivos de marca, elementos gráficos, peças de referência e itens reconstruídos no design kit.
+Registrar os arquivos recebidos, sua finalidade e as regras básicas de utilização. Este documento diferencia ativos visuais que devem compor a homepage, arquivos de marca fornecidos e referências de layout.
 
-Este inventário não substitui o manual de identidade. Ele serve como registro de origem e ponto de partida para organizar os arquivos utilizados no projeto.
+## 2. Ativos de marca fornecidos
 
-## 2. Ativos fornecidos
+### 2.1. Logotipo Napse
 
-### 2.1. Logotipo e assinatura
-
-| Arquivo recebido | Formato e dimensões | Características observadas | Uso indicado |
+| Arquivo recebido | Formato / dimensões | Descrição | Utilização |
 |---|---|---|---|
-| `image(7).png` | PNG, 2048 × 682, RGBA com transparência | Lockup horizontal com símbolo verde, wordmark “napse” branco e assinatura “DIGITAL SOLUTIONS”. | Versão preferencial entre os arquivos recebidos para aplicação sobre fundos escuros, sujeita à validação de resolução e acabamento. |
-| `c3515b6b-178b-4956-8c9c-cc7bce3b9399.png` | PNG, 2048 × 682, RGBA sem transparência efetiva | Lockup horizontal visualmente semelhante, com fundo preto opaco. | Referência visual; não utilizar diretamente sobre fundos variáveis sem tratamento do fundo. |
+| `image(7).png` | PNG, 2048 × 682, RGBA | Lockup horizontal com símbolo verde, wordmark “napse” branco e assinatura “DIGITAL SOLUTIONS”, exportado com transparência. | Versão principal entre os materiais recebidos para fundos escuros. |
+| `c3515b6b-178b-4956-8c9c-cc7bce3b9399.png` | PNG, 2048 × 682 | Lockup horizontal visualmente equivalente, em composição com fundo preto. | Referência/alternativa para fundos escuros; não usar sobre fundos variáveis sem recorte adequado. |
 
-**Observação:** os arquivos são exports raster. Não foi identificado, entre os materiais recebidos, um arquivo vetorial oficial do lockup completo. O SVG do símbolo presente no design kit é explicitamente descrito pelo próprio pacote como reconstrução provisória.
+O logotipo fornecido deve ser utilizado na homepage. Não substituir sua assinatura, proporção ou desenho pelo símbolo reconstruído que acompanha o Design Kit v1.
 
-### 2.2. Elementos visuais
+Ainda não foi recebido um arquivo vetorial oficial do lockup completo. Os PNGs fornecidos são os arquivos de referência válidos para esta etapa.
 
-| Arquivo recebido | Formato e dimensões | Função |
-|---|---|---|
-| `Ondas futurísticas em tons de verde.png` | PNG, 1672 × 941 | Background abstrato escuro com ondas luminosas esmeralda/menta, padrões geométricos e textura pontilhada. |
-| `image(6).png` | PNG, 1024 × 1536, RGBA com transparência parcial | Personagem 3D humanoide com crânio translúcido, cérebro luminoso e jaqueta técnica branca com marca Napse. |
-| `cbdcf4a1-d76c-4e60-9e99-3812c25da6fe.png` | PNG, 1672 × 941 | Referência horizontal do hero/site, mostrando composição, escala do personagem e relação entre texto e imagem. |
-| `2c4622ec-7401-4770-8a15-e9fbd2e2a92f.png` | PNG, 941 × 1672 | Referência vertical da homepage completa, do header ao footer. |
+## 3. Ativos visuais principais
 
-As duas últimas imagens são referências de interface e composição. Não devem ser tratadas como assets finais nem como fonte definitiva de textos, funcionalidades, provas sociais ou ofertas.
+### 3.1. Personagem 3D — ativo obrigatório do hero
 
-### 2.3. Design kit
+| Arquivo recebido | Formato / dimensões | Descrição | Utilização |
+|---|---|---|---|
+| `image(6).png` | PNG, 1024 × 1536, RGBA | Personagem humanoide com crânio translúcido, cérebro luminoso esmeralda/menta, estrutura mecânica e jaqueta técnica branca com marca Napse. | **Deve ser utilizado como elemento visual principal do hero da homepage.** |
 
-Arquivo recebido: `napse-design-kit-v1.zip`.
+O personagem não é uma sugestão opcional nem um placeholder. É o elemento visual protagonista definido para o hero. Seu recorte, escala, posicionamento e tratamento responsivo deverão ser definidos nos wireframes e mockups, preservando sua aparência.
 
-Conteúdo identificado:
+### 3.2. Background de ondas
 
-| Arquivo no ZIP | Função |
-|---|---|
-| `README.md` | Descrição, direção visual e limitações declaradas pelo pacote. |
-| `tokens.json` | Paleta, tipografia, espaçamento, raios, sombras e motion tokens. |
-| `design-system.css` | Variáveis CSS e estilos básicos de componentes. |
-| `tailwind.config.js` | Extensão de tema para Tailwind CSS. |
-| `index.html` | Prévia navegável do design kit. |
-| `assets/napse-mark.svg` | Símbolo de três lóbulos reconstruído; provisório. |
-| `assets/napse-ai-entity.png` | Personagem 3D em raster. |
+| Arquivo recebido | Formato / dimensões | Descrição | Utilização |
+|---|---|---|---|
+| `Ondas futurísticas em tons de verde.png` | PNG, 1672 × 941 | Fundo escuro com ondas luminosas em verdes, iluminação menta e padrões geométricos discretos. | Background principal do hero e possível recurso de transição/painéis escuros. |
 
-O próprio README do pacote informa que as cores são aproximações reconstruídas a partir da referência e que o SVG do símbolo é provisório. Esses avisos devem acompanhar o kit enquanto não houver confirmação por documentação oficial da marca.
+As cores, gradientes e atmosfera deste asset devem ser mantidos. Crop e posição poderão ser adaptados por breakpoint.
 
-## 3. Hierarquia de uso dos materiais
+## 4. Referências de interface
 
-1. **Arquivos de marca fornecidos:** referência prioritária para o uso do nome, símbolo e assinatura.
-2. **Background e personagem fornecidos:** ativos visuais de campanha/site que devem ser aplicados com direção de arte consistente.
-3. **Design kit v1:** base prática de tokens e componentes, ainda sujeita a validação.
-4. **Screenshots e prompt de landing page:** referências de composição, hierarquia e possibilidades; não são especificações finais de conteúdo ou produto.
+| Arquivo recebido | Formato / dimensões | Descrição | Tratamento |
+|---|---|---|---|
+| `cbdcf4a1-d76c-4e60-9e99-3812c25da6fe.png` | PNG, 1672 × 941 | Screenshot de referência do hero e header. | Referência de composição e hierarquia, não de copy definitiva. |
+| `2c4622ec-7401-4770-8a15-e9fbd2e2a92f.png` | PNG, 941 × 1672 | Screenshot vertical de uma homepage completa. | Referência de ritmo, seções e organização geral. |
 
-## 4. Cuidados de uso
+Esses screenshots não são fontes definitivas de informações comerciais. Textos, métricas, logos, depoimentos, preços e estados de integração presentes neles devem ser revisados ou removidos conforme os documentos de conteúdo.
 
-- Não redesenhar ou distorcer o símbolo para caber em layouts.
-- Não alterar proporções do lockup.
-- Não aplicar a versão raster com fundo preto em superfícies claras.
-- Não presumir que o SVG provisório seja o vetor oficial.
-- Não usar logos de terceiros, indicadores de conexão ou marcas de integração como prova de integrações já realizadas.
-- Não reutilizar métricas, depoimentos, avaliações ou logos de clientes presentes na referência.
-- Não transformar a ilustração 3D em mascote recorrente por padrão; seu uso deverá ser deliberado e contextual.
-- Preservar versões originais e trabalhar com cópias otimizadas para produção.
+## 5. Design Kit v1 recebido
 
-## 5. Organização recomendada dos arquivos finais
+Arquivo: `napse-design-kit-v1.zip`.
 
-Quando os assets forem adicionados ao repositório, padronizar nomes e separar originais de exports otimizados. Estrutura sugerida:
+Conteúdo:
+- `README.md`;
+- `index.html`;
+- `tokens.json`;
+- `design-system.css`;
+- `tailwind.config.js`;
+- `assets/napse-mark.svg`;
+- `assets/napse-ai-entity.png`.
+
+O kit fornece tokens cromáticos, tipografia, espaçamentos, raios, sombras, motion, estilos de componentes e uma prévia visual.
+
+### Tratamento do conteúdo do kit
+
+- **Cores:** preservar os valores fornecidos.
+- **Tipografia:** preservar Manrope para títulos e Inter para corpo/interface.
+- **Espaçamento, raios, sombras e motion:** manter como base do sistema de design.
+- **CSS e Tailwind:** manter e organizar como arquivos de referência.
+- **Personagem 3D:** preservar e utilizar no hero.
+- **SVG `napse-mark.svg`:** reconstrução provisória; arquivar como referência do kit, mas não usar como logotipo oficial da Napse.
+
+## 6. Hierarquia de fontes visuais
+
+1. Logotipo e elementos de marca fornecidos pelo responsável do projeto.
+2. Personagem 3D e background de ondas fornecidos: ativos que devem compor a direção visual da homepage.
+3. Design Kit v1: referência de tokens e componentes a preservar.
+4. Screenshots e prompt original: referências de composição e conteúdo a reprocessar.
+
+## 7. Cuidados de uso
+
+- Não distorcer o lockup.
+- Não substituir a logo fornecida pelo SVG provisório.
+- Não alterar os valores de cor do kit sem decisão explícita.
+- Não substituir o personagem por um robô genérico.
+- Não omitir o personagem do hero.
+- Não usar métricas, logos de clientes, depoimentos ou avaliações fictícias presentes nas referências.
+- Não apresentar integrações como conectadas sem confirmação.
+- Preservar os originais e produzir cópias otimizadas para uso digital.
+
+## 8. Organização dos ativos
+
+Estrutura recomendada para o conjunto de materiais:
 
 ```text
-brand/
-└── assets/
-    ├── logo/
-    │   ├── napse-lockup-light.png
-    │   ├── napse-symbol.svg
-    │   └── source/
-    ├── backgrounds/
-    │   ├── emerald-waves-source.png
-    │   └── optimized/
-    ├── 3d/
-    │   ├── napse-ai-entity-source.png
-    │   └── optimized/
-    └── references/
-        ├── homepage-hero-reference.png
-        └── homepage-fullpage-reference.png
+assets/
+├── logo/
+│   ├── napse-lockup-transparent.png
+│   └── napse-lockup-dark-background.png
+├── backgrounds/
+│   └── emerald-waves.png
+├── 3d/
+│   └── napse-ai-entity.png
+└── references/
+    ├── homepage-hero-reference.png
+    └── homepage-fullpage-reference.png
 ```
 
-A estrutura acima é uma recomendação de organização. Os arquivos binários originais ainda devem ser adicionados ao repositório em uma etapa de gestão de assets; este documento registra os materiais recebidos e analisados nesta conversa.
-
-## 6. Próxima utilização
-
-Este inventário alimenta:
-
-- `visual-identity.md`: princípios e elementos reconhecidos da identidade;
-- `art-direction.md`: regras de aplicação visual na homepage;
-- `design/design.md`: tradução da identidade em interface;
-- `content/homepage-content.md`: relação entre composição visual e hierarquia de conteúdo.
+O inventário registra os arquivos recebidos. Os binários originais deverão ser incluídos junto dos documentos de design no repositório quando a transferência de arquivos binários estiver disponível.
 
