@@ -33,7 +33,8 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 
 - [Inventário de ativos](./brand/asset-inventory.md) — logotipo, personagem, background e screenshots recebidos.
 - [Catálogo de assets](./assets/README.md) — ativos e suas funções.
-- [Checksums das fontes](./assets/SOURCE-CHECKSUMS.sha256.txt) — hashes dos arquivos binários originais recebidos.
+- [Manifesto de ativos](./assets/ASSET-MANIFEST.md) — caminhos, tamanhos e identificadores GitHub dos seis PNGs presentes.
+- [Checksums das fontes](./assets/SOURCE-CHECKSUMS.sha256.txt) — hashes SHA-256 calculados no recebimento original.
 - [Design Kit v1 — fonte organizada](./design-kit/v1-source/README.md) — arquivos textuais extraídos e preservados.
 - [README original do Design Kit](./design-kit/v1-source/README.original.md) — arquivo-fonte original.
 - [Prompt visual original](./references/homepage-visual-prompt-original.md) — cópia arquivada do prompt original.
@@ -59,50 +60,21 @@ napse-foundations/
 ├── seo-strategy.md
 ├── assets/
 │   ├── README.md
-│   └── SOURCE-CHECKSUMS.sha256.txt
+│   ├── ASSET-MANIFEST.md
+│   ├── SOURCE-CHECKSUMS.sha256.txt
+│   ├── image(6).png
+│   ├── image(7).png
+│   ├── c3515b6b-178b-4956-8c9c-cc7bce3b9399.png
+│   ├── Ondas futurísticas em tons de verde.png
+│   ├── cbdcf4a1-d76c-4e60-9e99-3812c25da6fe.png
+│   └── 2c4622ec-7401-4770-8a15-e9fbd2e2a92f.png
 ├── brand/
-│   ├── asset-inventory.md
-│   ├── visual-identity.md
-│   ├── art-direction.md
-│   └── moodboard.md
 ├── content/
-│   ├── content-architecture.md
-│   ├── homepage-content.md
-│   ├── metadata.md
-│   ├── seo-keyword-map.md
-│   ├── voice-and-tone.md
-│   └── claims-register.md
 ├── design/
-│   ├── design.md
-│   ├── ui-kit.md
-│   ├── design-tokens.json
-│   ├── design-system.css
-│   ├── tailwind.config.js
-│   ├── motion-guidelines.md
-│   └── responsive-guidelines.md
 ├── design-kit/
-│   └── v1-source/
-│       ├── README.md
-│       ├── README.original.md
-│       ├── index.html
-│       ├── tokens.json
-│       ├── design-system.css
-│       ├── tailwind.config.js
-│       └── assets/
 ├── references/
-│   ├── homepage-visual-prompt-original.md
-│   ├── homepage-prompt-adapted.md
-│   └── source-materials.md
 ├── interfaces/
-│   └── wireframes/
-│       ├── README.md
-│       ├── homepage-desktop.svg
-│       └── homepage-mobile.svg
 └── ux/
-    ├── sitemap.md
-    ├── interaction-spec.md
-    └── wireframes/
-        └── homepage-structure.md
 ```
 
 ## Estado do trabalho
@@ -115,13 +87,13 @@ napse-foundations/
 - [x] Moodboard documental.
 - [x] Design Foundations, UI Kit e tokens.
 - [x] Arquivos textuais do Design Kit v1 extraídos e preservados.
+- [x] Seis ativos PNG adicionados e verificados no GitHub.
 - [x] Prompt original arquivado e prompt criativo adaptado.
 - [x] Sitemap, interação e wireframe estrutural textual.
 - [x] Wireframes estruturais desktop e mobile em SVG.
 - [x] Diretrizes de responsividade e motion.
-- [x] Checksums dos arquivos binários recebidos.
-- [ ] Transferência dos PNGs para o diretório de assets.
 - [ ] Pesquisa de palavras-chave com dados de ferramenta.
+- [ ] Revisão visual dos wireframes com os PNGs originais.
 - [ ] Mockups de alta fidelidade desktop e mobile.
 - [ ] Refinamento final do Design System e estados dos componentes.
 - [ ] Revisão final de conteúdo, SEO e consistência visual.
