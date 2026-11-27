@@ -216,29 +216,39 @@ A successful SVG export is not browser verification. A file existing in GitHub i
 
 ## 8. MCP Market / Tieline connection
 
-The requested command is:
+The exact command requested for the local Codex CLI is:
 
 ```bash
 codex mcp add mcpmarket --url 'https://run.tieline.tools/mcp'
 ```
 
-Important distinction: MCP Market is the discovery directory; the endpoint in the command is Tieline's MCP service. The local Codex name “mcpmarket” is just the identifier for this server entry. Tieline describes its service as one MCP connection for discovering and loading connected tools, skills and knowledge, and says users can add their own skills.
+**Name vs provider:** `mcpmarket` is the local name you chose for the Codex server entry. The endpoint `run.tieline.tools/mcp` is Tieline's hosted MCP service, not a standalone MCP Market server. Tieline describes itself as a searchable capability layer that indexes connected tools, skills and knowledge, retrieves relevant capabilities for tasks, and loads only the selected items into an agent's context. It also documents that users can add their own skills and sync/version them across agents.
 
-The command was **not executed successfully in this environment**: the available shell returned “codex: command not found”. A public GET request to the MCP endpoint returned HTTP 401, so its tools and authentication requirements could not be inspected here. No connection is claimed.
+The command is valid Codex CLI syntax for registering a streamable HTTP MCP server. Codex stores the entry in `~/.codex/config.toml` by default; CLI and IDE extension can share that configuration.
 
-Run the command in the local Codex CLI environment. Then verify the saved entry with:
+### Verification
+
+After executing the command in the local Codex environment:
 
 ```bash
 codex mcp list
+codex mcp get mcpmarket --json
 ```
 
-If the server advertises OAuth and Codex reports that authentication is required, use:
+If Codex reports that the server requires OAuth and the endpoint supports it:
 
 ```bash
 codex mcp login mcpmarket
 ```
 
-Do not store secrets or tokens in this repository.
+A plain HTTP GET to the MCP endpoint returned HTTP 401 in this research environment. This is not enough to determine the full MCP handshake or the exact authentication flow, and no connection is claimed.
+
+**Execution status:** the command could not be run here because this environment has no `codex` executable (`codex: command not found`). Do not store credentials or access tokens in this repository.
+
+Official references:
+- [Tieline — product and capability model](https://www.tieline.tools/)
+- [Codex CLI — command line reference](https://learn.chatgpt.com/docs/cli/reference)
+- [OpenAI — MCP configuration for Codex](https://learn.chatgpt.com/docs/extend/mcp)
 
 ## 9. Research notes and source references
 
