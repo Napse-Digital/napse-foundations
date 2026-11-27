@@ -1,7 +1,7 @@
 # Sitemap — Napse
 
 > **Escopo:** arquitetura de informação da presença institucional.  
-> **Status:** proposta inicial para orientar a homepage e a navegação.
+ > **Status:** sitemap de uma página consolidado; novas rotas dependem de conteúdo e finalidade próprios.
 
 ## 1. Estrutura inicial
 
@@ -30,7 +30,7 @@ A navegação poderá usar âncoras para:
 - FAQ
 - Contato
 
-O CTA principal encaminha para a área de contato definida no fluxo comercial.
+O CTA principal encaminha diretamente para o WhatsApp confirmado: https://wa.me/5518991657817.
 
 ## 3. Páginas não incluídas nesta versão
 
