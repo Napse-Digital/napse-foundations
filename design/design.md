@@ -1,205 +1,116 @@
 # Design Foundations — Napse
 
-> **Escopo:** sistema visual e padrões de interface da presença digital institucional.  
-> **Status:** versão inicial baseada nos materiais fornecidos e no Design Kit v1.  
-> **Referências:** [Fundamentos de identidade visual](../brand/visual-identity.md) · [Direção de arte](../brand/art-direction.md) · [Inventário de ativos](../brand/asset-inventory.md).
+> **Status:** consolidated design-system specification.  
+> **Normative source:** [Creative Engineering Spec](./creative-engineering-spec.md).  
+> **Supporting documents:** [Background Continuity](./background-continuity-system.md) · [UI Kit](./ui-kit.md) · [Button Color Matrix](./button-color-matrix.md) · [Responsive Guidelines](./responsive-guidelines.md) · [Motion Guidelines](./motion-guidelines.md) · [Visual QA](./visual-qa-checklist.md).
 
-## 1. Objetivo
+## 1. Purpose and scope
 
-Traduzir a identidade visual da Napse em regras reutilizáveis para a experiência digital: composição, cor, tipografia, espaçamento, superfícies, componentes, estados e comportamento responsivo.
+Translate Napse's identity into consistent rules for brand surfaces, page composition, typography, color, spacing, interface patterns, motion and responsive layouts. This is a design specification, not the homepage implementation or product architecture.
 
-Este documento é uma especificação de design. Não contém código da página nem especificações funcionais da plataforma.
+All subsequent mockups and handoffs must follow the Creative Engineering Spec. Earlier mockups are historical and are not approved visual references.
 
-## 2. Princípios
+## 2. Visual thesis
 
-1. **Clareza antes do efeito:** hierarquia e legibilidade têm prioridade sobre ornamentação.
-2. **Contraste entre ambientes:** fundos escuros criam impacto e profundidade; superfícies claras sustentam leitura e compreensão.
-3. **Tecnologia com controle:** elementos visuais sugerem engenharia, inteligência e conexão sem recorrer a clichês genéricos.
-4. **Componentes consistentes:** botões, cards, badges, ícones e superfícies seguem padrões comuns.
-5. **Motion com propósito:** animações orientam ou enriquecem a experiência, sem prejudicar leitura, acessibilidade ou desempenho.
-6. **Responsividade desde a composição:** o layout não é apenas uma redução da versão desktop.
-7. **Reutilização:** padrões de interface devem ser organizados de maneira consistente.
+**Inteligência em movimento, construída com precisão.**
 
-## 3. Paleta cromática
+Premium editorial technology: cinematic green atmosphere, organic wave geometry, exact typography, deliberate hierarchy and restrained interaction. The result should be sensual and intelligent without generic AI decoration or disconnected visual gimmicks.
 
-Os valores cromáticos do Design Kit v1 serão preservados como base do sistema visual, conforme orientação do responsável pelo projeto.
+The logo, humanoid character and emerald waves must have a clear visual relationship:
+- the official lockup establishes the brand;
+- the supplied 3D character gives the hero its identity;
+- the wave field creates one shared environment for the full page;
+- typography, diagrams and motion connect this environment to Napse's engineering offer.
 
-| Token | Valor | Papel |
+## 3. One continuous visual field
+
+The entire homepage shares one continuous global background from header through footer. Section wrappers are transparent by default. The field must never restart at section boundaries, expose blank strips, end at the hero, or reveal accidental white gaps.
+
+The source wave image is preserved as a visual source, not stretched, tiled or reused as independent section backgrounds. Its language must be extended into a continuous SVG composition. A single global Three.js/GLSL scene is optional only when SVG/CSS cannot deliver the desired quality; a static equivalent is mandatory.
+
+See [Background Continuity System](./background-continuity-system.md) for the full regeneration pipeline.
+
+## 4. Color system
+
+The values from Design Kit v1 are immutable.
+
+| Token | Value | Semantic role |
 |---|---|---|
-| Deep Forest | `#081715` | Fundo escuro principal |
-| Dark Emerald | `#1E443A` | Superfícies e painéis escuros |
-| Forest | `#305B4F` | Verde intermediário |
-| Muted Green | `#556A65` | Elementos secundários |
-| Sage | `#6D9E8F` | Tom intermediário |
-| Mint | `#9BC7B8` | Realces |
-| Pale Mint | `#B2D6C9` | Destaques suaves |
-| Accent | `#348C6F` | Ações e estados ativos |
-| Canvas | `#F0F4F2` | Fundo claro |
-| Surface | `#FFFFFF` | Cards e superfícies |
-| Ink | `#10201C` | Texto principal |
-| Body | `#53615C` | Corpo de texto |
-| Muted | `#7C8984` | Texto auxiliar |
-| Line | `#DCE7E2` | Bordas e divisores |
+| Deep Forest | #081715 | Global dark field |
+| Dark Emerald | #1E443A | Elevated dark surfaces |
+| Forest | #305B4F | Structure and text on light surfaces |
+| Muted Green | #556A65 | Supporting text on light surfaces |
+| Sage | #6D9E8F | Ambient transitions |
+| Mint | #9BC7B8 | Highlight and hover |
+| Pale Mint | #B2D6C9 | Primary action on dark |
+| Accent | #348C6F | Graphic accents and states |
+| Canvas | #F0F4F2 | Controlled light surface |
+| White | #FFFFFF | Restrained pure surface |
+| Ink | #10201C | Primary text on light |
+| Body | #53615C | Body text on light |
+| Muted | #7C8984 | Non-essential metadata only after contrast check |
+| Line | #DCE7E2 | Dividers on light surfaces |
 
-A paleta deverá ser aplicada integralmente e de forma consistente. A prioridade de uso é preservar a linguagem verde-esmeralda/menta, o ambiente escuro do hero e o contraste com as áreas claras.
+Do not add competing hues or use every token in every component. Assign semantic roles and keep the palette restrained. No purple, violet, pink or electric blue.
 
-## 4. Tipografia
+## 5. Typography
 
-| Papel | Família | Uso |
+| Role | Family | Weights |
 |---|---|---|
-| Display | Manrope | Títulos, headings e mensagens de impacto |
-| Interface/body | Inter | Parágrafos, navegação, dados e elementos de interface |
+| Display / headings | Manrope | 700–800 |
+| Body / UI | Inter | 400–600 |
 
-Diretrizes:
-- headings com pesos semibold/bold e tracking levemente negativo;
-- títulos de impacto com entrelinha compacta;
-- corpo regular e legível;
-- labels curtas em caixa alta e tracking ampliado;
-- evitar caixa alta em parágrafos e blocos longos.
+Use compact, deliberate line-height for headings and generous body leading. Do not shrink copy to fit components. Apply the responsive sizes in [Creative Engineering Spec](./creative-engineering-spec.md).
 
-## 5. Escala e geometria
+## 6. Grid, spacing and geometry
 
-O kit adota uma escala de espaçamento baseada em incrementos de 4 px: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80 e 96 px.
+Use a consistent grid across header, headings, content, diagrams and footer:
+- 12 columns for desktop;
+- 8 columns for tablet;
+- 4 columns for mobile.
 
-Raios:
-- small: 8 px;
-- medium: 12 px;
-- large: 18 px;
-- extra large: 24 px;
-- pill: 999 px.
+Preserve the 4px spacing scale from Design Kit v1. Use 12px as the standard control radius; larger radii are reserved for major surfaces. Do not accumulate section padding, wrapper margin and card padding without checking the total visual rhythm.
 
-Sombras:
-- sombra de card: `0 12px 36px rgba(16, 48, 39, .07)`;
-- sombra flutuante: `0 20px 60px rgba(7, 31, 24, .16)`.
+Exact viewport container widths, margins, gutters and section spacing are in the canonical spec.
 
-As sombras devem ser discretas. Evitar elevação visual exagerada.
+## 7. Surface and component strategy
 
-## 6. Ambientes e composição
+The page is not a stack of cards. Prefer editorial columns, typography, timelines, diagrams and unboxed groupings. Use a card only when it provides a real grouping, comparison or interaction affordance. No nested cards by default.
 
-### Hero escuro
+Dark panels and light surfaces are selective accents, not replacements for the continuous field. Their edges must transition coherently into the global background.
 
-- Deep Forest como base;
-- gradientes atmosféricos em verdes e menta;
-- ondas luminosas como elemento de fundo;
-- conteúdo textual em uma coluna de leitura clara;
-- personagem 3D Napse como elemento visual principal;
-- CTA primário em menta;
-- navegação limpa e discreta.
+## 8. Hero asset rules
 
-### Áreas claras
+The supplied character is a raster asset, not an editable 3D model. It must remain the hero protagonist. Preserve its skull, luminous brain, face, white jacket and Napse mark. Never distort its aspect ratio or reconstruct it with a generic illustration.
 
-- fundo Canvas e superfícies brancas;
-- contraste alto entre headings, corpo e fundo;
-- cards e diagramas com bordas sutis;
-- ritmo de leitura confortável;
-- uso pontual de grafismos e reflexos verdes.
+Use the original horizontal lockup without rebuilding the wordmark or substituting the provisional mark. Wave imagery must blend with the character and the global field.
 
-### Painéis escuros
+## 9. Buttons and interaction states
 
-Reservar para blocos que mereçam destaque visual e tenham função narrativa, como arquitetura, integração, processo ou capacidades técnicas. Não alternar superfícies sem propósito.
+Button color depends on the surface:
+- on Deep Forest/Dark Emerald: solid Pale Mint fill with Ink text;
+- on Canvas/White: solid Deep Forest fill with White text;
+- secondary actions are transparent with contextual high-contrast labels and border;
+- tertiary actions are text links.
 
-## 7. Personagem 3D do hero
+No white button on white, mint on pale mint, or redundant multi-stop button gradient. See [Button Color Matrix](./button-color-matrix.md).
 
-O personagem 3D fornecido **deve ser utilizado na landing page**, como elemento principal de composição do hero.
+All interactive elements must define default, hover, focus-visible, active, disabled and relevant loading/error/success states. Focus must remain visible; no action may depend only on hover.
 
-Características que devem ser preservadas:
-- busto humanoide;
-- crânio translúcido;
-- cérebro luminoso em tons verde-menta/esmeralda;
-- elementos mecânicos no rosto e pescoço;
-- jaqueta técnica branca;
-- símbolo/assinatura Napse presentes na roupa.
+## 10. Responsive design
 
-Diretrizes de composição:
-- posicionamento prioritário no lado direito do hero em desktop;
-- preservar rosto, cérebro e jaqueta no recorte;
-- evitar sobrepor o personagem ao texto ou aos CTAs;
-- definir crop e escala específicos para mobile;
-- garantir que a mensagem continue legível sobre o background;
-- preparar alternativa estática otimizada para dispositivos com menor capacidade.
+Design for 1440 × 900, 1024 × 768, 768 × 1024 and 390 × 844. Tablet is its own composition, not a squeezed desktop. Hero, character, grid, diagrams and background must each reframe intentionally. Full details are in [Responsive Guidelines](./responsive-guidelines.md).
 
-O arquivo atualmente fornecido é uma imagem raster. Não deve ser tratado como modelo 3D editável. Blender ou Three.js só serão necessários se houver produção adicional ou movimento interativo com benefício concreto.
+## 11. Motion
 
-## 8. Background e grafismos
+Use motion for continuity, depth and feedback, not decoration. A single global atmospheric layer may animate subtly. Prefer SVG/CSS; use one shared Three.js scene only when necessary. Keep a static fallback, respect reduced motion and release GPU resources. See [Motion Guidelines](./motion-guidelines.md).
 
-O background de ondas verdes fornecido é um ativo visual central e deve ser aproveitado no hero, com possibilidade de uso em transições e painéis escuros.
+## 12. Accessibility and verification
 
-Padrões hexagonais, pontilhados e formas orgânicas podem funcionar como textura secundária:
-- baixa opacidade;
-- poucos pontos de aplicação;
-- escala ampla;
-- sem competir com texto ou imagem.
+Target WCAG 2.2 AA. Validate contrast over the actual rendered background, not only isolated token pairs. Provide keyboard access, semantic labels, visible focus, 44px minimum touch targets, reduced-motion support and readable zoom.
 
-Evitar neon excessivo, glow indiscriminado e ruído visual.
+No visual is considered approved until the full page is captured and checked across all four target viewports and section transitions. The [Visual QA Checklist](./visual-qa-checklist.md) is a release blocker.
 
-## 9. Componentes
+## 13. Token governance
 
-O Design Kit v1 fornece padrões iniciais para:
-- botão primário;
-- botão secundário em fundo escuro;
-- botão secundário em fundo claro;
-- card claro;
-- card escuro;
-- eyebrow/badge;
-- icon tile;
-- indicador de status.
-
-O inventário, variantes e orientações estão em [ui-kit.md](./ui-kit.md).
-
-## 10. Estados e acessibilidade
-
-Componentes interativos precisam prever estados padrão, hover, focus-visible, active, disabled e, quando necessário, loading, erro e sucesso.
-
-Requisitos:
-- navegação por teclado;
-- foco visível;
-- contraste suficiente;
-- alvos de interação adequados para toque;
-- rótulos acessíveis para ícones funcionais;
-- não depender exclusivamente de cor para comunicar status;
-- não depender exclusivamente de hover;
-- respeitar `prefers-reduced-motion`.
-
-## 11. Responsividade
-
-A direção visual deverá ser especificada para desktop, tablet e mobile.
-
-Pontos de atenção:
-- hero deve priorizar mensagem e CTA antes de elementos visuais secundários em telas estreitas;
-- o personagem deve ter composição própria para mobile;
-- diagramas devem adaptar-se a uma composição vertical;
-- cards devem reorganizar sem perder hierarquia;
-- navegação deve ter padrão mobile;
-- backgrounds devem preservar contraste em cada recorte.
-
-As medidas finais de grid, largura de conteúdo e breakpoints serão definidas nos wireframes e mockups.
-
-## 12. Motion
-
-O kit contém três durações de referência: 140 ms, 220 ms e 420 ms. A animação deve ser sutil, com função clara e comportamento compatível com movimento reduzido.
-
-Não animar todos os elementos. A atmosfera do hero pode receber movimento controlado, desde que o resultado não prejudique performance nem compreensão.
-
-## 13. Arquivos técnicos de referência
-
-- [Design tokens](./design-tokens.json)
-- [CSS do Design Kit v1](./design-system.css)
-- [Tailwind config do Design Kit v1](./tailwind.config.js)
-- [Pacote-fonte do Design Kit v1](../design-kit/v1-source/README.md)
-
-Os tokens devem ser mantidos consistentes entre JSON e CSS. Alterações devem ser documentadas, não feitas de forma isolada.
-
-## 14. Contraste
-
-A paleta do Design Kit v1 deve ser preservada, mas cada token precisa ser aplicado de acordo com sua função e contraste. Consultar a [auditoria de contraste](./contrast-audit.md): texto normal em superfícies claras utiliza Ink/Body; labels e links pequenos utilizam Forest; metadados pequenos utilizam Muted Green; Accent permanece prioritariamente em elementos gráficos e estados.
-
-## 15. Critério de conclusão
-
-O sistema de design estará pronto para mockups de alta fidelidade quando:
-- paleta e tipografia estiverem refletidas nos tokens;
-- grid, escala e espaçamentos estiverem definidos;
-- componentes usados nos wireframes estiverem especificados;
-- estados e responsividade estiverem cobertos;
-- personagem e background tiverem composições definidas;
-- a direção estiver coerente com a identidade e com o conteúdo aprovado.
-
+Keep JSON primitive tokens unchanged. Semantic aliases may be added, but must point to existing brand values. Do not edit CSS or Tailwind token mappings in isolation. Any change must be mirrored and validated across all token sources.
