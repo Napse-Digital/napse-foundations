@@ -35,11 +35,11 @@
 
 <!-- HERO -->
 <rect width="1440" height="810" fill="#081715"/>
-<image href="https://raw.githubusercontent.com/Napse-Digital/napse-foundations/main/assets/Ondas%20futur%C3%ADsticas%20em%20tons%20de%20verde.png" x="0" y="0" width="1440" height="810" preserveAspectRatio="xMidYMid slice" opacity=".76"/>
+<image href="https://github.com/Napse-Digital/napse-foundations/blob/main/assets/Ondas%20futur%C3%ADsticas%20em%20tons%20de%20verde.png?raw=true" x="0" y="0" width="1440" height="810" preserveAspectRatio="xMidYMid slice" opacity=".76"/>
 <rect width="1440" height="810" fill="url(#heroShade)"/>
 <ellipse cx="1110" cy="480" rx="460" ry="420" fill="url(#glow)" opacity=".28"/>
 <rect x="0" y="0" width="1440" height="104" fill="#081715" fill-opacity=".55"/>
-<image href="https://raw.githubusercontent.com/Napse-Digital/napse-foundations/main/assets/image%287%29.png" x="112" y="23" width="174" height="58" preserveAspectRatio="xMidYMid meet"/>
+<image href="https://github.com/Napse-Digital/napse-foundations/blob/main/assets/image%287%29.png?raw=true" x="112" y="23" width="174" height="58" preserveAspectRatio="xMidYMid meet"/>
 <g fill="#D7E5DF" font-size="12" font-weight="600">
  <text x="575" y="61">Capacidades</text><text x="704" y="61">Como trabalhamos</text><text x="872" y="61">Engenharia</text><text x="1000" y="61">FAQ</text>
 </g>
@@ -62,7 +62,7 @@
  <circle cx="294" cy="731" r="4" fill="#9BC7B8"/><text x="307" y="735">Integração à operação</text>
  <circle cx="492" cy="731" r="4" fill="#9BC7B8"/><text x="505" y="735">Engenharia para evoluir</text>
 </g>
-<image href="https://raw.githubusercontent.com/Napse-Digital/napse-foundations/main/assets/image%286%29.png" x="820" y="92" width="548" height="720" preserveAspectRatio="xMidYMax meet" style="filter:drop-shadow(0 26px 44px rgba(0,0,0,.42))"/>
+<image href="https://github.com/Napse-Digital/napse-foundations/blob/main/assets/image%286%29.png?raw=true" x="820" y="92" width="548" height="720" preserveAspectRatio="xMidYMax meet" style="filter:drop-shadow(0 26px 44px rgba(0,0,0,.42))"/>
 <path d="M0 790 C260 770 420 825 690 794 S1130 766 1440 803 L1440 810 L0 810Z" fill="#F0F4F2"/>
 
 <!-- OPERATIONAL CONTEXT -->
@@ -330,7 +330,7 @@
 <a href="https://wa.me/5518991657817" target="_blank"><rect x="1000" y="6520" width="305" height="62" rx="13" fill="url(#mint)"/>
 <text x="1152" y="6558" text-anchor="middle" font-size="13" font-weight="700" fill="#09231A">Conversar sobre meu projeto</text></a>
 <rect x="0" y="6750" width="1440" height="290" fill="#081715"/>
-<image href="https://raw.githubusercontent.com/Napse-Digital/napse-foundations/main/assets/image%287%29.png" x="120" y="6790" width="160" height="54" preserveAspectRatio="xMidYMid meet"/>
+<image href="https://github.com/Napse-Digital/napse-foundations/blob/main/assets/image%287%29.png?raw=true" x="120" y="6790" width="160" height="54" preserveAspectRatio="xMidYMid meet"/>
 <text x="120" y="6875" font-size="12" fill="#B7C9C0">Engenharia de IA, agentes inteligentes e soluções para</text>
 <text x="120" y="6898" font-size="12" fill="#B7C9C0">ampliar a capacidade operacional de empresas.</text>
 <text x="680" y="6825" class="footerlabel">EXPLORAR</text>
