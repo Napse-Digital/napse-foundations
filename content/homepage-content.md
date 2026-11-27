@@ -1,59 +1,30 @@
 # Conteúdo da homepage — Napse
 
-> **Escopo:** estrutura e primeira redação de conteúdo para a homepage.  
-> **Status:** rascunho estratégico; não é copy final aprovada.  
-> **Base:** briefing, estratégia de SEO, prompt visual recebido e ativos de marca.  
-> **Documento relacionado:** [Arquitetura de conteúdo](./content-architecture.md).
+> **Escopo:** copy proposta para a homepage institucional.  
+> **Versão:** 2.0 — reestruturada para os mockups de alta fidelidade.  
+> **Status:** proposta editorial para validação; não deve ser tratada como copy final aprovada.  
+> **Base:** briefing, posicionamento, arquitetura de conteúdo, SEO e registro de claims.
 
 ## 1. Princípios editoriais
 
-O conteúdo deve:
-- explicar engenharia de IA em linguagem empresarial;
-- associar agentes e automação a processos e capacidades operacionais;
-- mostrar que a Napse desenvolve e implanta soluções, em vez de apenas indicar ferramentas;
-- preservar a autonomia do cliente sobre o negócio;
-- explicar a responsabilidade técnica da Napse;
-- comunicar reutilização e evolução como princípios de engenharia, não como catálogo pronto;
-- evitar claims que não possam ser comprovados.
+A página deve comunicar engenharia e implantação, não uma plataforma pronta ou um catálogo de agentes. A mensagem deve partir das necessidades empresariais e explicar onde agentes, automações e integrações entram no trabalho.
 
-### Expressões a priorizar
-
-- engenharia de IA;
-- desenvolvimento de agentes de IA;
-- agentes de IA para empresas;
-- automação inteligente;
-- integração de sistemas;
-- capacidades operacionais;
-- desenvolvimento e implantação;
-- soluções sob medida;
-- componentes reutilizáveis.
-
-### Expressões a evitar sem contexto ou comprovação
-
-- “autonomia total”;
-- “operação 100% autônoma”;
-- “sem erros”;
-- “resultados garantidos”;
-- “conectado” para integrações ainda não validadas;
-- “plataforma própria” como produto já disponível;
-- “agentes prontos” se não houver catálogo comercial;
-- métricas de precisão, economia, produtividade ou disponibilidade sem evidência.
-
----
+- Usar linguagem clara para decisores técnicos e não técnicos.
+- Começar pelo problema e pela capacidade construída, não por nomes de ferramentas.
+- Diferenciar a operação empresarial do cliente da responsabilidade técnica da Napse.
+- Apresentar reutilização como método e possibilidade, não como produto já disponível.
+- Não prometer resultados quantitativos, autonomia total, ausência de erros ou operação contínua sem evidência.
+- Não usar clientes, depoimentos, métricas, avaliações, certificações ou integrações ativas sem comprovação e autorização.
 
 ## 2. Header
 
-### Navegação proposta
+**Navegação:** Capacidades · Como trabalhamos · Engenharia · FAQ
 
-- Capacidades
-- Como trabalhamos
-- Engenharia
-- FAQ
+**CTA:** Conversar sobre meu projeto
 
-**CTA:** Conversar sobre meu projeto  
 **Destino:** https://wa.me/5518991657817
 
-Usar âncoras para seções reais da página. Não manter “Casos”, “Preços” ou “Recursos” no menu enquanto não houver páginas ou conteúdo correspondente.
+Os itens de navegação devem levar a âncoras existentes na homepage. O CTA abre o WhatsApp em nova aba/janela.
 
 ---
 
@@ -67,43 +38,41 @@ Usar âncoras para seções reais da página. Não manter “Casos”, “Preço
 
 **Texto de apoio:**
 
-Desenvolvemos agentes de IA, automações e integrações sob medida para conectar inteligência aos processos da sua empresa — da arquitetura à implantação.
+Desenvolvemos agentes de IA, automações e integrações sob medida para conectar sistemas, dados e processos — da arquitetura à implantação.
 
 **CTA primário:** Conversar sobre meu projeto  
 **Destino:** https://wa.me/5518991657817
 
 **CTA secundário:** Conhecer nossas capacidades
 
-**Microbenefícios:**
-- Soluções integradas à sua operação
+**Pontos de apoio:**
 - Engenharia sob medida
+- Integração ao contexto da operação
 - Arquitetura preparada para evoluir
 
-### Direção visual
-
-Usar o personagem 3D fornecido como elemento principal do hero, com o background de ondas como atmosfera. O conteúdo deve permanecer legível e ter prioridade sobre a imagem em todos os breakpoints.
+**Direção visual:** utilizar obrigatoriamente o personagem 3D fornecido como protagonista do hero, com o background de ondas verdes como atmosfera. No desktop, personagem à direita e copy à esquerda. No mobile, texto e CTAs aparecem antes da imagem.
 
 ---
 
 ## 4. Contexto operacional
 
-**Eyebrow:** CAPACIDADE OPERACIONAL
+**Eyebrow:** CONTEXTO OPERACIONAL
 
 **Título:**
 
-## Não basta adicionar IA. É preciso fazê-la funcionar no contexto da sua operação.
+## Não basta adicionar IA. É preciso fazê-la funcionar no contexto da operação.
 
 **Texto:**
 
-Uma solução só gera valor quando entende o processo, se integra aos sistemas existentes e respeita as regras do negócio. A Napse transforma necessidades operacionais em soluções de engenharia que podem ser implantadas, utilizadas e evoluídas.
+Um agente precisa considerar o processo, acessar as informações certas, respeitar permissões e saber como agir diante de regras e exceções. Por isso, cada projeto começa pelo contexto da empresa — não pela escolha de uma ferramenta isolada.
 
-**Pontos de apoio:**
-- Processos que dependem de tarefas repetitivas.
-- Informações distribuídas entre ferramentas e sistemas.
-- Fluxos que exigem integração e coordenação.
-- Necessidades específicas que ferramentas genéricas não atendem.
+**Exemplos de necessidades:**
+- Tarefas recorrentes que ainda dependem de execução manual.
+- Informações distribuídas entre sistemas e canais diferentes.
+- Fluxos que exigem integração entre ferramentas.
+- Processos com regras, exceções e decisões específicas.
 
-Esses pontos são exemplos de contextos possíveis, não uma afirmação de que a Napse já oferece produtos específicos para cada um.
+Esses itens ilustram contextos que podem exigir engenharia; não são promessas de solução já padronizada.
 
 ---
 
@@ -113,29 +82,29 @@ Esses pontos são exemplos de contextos possíveis, não uma afirmação de que 
 
 **Título:**
 
-## Tecnologia construída para as necessidades reais da sua empresa.
+## Tecnologia construída para a necessidade real da sua empresa.
 
-**Texto:**
+**Introdução:**
 
-Cada operação tem processos, sistemas e regras próprias. Desenvolvemos a arquitetura necessária para conectar agentes, automações e software ao contexto em que precisam funcionar.
+Cada operação tem processos, ferramentas e regras próprias. A Napse projeta e desenvolve os componentes necessários para conectar inteligência ao contexto em que ela precisa funcionar.
 
-### Capacidade 01 — Agentes inteligentes
+### 01 — Agentes inteligentes
 
-Agentes de IA projetados para executar tarefas e participar de fluxos de trabalho com contexto, ferramentas e limites definidos.
+Agentes projetados para executar tarefas delimitadas, consultar contexto e acionar ferramentas conforme as regras e permissões definidas para o projeto.
 
-### Capacidade 02 — Automação de processos
+### 02 — Automação de processos
 
-Automação de etapas operacionais e tarefas recorrentes, conectando regras de negócio, sistemas e ações.
+Fluxos que conectam etapas, regras e ações recorrentes, reduzindo trabalho manual quando existe viabilidade técnica e operacional.
 
-### Capacidade 03 — Integrações e workflows
+### 03 — Integrações e workflows
 
-Conectamos aplicações, dados e serviços para estruturar fluxos de trabalho integrados, de acordo com os requisitos de cada projeto.
+Conexões entre aplicações, APIs, bases de dados e canais, conforme a documentação, os acessos e as condições técnicas disponíveis.
 
-### Capacidade 04 — Sistemas sob medida
+### 04 — Sistemas sob medida
 
-Desenvolvemos componentes e sistemas específicos quando a necessidade exige uma solução além das ferramentas existentes.
+Desenvolvimento de software e componentes específicos quando as ferramentas existentes não atendem às necessidades do processo.
 
-**Nota editorial:** estas são categorias de capacidade de engenharia, não nomes de produtos prontos ou ofertas com escopo, prazo e preço já definidos.
+**Nota editorial:** estas são categorias de capacidade de engenharia, não nomes de produtos prontos ou de um catálogo fechado.
 
 ---
 
@@ -149,35 +118,35 @@ Desenvolvemos componentes e sistemas específicos quando a necessidade exige uma
 
 **Introdução:**
 
-Cada projeto começa pela compreensão do problema e termina com uma solução implantada, testada e documentada, dentro do escopo acordado.
+O trabalho parte da compreensão do problema e avança por decisões de arquitetura, desenvolvimento, integração, testes e implantação, dentro do escopo acordado.
 
-### Etapa 01 — Entendimento
+### 01 — Entendimento
 
-Compreendemos o contexto, o processo, as regras e a necessidade apresentada pela empresa.
+Compreendemos o processo, o contexto, as regras, as pessoas envolvidas e a necessidade apresentada pela empresa.
 
-### Etapa 02 — Arquitetura
+### 02 — Arquitetura
 
-Definimos a abordagem técnica, os componentes, as integrações, os limites e os critérios de avaliação.
+Definimos a abordagem técnica, os componentes necessários, as integrações possíveis, os limites e os critérios de avaliação.
 
-### Etapa 03 — Desenvolvimento e integração
+### 03 — Desenvolvimento e integração
 
-Construímos os agentes, automações e sistemas necessários e conectamos a solução ao ambiente do cliente.
+Construímos os agentes, automações, componentes e sistemas previstos no projeto e os conectamos ao ambiente do cliente.
 
-### Etapa 04 — Avaliação e implantação
+### 04 — Avaliação e implantação
 
-Testamos o comportamento, validamos os requisitos e preparamos a entrada em produção.
+Testamos os requisitos acordados, avaliamos o comportamento da solução e preparamos sua entrada em produção.
 
-### Etapa 05 — Manutenção e evolução
+### 05 — Manutenção e evolução
 
-Quando contratada, a Napse acompanha a parte técnica, corrige problemas e evolui a solução conforme as necessidades acordadas.
+Quando contratada, a Napse acompanha a parte técnica, corrige problemas e evolui a solução conforme as necessidades e condições acordadas.
 
-**Nota:** o processo comercial começa com uma conversa inicial gratuita. Uma análise técnica aprofundada poderá ser proposta separadamente quando a demanda exigir.
+**Nota comercial:** o primeiro passo é uma conversa gratuita. Uma investigação ou diagnóstico técnico mais aprofundado poderá ter escopo e condições próprios.
 
 ---
 
 ## 7. Integração e arquitetura
 
-**Eyebrow:** ENGENHARIA INTEGRADA
+**Eyebrow:** INTEGRAÇÃO E ARQUITETURA
 
 **Título:**
 
@@ -185,39 +154,37 @@ Quando contratada, a Napse acompanha a parte técnica, corrige problemas e evolu
 
 **Texto:**
 
-As soluções são desenhadas considerando os sistemas, dados, ferramentas e regras que fazem parte da operação do cliente. A arquitetura de integração é definida conforme os requisitos e as possibilidades técnicas de cada projeto.
+Uma solução precisa conviver com os sistemas, dados, ferramentas e regras que a empresa já utiliza. A arquitetura de integração é definida conforme os requisitos do projeto e a viabilidade técnica de cada ambiente.
 
 **Pontos de apoio:**
-- Integração com sistemas existentes quando houver meios técnicos e autorização.
+- Integrações avaliadas conforme interfaces, documentação, permissões e acessos.
 - Fluxos definidos para troca de dados e execução de tarefas.
-- Limites, permissões e regras de negócio considerados na arquitetura.
-- Testes e observabilidade compatíveis com o escopo contratado.
+- Regras de negócio e limites considerados na arquitetura.
+- Testes adequados aos requisitos e ao escopo contratado.
 
-### Direção visual
-
-O diagrama de integrações do prompt pode ser reaproveitado como linguagem visual. No entanto, não deve exibir marcas de fornecedores, status “Conectado” ou integrações nativas antes que cada conexão esteja implementada e validada. Uma visualização conceitual pode usar categorias genéricas como “CRM”, “ERP”, “Mensageria” e “Dados”, identificadas como exemplos de ambientes que podem ser integrados.
+**Direção visual:** utilizar um diagrama conceitual com categorias genéricas como CRM, ERP, Mensageria e Dados. Identificar claramente que são exemplos de ambientes possíveis. Não usar logos de fornecedores nem status “Conectado” sem integração implementada e validada.
 
 ---
 
-## 8. Arquitetura preparada para evoluir
+## 8. Evolução e reutilização
 
 **Eyebrow:** CONSTRUÍDO PARA EVOLUIR
 
 **Título:**
 
-## Cada solução pode abrir caminho para a próxima.
+## Cada projeto pode revelar componentes para o próximo.
 
 **Texto:**
 
-A Napse estrutura seu processo de engenharia para identificar componentes, integrações e padrões que possam ser reutilizados. Quando uma necessidade se repete, partes da solução podem evoluir para módulos e capacidades configuráveis, reduzindo a necessidade de reconstruir tudo do zero.
+A Napse organiza sua engenharia para identificar padrões, integrações e componentes que possam ser reutilizados. Quando uma necessidade se repete e existe viabilidade técnica, partes da solução podem evoluir para ativos internos, reduzindo a necessidade de reconstruir tudo do zero em projetos futuros.
 
 **Pontos de apoio:**
 - Componentes organizados e documentados.
-- Padrões de integração e arquitetura.
-- Testes e critérios de qualidade.
-- Evolução técnica a partir de necessidades reais.
+- Padrões de arquitetura e integração.
+- Workflows, módulos e testes reutilizáveis.
+- Evolução orientada por necessidades reais.
 
-Esta seção deve comunicar uma abordagem de engenharia. Não deve afirmar que existe uma plataforma multiagente ou um catálogo de produtos configuráveis disponível, a menos que isso se torne realidade antes da publicação.
+**Nota editorial:** a reutilização é uma possibilidade construída a partir de projetos; não deve ser apresentada como catálogo ou plataforma disponível.
 
 ---
 
@@ -231,23 +198,55 @@ Esta seção deve comunicar uma abordagem de engenharia. Não deve afirmar que e
 
 **Texto:**
 
-A solução é construída para se integrar à operação da sua empresa. Sua equipe mantém o contexto, as decisões e a condução do processo. A Napse responde pela engenharia e pode oferecer manutenção e gestão técnica contínua, conforme a necessidade e o escopo contratado.
-
-**Duas colunas:**
+Sua equipe mantém o contexto, as decisões e a responsabilidade pela operação empresarial. A Napse responde pela engenharia da solução — do desenvolvimento à implantação — e pode assumir manutenção e evolução técnica quando contratadas.
 
 **Sua empresa**
-- Define as regras e prioridades do negócio.
+- Define regras, prioridades e decisões do negócio.
 - Mantém a responsabilidade pela operação empresarial.
 - Utiliza e administra a solução conforme o modelo acordado.
 
 **Napse**
-- Projeta e desenvolve a solução.
-- Realiza integrações e implantação.
-- Oferece manutenção e evolução técnica quando contratadas.
+- Investiga, projeta e desenvolve a solução.
+- Realiza integrações, testes e implantação.
+- Mantém e evolui tecnicamente quando contratado.
 
 ---
 
-## 10. CTA final
+## 10. FAQ
+
+As respostas são propostas editoriais e devem ser confirmadas com a política comercial antes da publicação.
+
+### O que a Napse desenvolve?
+
+A Napse desenvolve agentes de IA, automações, integrações, workflows e sistemas sob medida para necessidades operacionais de empresas.
+
+### A Napse trabalha com soluções personalizadas?
+
+Sim. O projeto parte do contexto, dos processos e dos sistemas da empresa para definir a solução adequada à necessidade apresentada.
+
+### É possível integrar sistemas que já utilizamos?
+
+A possibilidade é avaliada durante o entendimento e a arquitetura do projeto. A viabilidade depende das interfaces disponíveis, permissões, documentação e condições técnicas dos sistemas envolvidos.
+
+### Quem opera a solução depois da implantação?
+
+A empresa permanece responsável pela operação do negócio. A Napse responde pela parte técnica da solução e pode oferecer manutenção e evolução conforme o contrato.
+
+### A Napse oferece suporte e manutenção?
+
+A manutenção e a evolução técnica podem ser contratadas conforme a solução, os requisitos e o nível de acompanhamento necessário.
+
+### Como começa um projeto?
+
+O primeiro passo é uma conversa gratuita para compreender a necessidade. Quando a demanda exigir investigação mais aprofundada, poderá ser proposto um diagnóstico técnico com escopo e condições próprios.
+
+### A Napse oferece uma plataforma de agentes pronta?
+
+A oferta atual é baseada em engenharia e implantação de soluções. Não estamos apresentando um catálogo fechado ou uma plataforma multiagente como produto já disponível. Componentes ou soluções recorrentes poderão evoluir no futuro, conforme repetibilidade e validação.
+
+---
+
+## 11. CTA final
 
 **Título:**
 
@@ -257,53 +256,18 @@ A solução é construída para se integrar à operação da sua empresa. Sua eq
 
 Conte o que sua operação precisa. Vamos entender o contexto e conversar sobre as possibilidades de engenharia.
 
-**CTA:** Conversar sobre meu projeto
+**CTA:** Conversar sobre meu projeto  
+**Destino:** https://wa.me/5518991657817
 
 **Texto auxiliar:** A primeira conversa é gratuita. Quando for necessária uma análise técnica aprofundada, o escopo e as condições serão apresentados separadamente.
 
 ---
 
-## 11. FAQ
-
-As respostas abaixo são rascunhos iniciais e devem ser revisadas com a especificação comercial e técnica antes da publicação.
-
-### O que a Napse desenvolve?
-
-A Napse desenvolve agentes de IA, automações, integrações, workflows e sistemas sob medida para atender necessidades operacionais de empresas.
-
-### A Napse trabalha com soluções personalizadas?
-
-Sim. O trabalho começa pela compreensão da necessidade e pela definição da solução adequada ao contexto e aos sistemas da empresa.
-
-### É possível integrar a solução aos sistemas que já utilizamos?
-
-A integração é avaliada durante o entendimento e a arquitetura do projeto. A viabilidade depende das interfaces, permissões, documentação e condições técnicas dos sistemas envolvidos.
-
-### Quem opera a solução depois da implantação?
-
-O cliente permanece responsável pela operação do negócio. A Napse responde pela parte técnica da solução e pode oferecer manutenção e gestão técnica contínua conforme o contrato.
-
-### A Napse oferece suporte e manutenção?
-
-A manutenção e a evolução técnica podem ser contratadas conforme a solução, os requisitos e o nível de acompanhamento necessário.
-
-### Como começa um projeto?
-
-O primeiro passo é uma conversa gratuita para compreender a necessidade. Quando a demanda exige investigação mais detalhada, poderá ser proposto um diagnóstico técnico aprofundado, com escopo e condições próprios.
-
-### A Napse já oferece uma plataforma de agentes pronta?
-
-A oferta inicial é baseada em engenharia e implantação. Soluções recorrentes poderão evoluir para produtos configuráveis e, no longo prazo, integrar uma plataforma própria. A comunicação deve refletir o estágio real de disponibilidade no momento da publicação.
-
----
-
 ## 12. Footer
 
-A estrutura do footer deve conter somente destinos reais.
+**Marca:** lockup horizontal oficial Napse.
 
-**Marca:** lockup Napse.
-
-**Descrição proposta:**
+**Descrição:**
 
 Engenharia de IA, agentes inteligentes e soluções para ampliar a capacidade operacional de empresas.
 
@@ -311,39 +275,31 @@ Engenharia de IA, agentes inteligentes e soluções para ampliar a capacidade op
 - Capacidades
 - Como trabalhamos
 - Engenharia
-- Contato
-- Privacidade (quando a página estiver publicada)
-- Termos (quando a página estiver publicada)
+- FAQ
+- Contato — WhatsApp
 
-Não incluir Blog, Webinars, Documentação, API, Carreiras, Parceiros ou Casos enquanto essas páginas ou recursos não estiverem disponíveis.
+Não incluir Blog, Webinars, Documentação, API, Carreiras, Parceiros, Casos ou páginas institucionais que ainda não tenham conteúdo real publicado.
 
 ---
 
-## 13. Elementos removidos do prompt de referência
+## 13. Elementos excluídos das referências
 
-Os seguintes itens não devem ser reaproveitados como conteúdo real:
+| Elemento | Decisão |
+|---|---|
+| Logos de empresas apresentadas como clientes | Remover; não há autorizações ou evidências fornecidas. |
+| Métricas como +98%, -70%, +3.5x ou 24/7 | Remover; não foram comprovadas. |
+| Depoimentos, estrelas e notas | Remover; não há prova social fornecida. |
+| Status “Conectado” em integrações | Remover; nenhuma conexão específica foi confirmada. |
+| Plataforma própria ou catálogo pronto | Não apresentar como produto disponível. |
+| Promessas de autonomia total ou ausência de erros | Não utilizar. |
+| “Agendar demonstração” | Substituir por conversa inicial gratuita via WhatsApp. |
+| Menu Casos e Preços | Não utilizar enquanto não houver conteúdo e modelo comercial definidos. |
 
-| Elemento da referência | Decisão | Motivo |
-|---|---|---|
-| “Agendar demonstração” | Substituir por CTA de conversa/projeto | A jornada definida começa por conversa gratuita, não demonstração de produto pronto. |
-| Logos de empresas que confiam | Remover | Não há clientes ou autorizações informados. |
-| “+98%”, “-70%”, “+3.5x”, “24/7” | Remover | Métricas não comprovadas. |
-| “Operação inteligente contínua” | Reformular | Pode sugerir operação integral assumida pela Napse. |
-| Cards de agentes prontos por área | Reformular como capacidades | Ainda não há catálogo definido. |
-| Status “Conectado” em apps | Remover ou tornar conceitual | Não há integrações específicas confirmadas. |
-| “Plataforma inteligente” | Substituir por arquitetura preparada para evoluir | A plataforma é uma ambição futura. |
-| Depoimentos e nota 4,9/5 | Remover | Não há prova social fornecida. |
-| Menu “Casos” e “Preços” | Não usar por enquanto | Conteúdo e modelo comercial ainda não definidos. |
-| “Agentes executam e otimizam para você” | Reformular | Não representa com precisão a divisão de responsabilidades. |
+## 14. Pendências de validação
 
-## 14. Pendências antes da aprovação da copy
-
-- [x] Confirmar canal e destino do CTA: WhatsApp — https://wa.me/5518991657817.
-- Definir se haverá formulário ou contato direto.
-- Confirmar nomenclatura final das capacidades.
-- Revisar a seção de integração conforme as tecnologias que a Napse efetivamente poderá oferecer.
-- Revisar FAQ com a política comercial de diagnóstico, manutenção e suporte.
-- Ajustar o conteúdo aos wireframes e à extensão real de cada seção.
-- Validar title, meta description, H1 e headings com a pesquisa de palavras-chave.
-- Revisar a copy final antes da implementação.
-
+- [x] Canal e destino do CTA principal: WhatsApp — https://wa.me/5518991657817.
+- [ ] Confirmar se haverá formulário complementar ou somente contato direto.
+- [ ] Confirmar nomenclatura final das capacidades.
+- [ ] Revisar o escopo comercial de diagnóstico, manutenção e suporte.
+- [ ] Validar title, meta description, H1 e headings com pesquisa de palavras-chave.
+- [ ] Revisar a copy com o responsável antes da publicação.
