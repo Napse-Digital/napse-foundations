@@ -91,7 +91,7 @@
  <text x="730" y="1230" class="meta">03 / INFORMAÇÃO</text><text x="730" y="1264" class="cardtitle">Dados sem contexto</text>
  <text x="1030" y="1230" class="meta">04 / DECISÃO</text><text x="1030" y="1264" class="cardtitle">Regras e exceções</text>
 </g>
-<text x="700" y="1370" font-size="12" fill="#7C8984">Exemplos de contextos que podem exigir uma solução de engenharia.</text>
+<text x="700" y="1370" font-size="12" fill="#556A65">Exemplos de contextos que podem exigir uma solução de engenharia.</text>
 
 <!-- CAPABILITIES -->
 <rect x="0" y="1480" width="1440" height="830" fill="#FFFFFF"/>
@@ -132,7 +132,7 @@
   <text x="1033" y="2010" class="cardbody"><tspan x="1033">Componentes e software específicos quando</tspan><tspan x="1033" dy="23">as ferramentas existentes não atendem</tspan><tspan x="1033" dy="23">à necessidade.</tspan><tspan x="1033" dy="23"></tspan></text>
   <path d="M1033 2110h218" stroke="#DCE7E2"/><text x="1033" y="2130" class="linksmall">ENGENHARIA SOB MEDIDA <tspan fill="#348C6F">↗</tspan></text>
 </g>
-<text x="120" y="2220" font-size="12" fill="#7C8984">A solução é definida pelo problema — não por um catálogo fechado de produtos.</text>
+<text x="120" y="2220" font-size="12" fill="#556A65">A solução é definida pelo problema — não por um catálogo fechado de produtos.</text>
 
 <!-- PROCESS -->
 <rect x="0" y="2310" width="1440" height="880" fill="#F0F4F2"/>
