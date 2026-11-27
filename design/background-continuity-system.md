@@ -134,3 +134,8 @@ Pass conditions:
 - a WebGL failure still leaves a complete static visual.
 
 A background that only looks continuous in the hero screenshot has not passed.
+## 9. Current SVG studies
+
+Three self-contained SVG studies are now stored under [interfaces/background](../interfaces/background/README.md): desktop 1600 × 1000, tablet 768 × 1024 and mobile 390 × 844. They use no external image references and no repeated bitmap tiles. These are **ambient field studies v0.1**, not final approved artwork. The source PNG is preserved and the vector studies interpret its lighting, contour and color language.
+
+Approval is blocked until the field is composed with the supplied character and the real copy, then reviewed through complete page renders at 1440, 1024, 768 and 390 px. The studies must not be treated as final merely because their SVGs render.
