@@ -45,9 +45,9 @@
 <text x="22" y="291" class="mh1">processos em</text>
 <text x="22" y="334" class="mh1" style="fill:#B2D6C9">capacidades</text>
 <text x="22" y="377" class="mh1" style="fill:#B2D6C9">operacionais.</text>
-<text x="22" y="426" class="mBodyLight">Desenvolvemos agentes, automações e integrações</text>
-<text x="22" y="447" class="mBodyLight">sob medida para conectar inteligência aos processos</text>
-<text x="22" y="468" class="mBodyLight">da sua empresa — da arquitetura à implantação.</text>
+<text x="22" y="426" class="mBodyLight">Desenvolvemos agentes de IA, automações e</text>
+<text x="22" y="447" class="mBodyLight">integrações sob medida para conectar sistemas,</text>
+<text x="22" y="468" class="mBodyLight">dados e processos — da arquitetura à implantação.</text>
 <a href="https://wa.me/5518991657817" target="_blank"><rect x="22" y="502" width="346" height="54" rx="12" fill="url(#mMint)"/>
 <text x="195" y="535" text-anchor="middle" font-size="12" font-weight="700" fill="#09231A">Conversar sobre meu projeto</text></a>
 <rect x="22" y="568" width="346" height="50" rx="12" fill="#081715" fill-opacity=".35" stroke="#B2D6C9" stroke-opacity=".52"/>
@@ -61,8 +61,8 @@
 <text x="22" y="1255" class="mh2">Não basta adicionar IA.</text>
 <text x="22" y="1295" class="mh2">É preciso fazê-la funcionar</text>
 <text x="22" y="1335" class="mh2">no contexto da operação.</text>
-<text x="22" y="1383" class="mBody">Uma solução precisa entender processos, sistemas, dados</text>
-<text x="22" y="1404" class="mBody">e regras do negócio para funcionar de verdade.</text>
+<text x="22" y="1383" class="mBody">Agentes precisam considerar processos, informações,</text>
+<text x="22" y="1404" class="mBody">permissões, regras e exceções da operação.</text>
 <g>
  <rect x="22" y="1450" width="166" height="190" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
  <rect x="202" y="1450" width="166" height="190" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
@@ -163,10 +163,10 @@
 <rect x="0" y="5030" width="390" height="950" fill="url(#mDeep)"/>
 <ellipse cx="320" cy="5580" rx="180" ry="250" fill="url(#mGlow)" opacity=".2"/>
 <text x="22" y="5110" class="eyebrowlight">CONSTRUÍDO PARA EVOLUIR</text>
-<text x="22" y="5170" class="mh2light">Cada solução pode</text>
-<text x="22" y="5210" class="mh2light">abrir caminho para</text>
-<text x="22" y="5250" class="mh2light">a próxima.</text>
-<text x="22" y="5295" class="mBodyLight">Componentes, integrações e padrões podem ser</text>
+<text x="22" y="5170" class="mh2light">Cada projeto pode</text>
+<text x="22" y="5210" class="mh2light">revelar componentes</text>
+<text x="22" y="5250" class="mh2light">para o próximo.</text>
+<text x="22" y="5295" class="mBodyLight">Padrões, integrações e componentes podem ser</text>
 <text x="22" y="5316" class="mBodyLight">reutilizados quando existe repetição real e</text>
 <text x="22" y="5337" class="mBodyLight">viabilidade técnica.</text>
 <g>
