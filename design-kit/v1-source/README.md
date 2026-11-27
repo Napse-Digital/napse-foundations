@@ -1,24 +1,29 @@
 # Napse Design Kit v1.0 — fonte recebida
 
-Este diretório registra o conteúdo-fonte textual do arquivo `napse-design-kit-v1.zip` enviado para o projeto.
+Este diretório preserva os arquivos textuais do pacote `napse-design-kit-v1.zip` enviado ao projeto, mantendo-os separados dos documentos de design em evolução.
 
-## Conteúdo-fonte organizado aqui
+## Conteúdo importado
 
+- `README.md`: descrição e notas do pacote original.
+- `index.html`: prévia navegável original do Design Kit v1.
 - `tokens.json`: cores, tipografia, espaçamentos, raios, sombras e motion tokens.
-- `design-system.css`: propriedades CSS e classes base.
-- `tailwind.config.js`: tema Tailwind.
+- `design-system.css`: variáveis e classes base de componentes.
+- `tailwind.config.js`: extensão de tema para Tailwind CSS.
 - `assets/napse-mark.svg`: símbolo vetorial aproximado, **provisório e não autorizado como logotipo oficial**.
 
-## Tratamento dos ativos visuais
+## Ativo 3D
 
-O ZIP original também contém:
-- `assets/napse-ai-entity.png`: personagem 3D da Napse, que deve ser utilizado no hero.
-- `index.html`: prévia navegável do kit.
+O ZIP original também contém `assets/napse-ai-entity.png`, o personagem 3D Napse. O personagem deve ser utilizado no hero da homepage e está documentado em [Inventário de ativos](../../brand/asset-inventory.md) e [Direção de arte](../../brand/art-direction.md).
 
-O personagem 3D está registrado no [inventário de ativos](../../brand/asset-inventory.md) e na [direção de arte](../../brand/art-direction.md) como elemento obrigatório do hero. Os arquivos binários do ZIP e das imagens originais ainda não foram adicionados como blobs binários ao repositório nesta etapa; este diretório preserva a documentação e os arquivos textuais do kit. A prévia HTML original não foi copiada nesta etapa porque contém conteúdo demonstrativo que deve permanecer apenas como referência, não como fonte de conteúdo da homepage.
+A cópia binária PNG não foi transferida ao GitHub nesta etapa. O conector utilizado permite gravar arquivos de texto UTF-8, mas não disponibiliza upload binário direto para os arquivos PNG. A origem e o uso do ativo estão registrados em `assets/ASSET-NOTES.md`.
 
-## Regra de precedência
+## Como interpretar a prévia original
 
-O Design Kit v1 é a fonte dos tokens que deverão ser preservados. O SVG aproximado do símbolo não substitui o logotipo raster fornecido pelo responsável do projeto.
+O `index.html` é uma prévia do Design Kit e contém dados de demonstração, como estados de conexão, métricas e exemplos de interface. Deve ser consultado apenas para compreender tokens e tratamento visual. Não usar seus dados demonstrativos como conteúdo comercial, prova social ou estado real de integração da Napse.
 
-As versões de trabalho do sistema estão documentadas em `../../design/`.
+## Precedência
+
+- A paleta e os tokens deste pacote devem ser preservados.
+- O personagem 3D é um ativo obrigatório do hero.
+- O logotipo fornecido pelo responsável do projeto prevalece sobre o SVG aproximado do kit.
+- As versões de trabalho e documentação estão em `../../design/` e `../../brand/`.
