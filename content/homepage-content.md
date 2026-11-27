@@ -50,7 +50,8 @@ O conteúdo deve:
 - Engenharia
 - FAQ
 
-**CTA:** Conversar sobre meu projeto
+**CTA:** Conversar sobre meu projeto  
+**Destino:** https://wa.me/5518991657817
 
 Usar âncoras para seções reais da página. Não manter “Casos”, “Preços” ou “Recursos” no menu enquanto não houver páginas ou conteúdo correspondente.
 
@@ -68,7 +69,8 @@ Usar âncoras para seções reais da página. Não manter “Casos”, “Preço
 
 Desenvolvemos agentes de IA, automações e integrações sob medida para conectar inteligência aos processos da sua empresa — da arquitetura à implantação.
 
-**CTA primário:** Conversar sobre meu projeto
+**CTA primário:** Conversar sobre meu projeto  
+**Destino:** https://wa.me/5518991657817
 
 **CTA secundário:** Conhecer nossas capacidades
 
@@ -336,7 +338,7 @@ Os seguintes itens não devem ser reaproveitados como conteúdo real:
 
 ## 14. Pendências antes da aprovação da copy
 
-- Confirmar canal e destino do CTA.
+- [x] Confirmar canal e destino do CTA: WhatsApp — https://wa.me/5518991657817.
 - Definir se haverá formulário ou contato direto.
 - Confirmar nomenclatura final das capacidades.
 - Revisar a seção de integração conforme as tecnologias que a Napse efetivamente poderá oferecer.
