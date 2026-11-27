@@ -62,8 +62,15 @@ Foram excluídos dos mockups elementos da referência original sem evidência di
 
 As categorias de capacidade são apresentadas como engenharia sob medida, não como um catálogo fechado de produtos.
 
-## 6. Limitação de validação desta etapa
+## 6. Verificação visual e limites
 
-Os nomes, dimensões, formatos, tamanhos e funções dos arquivos foram conferidos no manifesto e nos documentos do repositório. Contudo, nesta sessão, a conexão de arquivos do GitHub não disponibilizou os bytes das imagens PNG para inspeção pixel a pixel. Por isso, os mockups referenciam os PNGs originais diretamente, sem modificar os arquivos, e a checagem final de crop, proporção percebida, transparência e contraste deverá ser feita com as imagens renderizadas no navegador/editor vetorial.
+Os três ativos principais foram abertos e inspecionados em seus bytes originais: personagem 3D, lockup horizontal e background de ondas. A inspeção confirmou que:
+- o personagem é uma imagem vertical RGBA com rosto/crânio orientado para a esquerda, cérebro luminoso e jaqueta branca Napse; a transparência em torno da silhueta permite compor diretamente sobre o background;
+- o lockup é uma imagem horizontal RGBA, com símbolo verde, wordmark branco e assinatura institucional; funciona sobre fundos escuros;
+- o background é uma imagem horizontal em tons de verde profundo e menta, com área escura que permite acomodar copy na metade esquerda.
 
-Essa limitação não altera as decisões de papel e hierarquia descritas acima, mas impede declarar concluída a revisão visual de detalhe dos pixels dos arquivos-fonte.
+Foram geradas pranchas PNG de revisão visual desktop e mobile a partir desses ativos originais e da direção de composição documentada. Essas pranchas são uma alternativa raster para visualizadores que falham ao interpretar imagens externas dentro de SVG.
+
+**Distinção importante:** as pranchas PNG são renderizações de revisão da direção visual e não uma conversão pixel a pixel dos SVGs-fonte. As decisões de conteúdo e hierarquia são as mesmas, mas pequenas diferenças de espaçamento e composição podem existir. Os SVGs permanecem como arquivos vetoriais de referência.
+
+A aprovação final depende da revisão humana dos PNGs e da confirmação de crop/escala/posicionamento nos dispositivos de referência.
