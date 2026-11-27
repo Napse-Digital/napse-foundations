@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="3820" viewBox="0 0 390 3820" role="img" aria-labelledby="title desc">
+<title id="title">Napse homepage mobile wireframe</title>
+<desc id="desc">Structural mobile wireframe showing compact header, text-led hero and required Napse 3D character, content sections, capabilities, process, integrations, model of work, FAQ and footer.</desc>
+<defs><style>
+.dark{fill:#081715}.light{fill:#F0F4F2}.white{fill:#FFFFFF}.box{fill:#FFFFFF;stroke:#DCE7E2;stroke-width:2}
+.tag{font:700 10px Inter,Arial;letter-spacing:1.3px;fill:#348C6F}.h1{font:800 29px Manrope,Arial;fill:#FFFFFF}.h2{font:700 22px Manrope,Arial;fill:#10201C}.body{font:400 13px Inter,Arial;fill:#53615C}.small{font:600 11px Inter,Arial;fill:#53615C}.smalllight{font:600 11px Inter,Arial;fill:#D8E5DF}.ph{font:700 12px Inter,Arial;fill:#6D9E8F}
+</style></defs>
+<rect width="390" height="3820" fill="#F0F4F2"/>
+<rect width="390" height="730" class="dark"/>
+<rect x="18" y="18" width="135" height="42" rx="8" fill="#102D24" stroke="#305B4F"/><text x="85" y="44" text-anchor="middle" class="smalllight">LOGO NAPSE</text>
+<rect x="330" y="20" width="42" height="38" rx="8" fill="#1E443A" stroke="#9BC7B8"/><text x="351" y="44" text-anchor="middle" class="smalllight">MENU</text>
+<text x="22" y="112" class="tag" fill="#9BC7B8">ENGENHARIA DE IA</text>
+<text x="22" y="166" class="h1">Engenharia de IA</text><text x="22" y="204" class="h1">para transformar</text><text x="22" y="242" class="h1">processos em</text><text x="22" y="280" class="h1" fill="#9BC7B8">capacidades</text><text x="22" y="318" class="h1" fill="#9BC7B8">operacionais.</text>
+<text x="22" y="362" class="smalllight">Agentes, automações e integrações sob medida</text><text x="22" y="382" class="smalllight">para conectar inteligência à sua operação.</text>
+<rect x="22" y="412" width="346" height="48" rx="10" fill="#9BC7B8"/><text x="195" y="442" text-anchor="middle" class="small">CTA PRINCIPAL</text>
+<rect x="22" y="472" width="346" height="48" rx="10" fill="#081715" stroke="#9BC7B8"/><text x="195" y="502" text-anchor="middle" class="smalllight">CTA SECUNDÁRIO</text>
+<rect x="65" y="542" width="260" height="170" rx="20" fill="#102D24" stroke="#305B4F" stroke-width="2"/><text x="195" y="624" text-anchor="middle" class="ph">PERSONAGEM 3D NAPSE</text><text x="195" y="646" text-anchor="middle" class="smalllight">OBRIGATÓRIO NO HERO</text>
+<rect x="0" y="730" width="390" height="390" class="light"/>
+<text x="22" y="788" class="tag">CONTEXTO OPERACIONAL</text><text x="22" y="832" class="h2">A inteligência precisa</text><text x="22" y="860" class="h2">funcionar na operação.</text>
+<text x="22" y="894" class="body">Texto breve sobre processos, sistemas,</text><text x="22" y="914" class="body">dados e regras do negócio.</text>
+<rect x="22" y="948" width="346" height="64" rx="12" class="box"/><text x="42" y="986" class="ph">EXEMPLO DE NECESSIDADE 01</text>
+<rect x="22" y="1026" width="346" height="64" rx="12" class="box"/><text x="42" y="1064" class="ph">EXEMPLO DE NECESSIDADE 02</text>
+<rect x="0" y="1120" width="390" height="540" class="white"/>
+<text x="22" y="1180" class="tag">CAPACIDADES</text><text x="22" y="1224" class="h2">O que podemos</text><text x="22" y="1252" class="h2">desenvolver</text>
+<g><rect x="22" y="1280" width="346" height="76" rx="12" class="box"/><rect x="22" y="1368" width="346" height="76" rx="12" class="box"/><rect x="22" y="1456" width="346" height="76" rx="12" class="box"/><rect x="22" y="1544" width="346" height="76" rx="12" class="box"/>
+<text x="42" y="1318" class="ph">AGENTES INTELIGENTES</text><text x="42" y="1406" class="ph">AUTOMAÇÃO DE PROCESSOS</text><text x="42" y="1494" class="ph">INTEGRAÇÕES E WORKFLOWS</text><text x="42" y="1582" class="ph">SISTEMAS SOB MEDIDA</text></g>
+<rect x="0" y="1660" width="390" height="555" class="light"/>
+<text x="22" y="1720" class="tag">PROCESSO DE ENGENHARIA</text><text x="22" y="1764" class="h2">Da necessidade à</text><text x="22" y="1792" class="h2">solução em produção.</text>
+<g><rect x="22" y="1820" width="346" height="62" rx="12" class="box"/><rect x="22" y="1894" width="346" height="62" rx="12" class="box"/><rect x="22" y="1968" width="346" height="62" rx="12" class="box"/><rect x="22" y="2042" width="346" height="62" rx="12" class="box"/><rect x="22" y="2116" width="346" height="62" rx="12" class="box"/>
+<text x="42" y="1858" class="small">01 · Entendimento</text><text x="42" y="1932" class="small">02 · Arquitetura</text><text x="42" y="2006" class="small">03 · Desenvolvimento e integração</text><text x="42" y="2080" class="small">04 · Avaliação e implantação</text><text x="42" y="2154" class="small">05 · Manutenção e evolução</text></g>
+<rect x="0" y="2215" width="390" height="470" class="white"/>
+<text x="22" y="2275" class="tag">INTEGRAÇÃO E ARQUITETURA</text><text x="22" y="2318" class="h2">Conectada ao contexto</text><text x="22" y="2346" class="h2">da sua operação.</text>
+<rect x="22" y="2380" width="346" height="260" rx="18" class="box"/>
+<circle cx="195" cy="2510" r="48" fill="#E2F0EA" stroke="#9BC7B8" stroke-width="3"/><text x="195" y="2516" text-anchor="middle" class="ph">CORE</text>
+<g stroke="#9BC7B8" stroke-width="2" fill="none"><path d="M152 2490L80 2430M238 2490L310 2430M152 2530L80 2590M238 2530L310 2590"/></g>
+<g class="small"><text x="42" y="2420">CRM</text><text x="316" y="2420" text-anchor="end">ERP</text><text x="42" y="2620">MENSAGERIA</text><text x="348" y="2620" text-anchor="end">DADOS</text></g>
+<rect x="0" y="2685" width="390" height="430" class="light"/>
+<text x="22" y="2745" class="tag">MODELO DE TRABALHO</text><text x="22" y="2788" class="h2">Você conduz o negócio.</text><text x="22" y="2816" class="h2">A Napse cuida da engenharia.</text>
+<rect x="22" y="2850" width="346" height="98" rx="12" class="box"/><text x="42" y="2884" class="ph">CLIENTE</text><text x="42" y="2916" class="small">Regras, decisões e operação empresarial.</text>
+<rect x="22" y="2962" width="346" height="98" rx="12" class="box"/><text x="42" y="2996" class="ph">NAPSE</text><text x="42" y="3028" class="small">Engenharia, implantação e manutenção técnica.</text>
+<rect x="0" y="3115" width="390" height="390" class="white"/>
+<text x="22" y="3176" class="tag">FAQ</text><text x="22" y="3218" class="h2">Dúvidas frequentes</text>
+<g><rect x="22" y="3242" width="346" height="48" rx="10" class="box"/><rect x="22" y="3300" width="346" height="48" rx="10" class="box"/><rect x="22" y="3358" width="346" height="48" rx="10" class="box"/><rect x="22" y="3416" width="346" height="48" rx="10" class="box"/></g>
+<text x="40" y="3272" class="small">Como começa um projeto?</text><text x="40" y="3330" class="small">Quem opera a solução?</text><text x="40" y="3388" class="small">Como funcionam integrações?</text><text x="40" y="3446" class="small">Existe manutenção técnica?</text>
+<rect x="0" y="3505" width="390" height="315" class="dark"/>
+<text x="22" y="3570" class="tag" fill="#9BC7B8">VAMOS CONVERSAR</text><text x="22" y="3614" class="h2" fill="#FFFFFF">Qual processo precisa</text><text x="22" y="3642" class="h2" fill="#FFFFFF">funcionar melhor?</text>
+<rect x="22" y="3670" width="346" height="54" rx="10" fill="#9BC7B8"/><text x="195" y="3704" text-anchor="middle" class="small">CTA FINAL</text>
+<text x="22" y="3770" class="smalllight">NAPSE · FOOTER / LINKS INSTITUCIONAIS</text>
+</svg>
