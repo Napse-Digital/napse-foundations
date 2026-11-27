@@ -12,14 +12,14 @@
  .mh1{font:800 35px Manrope,Arial,sans-serif;letter-spacing:-1.5px;fill:#FFFFFF}
  .mh2{font:800 29px Manrope,Arial,sans-serif;letter-spacing:-1.1px;fill:#10201C}
  .mh2light{font:800 29px Manrope,Arial,sans-serif;letter-spacing:-1.1px;fill:#FFFFFF}
- .eyebrow{font:700 10px Inter,Arial,sans-serif;letter-spacing:1.5px;fill:#348C6F}
+ .eyebrow{font:700 10px Inter,Arial,sans-serif;letter-spacing:1.5px;fill:#305B4F}
  .eyebrowlight{font:700 10px Inter,Arial,sans-serif;letter-spacing:1.5px;fill:#B2D6C9}
  .mBody{font:400 13px Inter,Arial,sans-serif;fill:#53615C}
  .mBodyLight{font:400 13px Inter,Arial,sans-serif;fill:#C6D5CE}
- .meta{font:700 8px Inter,Arial,sans-serif;letter-spacing:1px;fill:#7C8984}
+ .meta{font:700 8px Inter,Arial,sans-serif;letter-spacing:1px;fill:#556A65}
  .mobcardtitle{font:700 15px Manrope,Arial,sans-serif;fill:#10201C}
  .mobcardbody{font:400 11px Inter,Arial,sans-serif;fill:#53615C}
- .stepno{font:700 10px Inter,Arial,sans-serif;fill:#348C6F}
+ .stepno{font:700 10px Inter,Arial,sans-serif;fill:#305B4F}
  .mobstepname{font:700 15px Manrope,Arial,sans-serif;fill:#10201C}
  .mobstepbody{font:400 11px Inter,Arial,sans-serif;fill:#53615C}
  .mobfaqtitle{font:600 12px Inter,Arial,sans-serif;fill:#10201C}
