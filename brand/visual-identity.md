@@ -125,7 +125,7 @@ Sistema linear inspirado em Lucide:
 1. Preservar os ativos fornecidos.
 2. Manter a paleta e os tokens do kit.
 3. Usar o personagem como destaque do hero.
-4. Equilibrar áreas escuras e claras.
+4. Preservar o campo global escuro e usar superfícies claras apenas de forma pontual, com função editorial e transição coerente.
 5. Reservar iluminação e transparência para pontos de destaque.
 6. Garantir legibilidade e contraste.
 7. Evitar decoração sem função.
