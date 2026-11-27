@@ -1,9 +1,9 @@
 # Generated asset manifest
 
-Original masters are preserved in the parent assets/ directory.
+Original PNG masters are preserved in the parent assets/ directory.
 
-- `brand-lockup.webp` — 1934x658, 174,786 bytes, SHA-256 `025c2491be678b717c16ca2f384ee1fe9963c0e9d405f5036ee3c394e0f94d54`
-- `favicon.png` — 96x96, 2,779 bytes, SHA-256 `17189bbf517caa16da1c7bef02b3cf304626a670fddc37a4e9c292791bb199ac`
-- `hero-character.webp` — 1024x1536, 464,434 bytes, SHA-256 `bb4294bebcbdd3545a815f0409ff1da1c112029b4f4b9b7ae1c1c91b725d4a6d`
-- `og-cover.jpg` — 1200x630, 72,096 bytes, SHA-256 `e7502692c6c08fa7db55889ed14f3d98a5ac4e0f91675c027246a4f3ec00cd5a`
-- `waves.webp` — 1672x941, 22,704 bytes, SHA-256 `5ec03e2e2574a1f423fae5834a6f85f4dd0efe32466a0c723158ccca74a704d8`
+- `brand-lockup.webp` — 1470x630, 165,690 bytes, SHA-256 `2161cc3c3661e1a1a638836ed7f9f309d9d2357dc86c9a4f6640df4e8d12eec2`
+- `favicon.png` — 128x128, 16,371 bytes, SHA-256 `126cab6e67a954fbcaf75f599b96ecd6e57af36d9f21471fb5afd89c942ce46a`
+- `hero-character.webp` — 1024x1536, 425,398 bytes, SHA-256 `ce07db177df96d6f9e4069be0bafd8af9c46aaf257fd7244c040c6f442ff5946`
+- `og-cover.jpg` — 1200x630, 89,409 bytes, SHA-256 `5ab2a04fc52bfcdbd81e94a1a21ca822992c89cd7a5b19883fecec22107ddb00`
+- `waves.webp` — 1672x941, 42,362 bytes, SHA-256 `799f857a6701eaacf5b97534962ba6351548d5abe0cd30f88800e5979ff6630b`

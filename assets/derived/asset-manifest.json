@@ -1,0 +1,43 @@
+{
+  "brand": "Napse Digital Solutions",
+  "sourceRepository": "https://github.com/Napse-Digital/napse-foundations",
+  "masters": [
+    {
+      "path": "assets/image(6).png",
+      "dimensions": "1024x1536",
+      "role": "supplied hero character master"
+    },
+    {
+      "path": "assets/image(7).png",
+      "dimensions": "2048x682",
+      "role": "supplied official horizontal lockup"
+    },
+    {
+      "path": "assets/Ondas futurísticas em tons de verde.png",
+      "dimensions": "1672x941",
+      "role": "supplied wave atmosphere master"
+    }
+  ],
+  "derived": [
+    {
+      "path": "assets/hero-character.webp",
+      "role": "full-resolution character with feathered alpha edges"
+    },
+    {
+      "path": "assets/brand-lockup.webp",
+      "role": "official lockup with transparent padding cropped"
+    },
+    {
+      "path": "assets/waves.webp",
+      "role": "optimized original wave image for hero-only overlay"
+    },
+    {
+      "path": "assets/og-cover.jpg",
+      "role": "social sharing image"
+    },
+    {
+      "path": "assets/favicon.png",
+      "role": "crop of the official supplied brand emblem"
+    }
+  ]
+}
