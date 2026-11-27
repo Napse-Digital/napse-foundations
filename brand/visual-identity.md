@@ -138,3 +138,9 @@ Sistema linear inspirado em Lucide:
 - [Design Foundations](../design/design.md)
 - [Design Tokens](../design/design-tokens.json)
 
+
+## 11. Background e continuidade global
+
+A linguagem das ondas verdes fornecidas deve ser estendida a um único campo visual contínuo que atravesse a homepage inteira. O asset original permanece intacto e não deve ser esticado, repetido ou dividido em imagens independentes por seção. A arte derivada deverá conservar espectro cromático, direção de luz e curvas orgânicas, usando SVG de alta qualidade e, opcionalmente, uma camada global Three.js/GLSL com fallback estático.
+
+Seções são camadas de conteúdo sobre o mesmo campo atmosférico. Não são permitidas faixas brancas, lacunas entre containers, reinícios de background, recortes horizontais abruptos ou superfícies claras redundantes. A referência normativa é [Creative Engineering Spec](../design/creative-engineering-spec.md).
