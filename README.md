@@ -26,6 +26,7 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 | [design/design.md](./design/design.md) | Fundamentos de interface e sistema visual. |
 | [design/ui-kit.md](./design/ui-kit.md) | Componentes, variantes e regras de uso. |
 | [design/design-tokens.json](./design/design-tokens.json) | Tokens de cor, tipografia, espaçamento, raios e motion. |
+| [design/contrast-audit.md](./design/contrast-audit.md) | Auditoria inicial de contraste e regras de aplicação dos tokens. |
 | [design/mockup-rationale.md](./design/mockup-rationale.md) | Decisões visuais e responsivas dos mockups. |
 | [ux/sitemap.md](./ux/sitemap.md) | Arquitetura inicial da informação. |
 | [ux/interaction-spec.md](./ux/interaction-spec.md) | Comportamento dos elementos interativos. |
@@ -81,7 +82,7 @@ napse-foundations/
 - [x] Inventário de ativos, identidade visual e direção de arte.
 - [x] Avaliação estrutural dos seis ativos e plano de aplicação.
 - [x] Moodboard documental.
-- [x] Design Foundations, UI Kit e tokens.
+- [x] Design Foundations, UI Kit, tokens e auditoria inicial de contraste.
 - [x] Arquivos textuais do Design Kit v1 extraídos e preservados.
 - [x] Seis ativos PNG adicionados e verificados no GitHub.
 - [x] Prompt original arquivado e prompt criativo adaptado.
