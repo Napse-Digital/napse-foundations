@@ -74,3 +74,11 @@ Foram geradas pranchas PNG de revisão visual desktop e mobile a partir desses a
 **Distinção importante:** as pranchas PNG são renderizações de revisão da direção visual e não uma conversão pixel a pixel dos SVGs-fonte. As decisões de conteúdo e hierarquia são as mesmas, mas pequenas diferenças de espaçamento e composição podem existir. Os SVGs permanecem como arquivos vetoriais de referência.
 
 A aprovação final depende da revisão humana dos PNGs e da confirmação de crop/escala/posicionamento nos dispositivos de referência.
+
+## 7. Diretriz para o background contínuo
+
+O arquivo de ondas original é uma fonte visual horizontal, não um background pronto para cobrir uma página longa. **Não esticar, repetir verticalmente ou recomprimir o PNG mestre.** A próxima arte deve preservar o original e criar um derivado separado: preferencialmente um SVG autoral com gradientes, máscaras e curvas Bézier contínuas; opcionalmente uma única cena global Three.js/GLSL, se a melhoria visual justificar o custo e existir fallback estático.
+
+A derivação deve conservar a direção de luz, o espectro esmeralda/menta, a profundidade e a linguagem orgânica da imagem original. As ondas devem atravessar os limites entre seções sem emendas, sem terminar em uma faixa horizontal e sem reiniciar a cada container. O personagem e o logotipo devem parecer inseridos nesse mesmo ambiente.
+
+Ver [Background Continuity System](../design/background-continuity-system.md) e [Creative Engineering Spec](../design/creative-engineering-spec.md). As pranchas PNG geradas anteriormente continuam marcadas como exemplos de revisão, não como arte final aprovada.
