@@ -177,17 +177,15 @@ A redação final dos headings dependerá da direção de conteúdo, identidade 
 
 A primeira conversão será a conversa inicial gratuita.
 
-Opção de CTA para avaliação:
+CTA definido para a homepage:
 
-`Solicitar uma conversa`
+`Conversar sobre meu projeto`
 
-Alternativa:
+Destino: https://wa.me/5518991657817
 
-`Apresentar meu projeto`
+A primeira etapa é uma conversa gratuita pelo WhatsApp, para compreender a necessidade e o contexto. Um diagnóstico técnico aprofundado poderá ter escopo e condições próprios. Não chamar a primeira conversa de diagnóstico.
 
-“Solicitar diagnóstico” pode ser utilizado se o processo comercial confirmar que o primeiro contato já constitui um diagnóstico. Caso seja apenas uma conversa exploratória, a expressão pode criar uma expectativa maior do que a etapa oferece.
-
-A conversão principal deverá ser consistente ao longo da página. Não criar várias chamadas concorrentes sem função clara.
+A conversão principal deverá ser consistente no header, hero e CTA final. O CTA secundário deve apenas ajudar a navegar até as capacidades ou o processo de trabalho.
 
 ---
 
