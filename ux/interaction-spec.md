@@ -77,3 +77,18 @@ O personagem 3D deve ser usado no hero como elemento visual principal. Caso exis
 - erro de envio, se houver.
 
 Os eventos finais dependerão da ferramenta de analytics e da decisão sobre canal de contato.
+
+## 10. Variantes de botão por superfície
+
+A variante visual de cada CTA depende do fundo:
+- Sobre Deep Forest ou Dark Emerald: Primary sólido Pale Mint (#B2D6C9) com texto Ink (#10201C).
+- Sobre Canvas ou White: Primary sólido Deep Forest (#081715) com texto White (#FFFFFF).
+- Secondary em fundo escuro: transparente, texto Pale Mint e borda menta contida.
+- Secondary em fundo claro: transparente, texto Deep Forest e borda Forest/Dark Emerald.
+- Tertiary: link textual de alto contraste.
+
+Não usar botão branco sobre branco/canvas, botão menta sobre pale mint ou gradiente multicolorido no CTA principal. A dimensão e os estados são definidos em [Button Color Matrix](../design/button-color-matrix.md).
+
+## 11. Continuidade de fundo e containers
+
+Header, conteúdo, CTA final e footer partilham o mesmo background global. Os wrappers de seção são transparentes por padrão. A mudança de seção não pode reiniciar a imagem, expor uma faixa branca, criar uma fresta entre containers ou revelar o fundo do body por erro de largura/padding. O campo visual contínuo e suas transições estão definidos em [Background Continuity System](../design/background-continuity-system.md).
