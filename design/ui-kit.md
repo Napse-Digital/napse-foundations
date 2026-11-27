@@ -169,7 +169,17 @@ Cada componente interativo deverá prever os estados aplicáveis:
 - movimento deve respeitar preferência reduzida;
 - cards e diagramas devem adaptar-se sem reduzir texto a tamanhos ilegíveis.
 
-## 8. Critério de conclusão
+## 8. Contraste e uso de cor
+
+- Texto normal em superfícies claras deve usar Ink ou Body.
+- Eyebrows, links e números pequenos devem usar Forest (`#305B4F`).
+- Metadados pequenos devem usar Muted Green (`#556A65`).
+- Accent (`#348C6F`) é prioritariamente para ícones, linhas, bordas, pontos e estados; evitar como texto pequeno em branco/canvas.
+- Muted (`#7C8984`) não deve ser usado para texto normal pequeno em branco/canvas.
+- Preservar os valores de cor do kit; alterar a função de uso antes de propor novos valores.
+- Consultar a [auditoria de contraste](./contrast-audit.md).
+
+## 9. Critério de conclusão
 
 O UI Kit estará pronto para orientar o handoff quando cada componente utilizado nos mockups tiver anatomia, variantes, tokens, estados, comportamento, regras responsivas e critérios de acessibilidade documentados.
 
