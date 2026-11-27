@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="8600" viewBox="0 0 390 8600" role="img" aria-labelledby="title desc">
+<title id="title">Napse — Homepage mobile high-fidelity mockup</title>
+<desc id="desc">Mockup mobile de alta fidelidade para a homepage Napse, com mensagem e CTA antes do personagem 3D, seções empilhadas, cards, processo vertical, diagrama de integração, responsabilidades, FAQ e CTA final.</desc>
+<defs>
+ <linearGradient id="mHeroShade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#081715" stop-opacity=".85"/><stop offset=".7" stop-color="#081715" stop-opacity=".62"/><stop offset="1" stop-color="#081715" stop-opacity=".96"/></linearGradient>
+ <linearGradient id="mDeep" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081715"/><stop offset="1" stop-color="#1E443A"/></linearGradient>
+ <linearGradient id="mMint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B2D6C9"/><stop offset="1" stop-color="#348C6F"/></linearGradient>
+ <radialGradient id="mGlow"><stop stop-color="#9BC7B8" stop-opacity=".6"/><stop offset="1" stop-color="#9BC7B8" stop-opacity="0"/></radialGradient>
+ <style>
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+ text{font-family:Inter,Arial,sans-serif}
+ .mh1{font:800 35px Manrope,Arial,sans-serif;letter-spacing:-1.5px;fill:#FFFFFF}
+ .mh2{font:800 29px Manrope,Arial,sans-serif;letter-spacing:-1.1px;fill:#10201C}
+ .mh2light{font:800 29px Manrope,Arial,sans-serif;letter-spacing:-1.1px;fill:#FFFFFF}
+ .eyebrow{font:700 10px Inter,Arial,sans-serif;letter-spacing:1.5px;fill:#348C6F}
+ .eyebrowlight{font:700 10px Inter,Arial,sans-serif;letter-spacing:1.5px;fill:#B2D6C9}
+ .mBody{font:400 13px Inter,Arial,sans-serif;fill:#53615C}
+ .mBodyLight{font:400 13px Inter,Arial,sans-serif;fill:#C6D5CE}
+ .meta{font:700 8px Inter,Arial,sans-serif;letter-spacing:1px;fill:#7C8984}
+ .mobcardtitle{font:700 15px Manrope,Arial,sans-serif;fill:#10201C}
+ .mobcardbody{font:400 11px Inter,Arial,sans-serif;fill:#53615C}
+ .stepno{font:700 10px Inter,Arial,sans-serif;fill:#348C6F}
+ .mobstepname{font:700 15px Manrope,Arial,sans-serif;fill:#10201C}
+ .mobstepbody{font:400 11px Inter,Arial,sans-serif;fill:#53615C}
+ .mobfaqtitle{font:600 12px Inter,Arial,sans-serif;fill:#10201C}
+ .mobfaqbody{font:400 10px Inter,Arial,sans-serif;fill:#53615C}
+ .faqplus{font:700 15px Inter,Arial,sans-serif;fill:#348C6F}
+ .footlabel{font:700 9px Inter,Arial,sans-serif;letter-spacing:1px;fill:#9BC7B8}
+ .footlink{font:400 11px Inter,Arial,sans-serif;fill:#D7E5DF}
+ </style>
+</defs>
+
+<!-- HERO -->
+<rect width="390" height="1110" fill="#081715"/>
+<image href="../../assets/Ondas%20futur%C3%ADsticas%20em%20tons%20de%20verde.png" x="0" y="0" width="390" height="1110" preserveAspectRatio="xMidYMid slice" opacity=".74"/>
+<rect width="390" height="1110" fill="url(#mHeroShade)"/>
+<ellipse cx="225" cy="780" rx="240" ry="260" fill="url(#mGlow)" opacity=".26"/>
+<rect x="0" y="0" width="390" height="76" fill="#081715" fill-opacity=".48"/>
+<image href="../../assets/image%287%29.png" x="20" y="15" width="122" height="41" preserveAspectRatio="xMidYMid meet"/>
+<rect x="326" y="17" width="44" height="42" rx="11" fill="#1E443A" stroke="#9BC7B8" stroke-opacity=".65"/>
+<path d="M338 30h20M338 38h20M338 46h20" stroke="#E5F0EA" stroke-width="1.8" stroke-linecap="round"/>
+<text x="22" y="132" class="eyebrowlight">ENGENHARIA DE IA</text>
+<text x="22" y="205" class="mh1">Engenharia de IA</text>
+<text x="22" y="248" class="mh1">para transformar</text>
+<text x="22" y="291" class="mh1">processos em</text>
+<text x="22" y="334" class="mh1" fill="#B2D6C9">capacidades</text>
+<text x="22" y="377" class="mh1" fill="#B2D6C9">operacionais.</text>
+<text x="22" y="426" class="mBodyLight">Desenvolvemos agentes, automações e integrações</text>
+<text x="22" y="447" class="mBodyLight">sob medida para conectar inteligência aos processos</text>
+<text x="22" y="468" class="mBodyLight">da sua empresa — da arquitetura à implantação.</text>
+<rect x="22" y="502" width="346" height="54" rx="12" fill="url(#mMint)"/>
+<text x="195" y="535" text-anchor="middle" font-size="12" font-weight="700" fill="#09231A">Conversar sobre meu projeto</text>
+<rect x="22" y="568" width="346" height="50" rx="12" fill="#081715" fill-opacity=".35" stroke="#B2D6C9" stroke-opacity=".52"/>
+<text x="195" y="599" text-anchor="middle" font-size="12" font-weight="600" fill="#F2F7F4">Conhecer nossas capacidades</text>
+<image href="../../assets/image%286%29.png" x="68" y="635" width="254" height="381" preserveAspectRatio="xMidYMid meet" style="filter:drop-shadow(0 16px 24px rgba(0,0,0,.35))"/>
+<g font-size="9" fill="#D7E5DF"><circle cx="32" cy="1054" r="3" fill="#9BC7B8"/><text x="43" y="1058">Sob medida</text><circle cx="145" cy="1054" r="3" fill="#9BC7B8"/><text x="156" y="1058">Integrado</text><circle cx="249" cy="1054" r="3" fill="#9BC7B8"/><text x="260" y="1058">Evolutivo</text></g>
+
+<!-- CONTEXT -->
+<rect x="0" y="1110" width="390" height="900" fill="#F0F4F2"/>
+<text x="22" y="1190" class="eyebrow">CONTEXTO OPERACIONAL</text>
+<text x="22" y="1255" class="mh2">Não basta adicionar IA.</text>
+<text x="22" y="1295" class="mh2">É preciso fazê-la funcionar</text>
+<text x="22" y="1335" class="mh2">no contexto da operação.</text>
+<text x="22" y="1383" class="mBody">Uma solução precisa entender processos, sistemas, dados</text>
+<text x="22" y="1404" class="mBody">e regras do negócio para funcionar de verdade.</text>
+<g>
+ <rect x="22" y="1450" width="166" height="190" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <rect x="202" y="1450" width="166" height="190" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <rect x="22" y="1656" width="166" height="190" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <rect x="202" y="1656" width="166" height="190" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <g fill="#E7F2EC"><circle cx="53" cy="1492" r="16"/><circle cx="233" cy="1492" r="16"/><circle cx="53" cy="1698" r="16"/><circle cx="233" cy="1698" r="16"/></g>
+ <g fill="none" stroke="#348C6F" stroke-width="1.4" stroke-linecap="round"><path d="M45 1492h16M53 1484v16M225 1487h16v10h-16zM45 1690h16v16H45zM225 1692h16m-16 7h16"/></g>
+ <text x="42" y="1535" class="meta">01 / FLUXOS</text><text x="42" y="1575" class="mobcardtitle">Processos</text><text x="42" y="1594" class="mobcardtitle">manuais</text>
+ <text x="222" y="1535" class="meta">02 / AMBIENTE</text><text x="222" y="1575" class="mobcardtitle">Sistemas</text><text x="222" y="1594" class="mobcardtitle">fragmentados</text>
+ <text x="42" y="1741" class="meta">03 / DADOS</text><text x="42" y="1781" class="mobcardtitle">Informação</text><text x="42" y="1800" class="mobcardtitle">sem contexto</text>
+ <text x="222" y="1741" class="meta">04 / REGRAS</text><text x="222" y="1781" class="mobcardtitle">Exceções</text><text x="222" y="1800" class="mobcardtitle">do negócio</text>
+</g>
+<text x="22" y="1900" class="mBody">Exemplos de contextos que podem exigir engenharia.</text>
+
+<!-- CAPABILITIES -->
+<rect x="0" y="2010" width="390" height="840" fill="#FFFFFF"/>
+<text x="22" y="2090" class="eyebrow">O QUE DESENVOLVEMOS</text>
+<text x="22" y="2150" class="mh2">Tecnologia construída</text>
+<text x="22" y="2190" class="mh2">para a necessidade real.</text>
+<g>
+ <rect x="22" y="2130" width="346" height="150" rx="17" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="2160" class="meta">01 / CAPACIDADE</text>
+ <rect x="42" y="2180" width="42" height="42" rx="12" fill="#E7F2EC"/>
+ <g transform="translate(52 2190) scale(.83)" fill="none" stroke="#348C6F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-6 6v2a3 3 0 0 0 3 3h1v3h4v-3h1a3 3 0 0 0 3-3V9a6 6 0 0 0-6-6Z"/><path d="M9 9h.01M15 9h.01M9 13h6M10 17v3m4-3v3"/></g>
+ <text x="100" y="2207" class="mobcardtitle">Agentes inteligentes</text>
+ <text x="42" y="2250" class="mobcardbody">Agentes com contexto, ferramentas e limites definidos.</text>
+</g><g>
+ <rect x="22" y="2302" width="346" height="150" rx="17" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="2332" class="meta">02 / CAPACIDADE</text>
+ <rect x="42" y="2352" width="42" height="42" rx="12" fill="#E7F2EC"/>
+ <g transform="translate(52 2362) scale(.83)" fill="none" stroke="#348C6F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/><path d="M10 7h4a3 3 0 0 1 3 3v4M14 17h-4a3 3 0 0 1-3-3v-4"/></g>
+ <text x="100" y="2379" class="mobcardtitle">Automação de processos</text>
+ <text x="42" y="2422" class="mobcardbody">Etapas recorrentes conectadas às regras e aos dados.</text>
+</g><g>
+ <rect x="22" y="2474" width="346" height="150" rx="17" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="2504" class="meta">03 / CAPACIDADE</text>
+ <rect x="42" y="2524" width="42" height="42" rx="12" fill="#E7F2EC"/>
+ <g transform="translate(52 2534) scale(.83)" fill="none" stroke="#348C6F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m7 7 3 3m7-3-3 3m-7 7 3-3m7 3-3-3"/></g>
+ <text x="100" y="2551" class="mobcardtitle">Integrações e workflows</text>
+ <text x="42" y="2594" class="mobcardbody">Aplicações, dados e serviços em fluxos integrados.</text>
+</g><g>
+ <rect x="22" y="2646" width="346" height="150" rx="17" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="2676" class="meta">04 / CAPACIDADE</text>
+ <rect x="42" y="2696" width="42" height="42" rx="12" fill="#E7F2EC"/>
+ <g transform="translate(52 2706) scale(.83)" fill="none" stroke="#348C6F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></g>
+ <text x="100" y="2723" class="mobcardtitle">Sistemas sob medida</text>
+ <text x="42" y="2766" class="mobcardbody">Componentes e software para necessidades específicas.</text>
+</g>
+<text x="22" y="2820" class="mBody">A solução é definida pelo problema, não por um catálogo fechado.</text>
+
+<!-- PROCESS -->
+<rect x="0" y="2850" width="390" height="1220" fill="#F0F4F2"/>
+<text x="22" y="2930" class="eyebrow">COMO TRABALHAMOS</text>
+<text x="22" y="2990" class="mh2">Da necessidade à</text>
+<text x="22" y="3030" class="mh2">solução em produção.</text>
+<text x="22" y="3075" class="mBody">Etapas definidas conforme o escopo de cada projeto.</text>
+<g>
+ <rect x="22" y="3270" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3312" r="19" fill="#E7F2EC"/><text x="55" y="3317" text-anchor="middle" class="stepno">01</text>
+ <text x="88" y="3317" class="mobstepname">Entendimento</text>
+ <text x="42" y="3364" class="mobstepbody">Contexto, processo, regras e necessidade.</text>
+ <text x="42" y="3380" class="meta">ETAPA DO PROJETO</text>
+</g><g>
+ <rect x="22" y="3420" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3462" r="19" fill="#E7F2EC"/><text x="55" y="3467" text-anchor="middle" class="stepno">02</text>
+ <text x="88" y="3467" class="mobstepname">Arquitetura</text>
+ <text x="42" y="3514" class="mobstepbody">Abordagem técnica, componentes, limites e critérios.</text>
+ <text x="42" y="3530" class="meta">ETAPA DO PROJETO</text>
+</g><g>
+ <rect x="22" y="3570" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3612" r="19" fill="#E7F2EC"/><text x="55" y="3617" text-anchor="middle" class="stepno">03</text>
+ <text x="88" y="3617" class="mobstepname">Desenvolvimento</text>
+ <text x="42" y="3664" class="mobstepbody">Agentes, automações, sistemas e integrações.</text>
+ <text x="42" y="3680" class="meta">ETAPA DO PROJETO</text>
+</g><g>
+ <rect x="22" y="3720" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3762" r="19" fill="#E7F2EC"/><text x="55" y="3767" text-anchor="middle" class="stepno">04</text>
+ <text x="88" y="3767" class="mobstepname">Avaliação e implantação</text>
+ <text x="42" y="3814" class="mobstepbody">Testes, validação e entrada em produção.</text>
+ <text x="42" y="3830" class="meta">ETAPA DO PROJETO</text>
+</g><g>
+ <rect x="22" y="3870" width="346" height="128" rx="16" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <circle cx="55" cy="3912" r="19" fill="#E7F2EC"/><text x="55" y="3917" text-anchor="middle" class="stepno">05</text>
+ <text x="88" y="3917" class="mobstepname">Manutenção e evolução</text>
+ <text x="42" y="3964" class="mobstepbody">Acompanhamento técnico quando contratado.</text>
+ <text x="42" y="3980" class="meta">QUANDO CONTRATADA</text>
+</g>
+<rect x="22" y="4040" width="346" height="1" fill="#DCE7E2"/>
+
+<!-- INTEGRATION -->
+<rect x="0" y="4070" width="390" height="960" fill="#FFFFFF"/>
+<text x="22" y="4150" class="eyebrow">INTEGRAÇÃO E ARQUITETURA</text>
+<text x="22" y="4210" class="mh2">Conectada ao trabalho</text>
+<text x="22" y="4250" class="mh2">que já acontece.</text>
+<text x="22" y="4295" class="mBody">A arquitetura considera os sistemas, dados, ferramentas</text>
+<text x="22" y="4316" class="mBody">e regras que fazem parte da operação da empresa.</text>
+<rect x="22" y="4360" width="346" height="460" rx="22" fill="#F7FAF8" stroke="#DCE7E2"/>
+<text x="42" y="4400" class="meta">AMBIENTE DE SISTEMAS · EXEMPLO</text>
+<g stroke="#9BC7B8" stroke-width="2" stroke-dasharray="5 6" fill="none">
+ <path d="M195 4600L91 4490M195 4600L299 4490M195 4600L91 4730M195 4600L299 4730"/>
+</g>
+<rect x="42" y="4450" width="100" height="68" rx="12" fill="#FFFFFF" stroke="#DCE7E2"/><text x="92" y="4475" text-anchor="middle" class="meta">SISTEMA</text><text x="92" y="4500" class="mobcardtitle" text-anchor="middle">CRM</text>
+<rect x="248" y="4450" width="100" height="68" rx="12" fill="#FFFFFF" stroke="#DCE7E2"/><text x="298" y="4475" text-anchor="middle" class="meta">SISTEMA</text><text x="298" y="4500" class="mobcardtitle" text-anchor="middle">ERP</text>
+<rect x="42" y="4700" width="100" height="68" rx="12" fill="#FFFFFF" stroke="#DCE7E2"/><text x="92" y="4725" text-anchor="middle" class="meta">CANAL</text><text x="92" y="4750" class="mobcardtitle" text-anchor="middle">Mensagens</text>
+<rect x="248" y="4700" width="100" height="68" rx="12" fill="#FFFFFF" stroke="#DCE7E2"/><text x="298" y="4725" text-anchor="middle" class="meta">FONTE</text><text x="298" y="4750" class="mobcardtitle" text-anchor="middle">Dados</text>
+<circle cx="195" cy="4600" r="61" fill="#E4F0EA" stroke="#9BC7B8" stroke-width="2"/><circle cx="195" cy="4600" r="45" fill="#FFFFFF" stroke="#DCE7E2"/>
+<text x="195" y="4595" text-anchor="middle" class="meta">NÚCLEO</text><text x="195" y="4620" text-anchor="middle" class="mobcardtitle">Solução</text>
+<rect x="42" y="4785" width="306" height="28" rx="8" fill="#E7F2EC"/><text x="195" y="4804" text-anchor="middle" font-size="8" font-weight="600" fill="#305B4F">Exemplo conceitual — sem status de conexão.</text>
+
+<!-- EVOLUTION -->
+<rect x="0" y="5030" width="390" height="950" fill="url(#mDeep)"/>
+<ellipse cx="320" cy="5580" rx="180" ry="250" fill="url(#mGlow)" opacity=".2"/>
+<text x="22" y="5110" class="eyebrowlight">CONSTRUÍDO PARA EVOLUIR</text>
+<text x="22" y="5170" class="mh2light">Cada solução pode</text>
+<text x="22" y="5210" class="mh2light">abrir caminho para</text>
+<text x="22" y="5250" class="mh2light">a próxima.</text>
+<text x="22" y="5295" class="mBodyLight">Componentes, integrações e padrões podem ser</text>
+<text x="22" y="5316" class="mBodyLight">reutilizados quando existe repetição real e</text>
+<text x="22" y="5337" class="mBodyLight">viabilidade técnica.</text>
+<g>
+ <rect x="22" y="5380" width="346" height="112" rx="15" fill="#FFFFFF" fill-opacity=".06" stroke="#9BC7B8" stroke-opacity=".3"/>
+ <text x="42" y="5412" class="eyebrowlight">01</text><text x="42" y="5444" font-size="15" font-weight="700" fill="#FFFFFF">Projeto específico</text><text x="42" y="5470" font-size="10" fill="#C6D5CE">Contexto e regras de uma operação.</text>
+ <path d="M195 5492v18" stroke="#9BC7B8" stroke-width="2" stroke-dasharray="3 4"/>
+ <rect x="22" y="5512" width="346" height="112" rx="15" fill="#FFFFFF" fill-opacity=".075" stroke="#9BC7B8" stroke-opacity=".38"/>
+ <text x="42" y="5544" class="eyebrowlight">02</text><text x="42" y="5576" font-size="15" font-weight="700" fill="#FFFFFF">Padrões identificados</text><text x="42" y="5602" font-size="10" fill="#C6D5CE">Partes que se repetem.</text>
+ <path d="M195 5624v18" stroke="#9BC7B8" stroke-width="2" stroke-dasharray="3 4"/>
+ <rect x="22" y="5644" width="346" height="112" rx="15" fill="#FFFFFF" fill-opacity=".095" stroke="#9BC7B8" stroke-opacity=".44"/>
+ <text x="42" y="5676" class="eyebrowlight">03</text><text x="42" y="5708" font-size="15" font-weight="700" fill="#FFFFFF">Componentes reutilizáveis</text><text x="42" y="5734" font-size="10" fill="#C6D5CE">Módulos, integrações, padrões e testes.</text>
+ <path d="M195 5756v18" stroke="#9BC7B8" stroke-width="2" stroke-dasharray="3 4"/>
+ <rect x="22" y="5776" width="346" height="112" rx="15" fill="#9BC7B8" fill-opacity=".17" stroke="#9BC7B8" stroke-opacity=".52"/>
+ <text x="42" y="5808" class="eyebrowlight">04</text><text x="42" y="5840" font-size="15" font-weight="700" fill="#FFFFFF">Capacidades configuráveis</text><text x="42" y="5866" font-size="10" fill="#E0EEE7">Possibilidade de evolução.</text>
+</g>
+<text x="22" y="5930" font-size="10" fill="#B2D6C9">REUTILIZAÇÃO É UMA OPORTUNIDADE, NÃO UMA GARANTIA.</text>
+
+<!-- RESPONSIBILITIES -->
+<rect x="0" y="5980" width="390" height="1030" fill="#F0F4F2"/>
+<text x="22" y="6060" class="eyebrow">MODELO DE TRABALHO</text>
+<text x="22" y="6120" class="mh2">Você conduz o negócio.</text>
+<text x="22" y="6160" class="mh2">A Napse cuida da</text>
+<text x="22" y="6200" class="mh2">engenharia.</text>
+<text x="22" y="6245" class="mBody">Responsabilidades complementares e claras.</text>
+<rect x="22" y="6290" width="346" height="270" rx="18" fill="#FFFFFF" stroke="#DCE7E2"/>
+<rect x="42" y="6310" width="40" height="40" rx="12" fill="#E7F2EC"/><text x="62" y="6336" text-anchor="middle" font-size="12" font-weight="700" fill="#348C6F">01</text>
+<text x="96" y="6337" font-size="18" font-weight="700" fill="#10201C">Sua empresa</text>
+<g font-size="11" fill="#53615C"><circle cx="49" cy="6390" r="3" fill="#348C6F"/><text x="63" y="6394">Define regras e prioridades do negócio.</text><circle cx="49" cy="6442" r="3" fill="#348C6F"/><text x="63" y="6446">Conduz a operação empresarial.</text><circle cx="49" cy="6494" r="3" fill="#348C6F"/><text x="63" y="6498">Administra o uso da solução.</text></g>
+<rect x="22" y="6580" width="346" height="300" rx="18" fill="#FFFFFF" stroke="#DCE7E2"/>
+<rect x="42" y="6600" width="40" height="40" rx="12" fill="#E7F2EC"/><text x="62" y="6626" text-anchor="middle" font-size="12" font-weight="700" fill="#348C6F">02</text>
+<text x="96" y="6627" font-size="18" font-weight="700" fill="#10201C">Napse</text>
+<g font-size="11" fill="#53615C"><circle cx="49" cy="6680" r="3" fill="#348C6F"/><text x="63" y="6684">Investiga, projeta e desenvolve.</text><circle cx="49" cy="6732" r="3" fill="#348C6F"/><text x="63" y="6736">Integra, testa e implanta.</text><circle cx="49" cy="6784" r="3" fill="#348C6F"/><text x="63" y="6788">Mantém tecnicamente quando contratada.</text></g>
+
+<!-- FAQ -->
+<rect x="0" y="7010" width="390" height="820" fill="#FFFFFF"/>
+<text x="22" y="7090" class="eyebrow">PERGUNTAS FREQUENTES</text>
+<text x="22" y="7150" class="mh2">Antes de começar.</text>
+<g>
+ <rect x="22" y="7135" width="346" height="102" rx="13" fill="#F7FAF8" stroke="#DCE7E2"/>
+ <text x="42" y="7170" class="mobfaqtitle">O que a Napse desenvolve?</text>
+ <circle cx="340" cy="7160" r="13" fill="#E7F2EC"/><text x="340" y="7165" class="faqplus" text-anchor="middle">−</text>
+ <text x="42" y="7200" class="mobfaqbody">Agentes de IA, automações, integrações, workflows e sistemas sob medida para necessidades oper…</text>
+</g><g>
+ <rect x="22" y="7247" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="7282" class="mobfaqtitle">A Napse trabalha com soluções personalizadas?</text>
+ <circle cx="340" cy="7272" r="13" fill="#E7F2EC"/><text x="340" y="7277" class="faqplus" text-anchor="middle">+</text>
+ 
+</g><g>
+ <rect x="22" y="7359" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="7394" class="mobfaqtitle">É possível integrar sistemas que já utilizamos?</text>
+ <circle cx="340" cy="7384" r="13" fill="#E7F2EC"/><text x="340" y="7389" class="faqplus" text-anchor="middle">+</text>
+ 
+</g><g>
+ <rect x="22" y="7471" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="7506" class="mobfaqtitle">Quem opera a solução depois da implantação?</text>
+ <circle cx="340" cy="7496" r="13" fill="#E7F2EC"/><text x="340" y="7501" class="faqplus" text-anchor="middle">+</text>
+ 
+</g><g>
+ <rect x="22" y="7583" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="7618" class="mobfaqtitle">Como começa um projeto?</text>
+ <circle cx="340" cy="7608" r="13" fill="#E7F2EC"/><text x="340" y="7613" class="faqplus" text-anchor="middle">+</text>
+ 
+</g>
+
+<!-- FINAL CTA & FOOTER -->
+<rect x="0" y="7830" width="390" height="770" fill="url(#mDeep)"/>
+<ellipse cx="300" cy="8040" rx="180" ry="180" fill="url(#mGlow)" opacity=".2"/>
+<text x="22" y="7910" class="eyebrowlight">VAMOS CONVERSAR</text>
+<text x="22" y="7975" class="mh2light">Qual processo da sua</text>
+<text x="22" y="8015" class="mh2light">empresa poderia</text>
+<text x="22" y="8055" class="mh2light">funcionar melhor?</text>
+<text x="22" y="8100" class="mBodyLight">A primeira conversa é gratuita. Conte o que</text>
+<text x="22" y="8121" class="mBodyLight">sua operação precisa.</text>
+<rect x="22" y="8160" width="346" height="54" rx="12" fill="url(#mMint)"/>
+<text x="195" y="8193" text-anchor="middle" font-size="12" font-weight="700" fill="#09231A">Conversar sobre meu projeto</text>
+<path d="M22 8250h346" stroke="#9BC7B8" stroke-opacity=".25"/>
+<image href="../../assets/image%287%29.png" x="22" y="8280" width="140" height="47" preserveAspectRatio="xMidYMid meet"/>
+<text x="22" y="8365" class="footlabel">EXPLORAR</text><text x="22" y="8395" class="footlink">Capacidades · Como trabalhamos · Engenharia</text>
+<text x="22" y="8435" class="footlabel">INFORMAÇÕES</text><text x="22" y="8465" class="footlink">FAQ · Contato</text>
+<text x="22" y="8550" font-size="9" fill="#7C8984">© Napse Digital Solutions</text>
+</svg>

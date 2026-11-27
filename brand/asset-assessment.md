@@ -1,0 +1,69 @@
+# Avaliação conjunta dos ativos visuais — Napse
+
+> **Etapa:** avaliação de adequação e planejamento de aplicação para os mockups de alta fidelidade.  
+> **Fonte:** inventário e manifesto dos seis PNGs presentes na branch `main`, briefing, identidade visual, Design Kit v1 e referências recebidas.
+
+## 1. Síntese
+
+Os ativos cumprem papéis complementares e não devem competir entre si:
+
+- **Identidade:** o lockup horizontal assina a experiência e estabelece reconhecimento.
+- **Protagonismo:** o personagem 3D dá singularidade ao hero e deve continuar reconhecível em qualquer viewport.
+- **Atmosfera:** o background de ondas dá profundidade e continuidade cromática.
+- **Referência:** as screenshots ajudam a compreender a composição desejada, mas não definem a copy nem validam alegações comerciais.
+
+A composição resultante deve concentrar o impacto visual no hero e reduzir a intensidade gráfica nas seções explicativas.
+
+## 2. Avaliação por ativo
+
+| Ativo | Dados registrados | Papel no mockup | Avaliação e cuidados |
+|---|---|---|---|
+| `image(7).png` | PNG RGBA, 2048 × 682, lockup horizontal transparente | Header e footer | Proporção 3:1 adequada para assinatura horizontal. Usar como imagem de marca, sem reconstruir ou alterar o wordmark. |
+| `c3515b6b-178b-4956-8c9c-cc7bce3b9399.png` | PNG, 2048 × 682, variante de lockup com fundo escuro | Alternativa de referência | Não é necessário duplicar a assinatura quando o PNG transparente já atende à composição. Preservar como variante recebida. |
+| `image(6).png` | PNG RGBA, 1024 × 1536, personagem vertical | Elemento principal do hero | Proporção 2:3 favorece um recorte de busto alto. No desktop, ocupa a coluna visual direita; no mobile, fica abaixo da mensagem e dos CTAs. Não cortar cérebro, rosto, jaqueta ou identificação da marca. |
+| `Ondas futurísticas em tons de verde.png` | PNG, 1672 × 941, background horizontal | Fundo do hero | Proporção próxima de 16:9 e dimensão adequada para a atmosfera do hero em desktop. Aplicar overlay escuro para proteger a leitura; definir crop próprio para mobile. |
+| `cbdcf4a1-d76c-4e60-9e99-3812c25da6fe.png` | PNG, 1672 × 941, screenshot de hero | Referência de composição | Consultar para hierarquia e relação entre header, conteúdo e personagem; não reutilizar como interface final. |
+| `2c4622ec-7401-4770-8a15-e9fbd2e2a92f.png` | PNG, 941 × 1672, screenshot de homepage completa | Referência de ritmo e organização | Consultar para ritmo da página e repertório de seções; revisar toda copy, prova social, números, produtos e integrações antes de reaproveitar qualquer ideia. |
+
+## 3. Relação entre os três ativos principais
+
+### Logotipo + personagem
+
+O lockup horizontal funciona melhor em escala contida no header. O personagem deve manter a maior massa visual do hero. Não ampliar a logo a ponto de competir com o rosto e o cérebro luminoso.
+
+### Personagem + ondas
+
+O fundo fornece ambiente, não deve transformar-se em ruído. O personagem precisa permanecer em primeiro plano. No desktop, a iluminação das ondas deve favorecer a silhueta sem reduzir a legibilidade da coluna de texto. No mobile, o recorte deve privilegiar personagem inteiro ou busto reconhecível, nunca apenas um fragmento do rosto.
+
+### Logotipo + paleta
+
+O PNG transparente é a opção de referência para header e footer escuros. Os valores cromáticos do Design Kit v1 permanecem inalterados; não extrair novas cores das screenshots para substituir tokens aprovados.
+
+## 4. Decisões de aplicação nos mockups
+
+1. Hero escuro com ondas como atmosfera e personagem à direita no desktop.
+2. Em mobile, conteúdo e CTAs aparecem antes do personagem, que é reposicionado abaixo.
+3. Header e footer utilizam o lockup horizontal fornecido.
+4. Seções explicativas alternam canvas/off-white e branco para criar pausa visual.
+5. Painel escuro de evolução reutiliza a paleta, mas não precisa repetir o personagem.
+6. Diagramas usam categorias genéricas (CRM, ERP, Mensageria e Dados), explicitamente conceituais.
+7. Screenshots permanecem fora da arte final; servem somente como referência.
+
+## 5. Integridade de conteúdo
+
+Foram excluídos dos mockups elementos da referência original sem evidência disponível:
+
+- logos de clientes e marcas apresentadas como parceiros;
+- métricas de produtividade, precisão, economia ou disponibilidade;
+- avaliações, estrelas e depoimentos;
+- estados “Conectado” para integrações não validadas;
+- promessa de plataforma ou catálogo de agentes já disponível;
+- promessa de autonomia total ou de operação sem erros.
+
+As categorias de capacidade são apresentadas como engenharia sob medida, não como um catálogo fechado de produtos.
+
+## 6. Limitação de validação desta etapa
+
+Os nomes, dimensões, formatos, tamanhos e funções dos arquivos foram conferidos no manifesto e nos documentos do repositório. Contudo, nesta sessão, a conexão de arquivos do GitHub não disponibilizou os bytes das imagens PNG para inspeção pixel a pixel. Por isso, os mockups referenciam os PNGs originais diretamente, sem modificar os arquivos, e a checagem final de crop, proporção percebida, transparência e contraste deverá ser feita com as imagens renderizadas no navegador/editor vetorial.
+
+Essa limitação não altera as decisões de papel e hierarquia descritas acima, mas impede declarar concluída a revisão visual de detalhe dos pixels dos arquivos-fonte.

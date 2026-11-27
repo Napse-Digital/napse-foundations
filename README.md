@@ -21,13 +21,16 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 | [content/claims-register.md](./content/claims-register.md) | Registro do que pode ou não ser afirmado sem evidência. |
 | [brand/visual-identity.md](./brand/visual-identity.md) | Fundamentos da identidade visual. |
 | [brand/art-direction.md](./brand/art-direction.md) | Direção de arte da homepage. |
+| [brand/asset-assessment.md](./brand/asset-assessment.md) | Avaliação conjunta dos ativos e plano de aplicação. |
 | [brand/moodboard.md](./brand/moodboard.md) | Repertório e referências visuais. |
 | [design/design.md](./design/design.md) | Fundamentos de interface e sistema visual. |
 | [design/ui-kit.md](./design/ui-kit.md) | Componentes, variantes e regras de uso. |
 | [design/design-tokens.json](./design/design-tokens.json) | Tokens de cor, tipografia, espaçamento, raios e motion. |
+| [design/mockup-rationale.md](./design/mockup-rationale.md) | Decisões visuais e responsivas dos mockups. |
 | [ux/sitemap.md](./ux/sitemap.md) | Arquitetura inicial da informação. |
 | [ux/interaction-spec.md](./ux/interaction-spec.md) | Comportamento dos elementos interativos. |
 | [interfaces/wireframes](./interfaces/wireframes/) | Wireframes estruturais desktop e mobile em SVG. |
+| [interfaces/mockups](./interfaces/mockups/) | Mockups de alta fidelidade desktop e mobile em SVG. |
 
 ## Materiais-fonte
 
@@ -36,7 +39,6 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 - [Manifesto de ativos](./assets/ASSET-MANIFEST.md) — caminhos, tamanhos e identificadores GitHub dos seis PNGs presentes.
 - [Checksums das fontes](./assets/SOURCE-CHECKSUMS.sha256.txt) — hashes SHA-256 calculados no recebimento original.
 - [Design Kit v1 — fonte organizada](./design-kit/v1-source/README.md) — arquivos textuais extraídos e preservados.
-- [README original do Design Kit](./design-kit/v1-source/README.original.md) — arquivo-fonte original.
 - [Prompt visual original](./references/homepage-visual-prompt-original.md) — cópia arquivada do prompt original.
 - [Brief criativo adaptado](./references/homepage-prompt-adapted.md) — reinterpretação do prompt conforme o posicionamento e SEO da Napse.
 - [Materiais-fonte](./references/source-materials.md) — relação entre arquivos originais e documentos derivados.
@@ -59,44 +61,36 @@ napse-foundations/
 ├── briefing.md
 ├── seo-strategy.md
 ├── assets/
-│   ├── README.md
-│   ├── ASSET-MANIFEST.md
-│   ├── SOURCE-CHECKSUMS.sha256.txt
-│   ├── image(6).png
-│   ├── image(7).png
-│   ├── c3515b6b-178b-4956-8c9c-cc7bce3b9399.png
-│   ├── Ondas futurísticas em tons de verde.png
-│   ├── cbdcf4a1-d76c-4e60-9e99-3812c25da6fe.png
-│   └── 2c4622ec-7401-4770-8a15-e9fbd2e2a92f.png
 ├── brand/
 ├── content/
 ├── design/
 ├── design-kit/
 ├── references/
 ├── interfaces/
+│   ├── wireframes/
+│   └── mockups/
 └── ux/
 ```
 
 ## Estado do trabalho
 
-- [x] Briefing inicial.
+- [x] Briefing, posicionamento e modelo de oferta.
 - [x] Estratégia inicial de SEO e mapa semântico por seção.
 - [x] Arquitetura de conteúdo e primeira redação da homepage.
 - [x] Metadados, voz/tom e registro de claims.
 - [x] Inventário de ativos, identidade visual e direção de arte.
+- [x] Avaliação estrutural dos seis ativos e plano de aplicação.
 - [x] Moodboard documental.
 - [x] Design Foundations, UI Kit e tokens.
 - [x] Arquivos textuais do Design Kit v1 extraídos e preservados.
 - [x] Seis ativos PNG adicionados e verificados no GitHub.
 - [x] Prompt original arquivado e prompt criativo adaptado.
-- [x] Sitemap, interação e wireframe estrutural textual.
+- [x] Sitemap, interação e wireframe estrutural.
 - [x] Wireframes estruturais desktop e mobile em SVG.
-- [x] Diretrizes de responsividade e motion.
-- [ ] Pesquisa de palavras-chave com dados de ferramenta.
-- [ ] Revisão visual dos wireframes com os PNGs originais.
-- [ ] Mockups de alta fidelidade desktop e mobile.
-- [ ] Refinamento final do Design System e estados dos componentes.
-- [ ] Revisão final de conteúdo, SEO e consistência visual.
+- [x] Mockups de alta fidelidade desktop e mobile em SVG.
+- [ ] Revisão visual final dos PNGs renderizados nos mockups.
+- [ ] Confirmação do destino final do CTA principal.
+- [ ] Revisão de copy, acessibilidade e consistência visual após validação.
 
 ## Manutenção
 
