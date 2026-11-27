@@ -1,146 +1,150 @@
 # Direção de arte — Homepage Napse
 
-> **Escopo:** orientação visual para os wireframes e mockups da homepage.  
-> **Status:** direção estabelecida a partir das referências e ativos fornecidos.  
-> **Referências:** [Inventário de ativos](./asset-inventory.md) · [Identidade visual](./visual-identity.md).
+> **Status:** direção normativa para a próxima geração visual.  
+> **Fonte de verdade:** [Creative Engineering Spec](../design/creative-engineering-spec.md).  
+> **Sistema de background:** [Background Continuity System](../design/background-continuity-system.md).
 
 ## 1. Conceito central
 
-**Inteligência operacional com presença visual orgânica e precisão técnica.**
+**Inteligência em movimento, construída com precisão.**
 
-A homepage deve combinar estética enterprise sofisticada, tecnologia avançada, minimalismo editorial, formas biomórficas e iluminação cinematográfica.
+A Napse deve parecer uma empresa de engenharia contemporânea que domina sistemas complexos e transforma capacidade técnica em operação real. A página precisa ser premium, sensual e inteligente, com presença visual orgânica, profundidade cinematográfica e precisão editorial.
 
-A linguagem visual parte dos próprios ativos fornecidos: o logotipo Napse, a paleta verde, o background de ondas e o personagem 3D.
+O design não pode parecer um template SaaS genérico nem um conjunto de seções bonitas que não conversam entre si. Cada imagem, onda, linha, tipografia e espaço precisa ter uma função no mesmo argumento visual.
 
-## 2. Paleta e atmosfera
+## 2. Nexo causal dos ativos
 
-Preservar a paleta do Design Kit v1:
-- Deep Forest `#081715`;
-- Dark Emerald `#1E443A`;
-- Forest `#305B4F`;
-- Muted Green `#556A65`;
-- Sage `#6D9E8F`;
-- Mint `#9BC7B8`;
-- Pale Mint `#B2D6C9`;
-- Accent `#348C6F`;
-- Canvas `#F0F4F2`;
-- White `#FFFFFF`.
+Os três elementos centrais não são independentes:
 
-O hero deverá utilizar ambiente escuro, iluminação menta/esmeralda e ondas orgânicas. As seções seguintes podem alternar áreas claras e painéis escuros com função narrativa.
+- **Lockup oficial:** identifica e assina a experiência.
+- **Personagem 3D fornecido:** representa a presença tecnológica da Napse e dá singularidade ao hero.
+- **Ondas esmeralda:** formam o ambiente de inteligência/energia no qual a marca e o personagem existem.
 
-## 3. Hero: composição principal
+A tipografia editorial e os diagramas de engenharia conectam essa atmosfera visual às capacidades reais da empresa. Nenhum elemento deve aparecer como adesivo, card de decoração ou imagem aleatória.
 
-### Personagem 3D obrigatório
+## 3. Paleta e atmosfera
 
-O personagem 3D fornecido é o elemento protagonista do hero. Deve aparecer na composição final da landing page, sem substituição por outro personagem ou ilustração genérica.
+Preservar sem alteração os tokens oficiais do Design Kit v1:
+- Deep Forest #081715;
+- Dark Emerald #1E443A;
+- Forest #305B4F;
+- Muted Green #556A65;
+- Sage #6D9E8F;
+- Mint #9BC7B8;
+- Pale Mint #B2D6C9;
+- Accent #348C6F;
+- Canvas #F0F4F2;
+- White #FFFFFF;
+- Ink #10201C;
+- Body #53615C;
+- Muted #7C8984;
+- Line #DCE7E2.
 
-**Composição desktop:**
-- personagem ocupando principalmente o lado direito;
-- busto em escala grande;
-- orientação do rosto voltada levemente à esquerda;
-- cérebro e crânio translúcido claramente visíveis;
-- jaqueta branca e emblema Napse visíveis;
-- luz menta/esmeralda integrada ao ambiente.
+A direção padrão da próxima homepage é predominantemente escura, usando Deep Forest como base contínua. Os tons claros entram como acentos, ações, texto ou superfícies controladas. Não alternar faixas completas de branco/canvas e dark emerald sem necessidade narrativa.
 
-**Composição mobile:**
-- reposicionar e redimensionar para preservar rosto e cérebro;
-- manter o texto e o CTA como primeiro foco de leitura;
-- evitar cortes que eliminem o reconhecimento do personagem;
-- garantir que a imagem não provoque sobreposição com título ou controles.
+Não introduzir roxo, violeta, rosa, azul elétrico ou cores de outra marca.
 
-### Background de ondas
+## 4. Um único background contínuo
 
-O arquivo de ondas fornecido deve formar a atmosfera do hero. Utilizar o mesmo espectro cromático e a iluminação da fonte. Crop e posição podem variar por breakpoint, mas não alterar sua linguagem cromática.
+A atmosfera deve existir atrás de header, hero, conteúdo, integrações, FAQ, CTA e footer. A mudança entre seções é apenas a mudança de conteúdo; não é o encerramento e reinício do fundo.
 
-### Header
+- Usar um único campo global.
+- Deixar sections transparentes por padrão.
+- Fazer transições de luz e cor por gradientes longos e máscaras suaves.
+- Não cortar o fundo em retângulos por seção.
+- Não deixar margens laterais, áreas vazias, barras brancas ou costuras.
+- Não repetir o mesmo PNG em blocos.
+- Não esticar o asset original para cobrir a página inteira.
+- Não introduzir cards com background próprio como substituto de continuidade.
 
-- lockup fornecido da Napse;
-- navegação minimalista;
-- CTA de contato em menta;
-- superfície escura integrada ao hero.
+O PNG original continua preservado como referência de cor, curvas e luz. A extensão vertical deve ser arte nova, em SVG procedural ou um campo global de Three.js/GLSL, com fallback estático equivalente.
 
-## 4. Transição para as áreas claras
+## 5. Hero
 
-O ambiente escuro deve evoluir para canvas/off-white com uma transição deliberada. O objetivo é manter a continuidade da experiência e oferecer conforto de leitura.
+### Desktop
 
-Usar:
-- superfícies brancas;
-- bordas sutis;
-- sombras controladas;
-- títulos escuros;
-- corpo de texto em tons muted;
-- detalhes mint e emerald.
+- Header integrado ao background global, sem faixa independente.
+- Lockup oficial à esquerda.
+- Navegação reduzida e CTA primário no contexto de fundo escuro.
+- Copy à esquerda em uma coluna de leitura controlada.
+- Personagem grande à direita, reconhecível e sem distorção.
+- A luz/onda deve interagir com o recorte do personagem.
+- A região inferior do personagem e do fundo se mistura ao campo geral, sem borda horizontal.
 
-## 5. Linguagem de componentes
+Preservar:
+- crânio translúcido;
+- cérebro verde luminoso;
+- face e peças mecânicas;
+- jaqueta branca;
+- identificação da marca na jaqueta.
 
-- cards claros com bordas finas e sombra discreta;
-- cards escuros em painéis de destaque;
-- badges curtos;
-- ícones lineares consistentes;
-- CTAs com hierarquia clara;
-- diagramas limpos e funcionais.
+### Mobile
 
-Glassmorphism deve ser usado de forma seletiva. Não transformar todos os cards em vidro.
+- Header compacto e acessível.
+- Copy e CTA antes do personagem.
+- Personagem aparece abaixo do primeiro bloco de mensagem.
+- Manter cabeça/cérebro e identificação da jaqueta visíveis.
+- Reenquadrar o fundo sem criar um retângulo de imagem isolado.
+- Continuar o mesmo campo visual no conteúdo abaixo.
 
-## 6. Diagramas e integrações
+## 6. Layout e composição
 
-A referência visual sugere um painel com um símbolo central conectado a sistemas. A composição poderá ser aproveitada, mas seus rótulos deverão ser verdadeiros.
+- Grid coerente de 12 colunas desktop, 8 tablet e 4 mobile.
+- Alinhamentos laterais comuns entre header, headings, copy, diagramas e footer.
+- Ritmo vertical generoso, mas sem áreas mortas.
+- Tipografia é elemento de composição e hierarquia.
+- Usar colunas editoriais, timelines e diagramas quando explicam melhor que cards.
+- Não converter toda unidade de conteúdo em card.
+- Evitar card dentro de card, badges redundantes e icon tiles repetidos sem função.
+- Um ou poucos elementos dominantes por viewport; o restante sustenta a leitura.
 
-- Usar categorias genéricas (CRM, ERP, mensageria, dados) quando o objetivo for ilustrar possibilidades.
-- Não mostrar “Conectado” sem integração efetivamente confirmada.
-- Não usar logos de fornecedores como se fossem conectores ativos.
-- Preferir relações e fluxos de arquitetura que ajudem o visitante a entender a capacidade de engenharia da Napse.
+## 7. Botões e cor sem redundância
 
-## 7. Processo e capacidades
+O botão deve contrastar com o fundo:
+- CTA primário sobre Deep Forest/Dark Emerald: Pale Mint #B2D6C9 com texto Ink #10201C.
+- CTA primário sobre Canvas/White: Deep Forest #081715 com texto White #FFFFFF.
+- Secundário em fundo escuro: transparente, label Pale Mint e borda menta contida.
+- Secundário em fundo claro: transparente, label Deep Forest e borda Forest/Dark Emerald.
+- Terciário: link de texto contextual.
 
-Capacidades podem ser apresentadas em cards com ícones, descrição curta e espaçamento consistente. O processo de engenharia pode ser mostrado em etapas, com leitura simples em desktop e mobile.
+Não usar botão branco sobre branco/canvas, menta sobre pale mint, nem gradiente multicolorido no primary. Ver [Button Color Matrix](../design/button-color-matrix.md).
 
-Os visuais devem reforçar que a Napse desenvolve e implanta soluções sob medida; não devem fazer parecer que existe um catálogo fechado de produtos prontos.
+## 8. Tipografia
 
-## 8. Painéis de tecnologia
+Manrope para títulos/display e Inter para body/interface. Preservar proporções e hierarquia definidas no documento central. Títulos grandes e de impacto; corpo legível e com largura medida; labels curtas e discretas. Não encolher a tipografia para encaixar em grids mal resolvidos.
 
-Painéis escuros podem apresentar:
-- arquitetura;
-- integração;
-- modularidade;
-- componentes reutilizáveis;
-- avaliação e evolução técnica.
+## 9. Níveis de abstração
 
-Esses painéis devem usar os gradientes do kit e ondas de luz como elemento de fundo, mas sem promessas de plataforma disponível.
+A abstração visual deve seguir o que a Napse realmente faz:
+- processos empresariais e regras;
+- contexto, dados e sistemas;
+- agentes e automações;
+- workflows e integrações;
+- capacidades implementadas;
+- avaliação e evolução técnica contratada.
 
-## 9. 3D e motion
+Diagramas são conceituais e devem ser identificados como tal. Não fingir status de conexão, dashboards operacionais, agentes rodando ou integrações ativas.
 
-A imagem fornecida do personagem é um ativo raster e deve ser utilizada como tal. Animação adicional poderá ser considerada posteriormente:
-- movimento ambiente sutil;
-- variações de iluminação discretas;
-- parallax leve, somente se ajudar a experiência.
+## 10. Motion e tecnologia criativa
 
-Qualquer movimento deve preservar a legibilidade, ter fallback estático e respeitar `prefers-reduced-motion`.
+Ondas podem ter micro-movimento lento, contínuo e de baixa amplitude. Three.js e GLSL são recursos possíveis para um único campo procedural compartilhado, nunca um pretexto para colocar canvas em toda section.
 
-Blender e Three.js são alternativas para produção de animação ou cena 3D adicional; não são pré-requisitos para uso da imagem existente.
+SVG/CSS é preferível quando oferece a mesma qualidade. WebGL exige fallback estático, redução para mobile, recursos limpos e suporte a prefers-reduced-motion.
 
-## 10. O que evitar
+## 11. Rejeições visuais
 
-- roxo, violeta, rosa e azul elétrico;
-- personagem substituto;
-- logo provisória do kit;
-- excesso de glow;
-- neon em todos os elementos;
-- efeitos de partículas sem função;
-- glassmorphism indiscriminado;
-- ilustrações genéricas;
-- métricas, logos ou depoimentos sem comprovação;
-- integrações fictícias;
-- excesso de informação por seção.
+Reprovar:
+- background interrompido por sections;
+- espaço branco acidental, linhas cortadas ou lacunas entre containers;
+- imagem esticada ou repetida;
+- cards repetitivos para todo o conteúdo;
+- botões sem contraste com sua superfície;
+- cores redundantes;
+- tipografia comprimida;
+- personagem em escala irrelevante ou recorte que destrói sua identidade;
+- elementos abstratos sem relação com a oferta;
+- neon, partículas e efeitos genéricos sem função.
 
-## 11. Critérios de qualidade
+## 12. Critério de aprovação
 
-A direção estará bem aplicada quando:
-- o personagem fornecido for o protagonista visual do hero;
-- o logotipo fornecido for utilizado corretamente;
-- a paleta do kit estiver preservada;
-- ondas e iluminação criarem profundidade sem reduzir legibilidade;
-- a página equilibrar impacto e clareza;
-- as composições desktop e mobile forem intencionais;
-- a linguagem visual for consistente ao longo das seções.
-
+A direção só está aprovada quando o full-page render parece uma única experiência contínua, os ativos têm nexo causal, tipografia e espaçamentos estão consistentes, os CTAs têm contraste correto e as quatro larguras de validação mantêm a mesma identidade. Aplicar [Visual QA Checklist](../design/visual-qa-checklist.md).
