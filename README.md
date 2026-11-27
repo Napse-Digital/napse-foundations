@@ -35,6 +35,7 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 | [references/agent-skills-stack.md](./references/agent-skills-stack.md) | Skills de design/frontend, motion, 3D, accessibility e QA pesquisadas em inglês. |
 | [ux/sitemap.md](./ux/sitemap.md) | Arquitetura inicial da informação. |
 | [ux/interaction-spec.md](./ux/interaction-spec.md) | Comportamento dos elementos interativos. |
+| [interfaces/background](./interfaces/background/) | Estudos de background contínuo em SVG, por viewport. |
 | [interfaces/wireframes](./interfaces/wireframes/) | Wireframes estruturais desktop e mobile em SVG. |
 | [interfaces/mockups](./interfaces/mockups/) | Mockups de alta fidelidade desktop e mobile em SVG. |
 
@@ -89,14 +90,15 @@ napse-foundations/
 - [x] Moodboard documental.
 - [x] Design Foundations, UI Kit, tokens, matriz de botões e auditoria inicial de contraste.
 - [x] Especificação criativa consolidada e sistema de continuidade do background.
+- [x] Estudos vetoriais autossuficientes do campo atmosférico desktop/tablet/mobile (v0.1; aguardam integração e aprovação).
 - [x] Skill stack de design/frontend pesquisada em inglês e documentada.
 - [x] Arquivos textuais do Design Kit v1 extraídos e preservados.
 - [x] Seis ativos PNG adicionados e verificados no GitHub.
 - [x] Prompt original arquivado e prompt criativo adaptado.
 - [x] Sitemap, interação e wireframe estrutural.
 - [x] Wireframes estruturais desktop e mobile em SVG.
-- [x] Mockups de alta fidelidade desktop e mobile em SVG.
-- [ ] Arte final contínua do background (SVG; shader Three.js/GLSL somente se justificado).
+- [x] Primeira geração de mockups desktop/mobile arquivada como referência histórica (não aprovada).
+- [ ] Aprovar e refinar o background SVG v0.1 após integração com personagem, copy e mockups (Three.js/GLSL somente se justificado).
 - [ ] Novos mockups e renderizações completas nos quatro viewports (1440, 1024, 768, 390).
 - [x] Destino do CTA principal confirmado: WhatsApp — https://wa.me/5518991657817.
 - [ ] Fechar revisão editorial da copy v2, metadados/SEO e claims.
