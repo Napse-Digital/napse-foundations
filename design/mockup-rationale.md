@@ -57,7 +57,11 @@ A linguagem visual não pode transformar exemplos em falsas provas. Por isso:
 - manutenção e gestão técnica são condicionadas à contratação;
 - o primeiro contato é descrito como gratuito; um diagnóstico aprofundado pode ter escopo próprio.
 
-## 6. Pendências de validação
+## 6. Conversão definida
+
+O CTA principal tem destino confirmado: WhatsApp — https://wa.me/5518991657817. Os botões principais dos mockups desktop e mobile apontam para esse endereço, sem mensagem pré-preenchida ou parâmetros adicionais.
+
+## 7. Pendências de validação
 
 - validar a renderização e os crops reais dos PNGs no navegador/editor;
 - confirmar o destino final do CTA principal;
@@ -65,6 +69,6 @@ A linguagem visual não pode transformar exemplos em falsas provas. Por isso:
 - validar o menu mobile, o accordion e o comportamento do header quando a especificação de interação for fechada;
 - revisar acessibilidade de contraste e tamanho dos alvos na interface renderizada.
 
-## 7. Natureza do artefato
+## 8. Natureza do artefato
 
 Os SVGs são mockups de alta fidelidade para discussão e revisão. Não são código de implementação, nem protótipos funcionais. Os ativos originais são referenciados em `assets/` e não foram alterados.
