@@ -1,24 +1,22 @@
 # Briefing — Presença Digital da Napse
 
-> **Projeto:** presença digital institucional da Napse  
-> **Entregável inicial:** homepage / landing page  
-> **Repositório:** `Napse-Digital/napse-foundations`  
-> **Status:** briefing inicial
+> **Projeto:** fundamentos de marca, conteúdo, SEO e design para a presença digital institucional da Napse.  
+> **Entregável central:** homepage institucional e seus artefatos de definição.  
+> **Status:** briefing inicial.
 
 ---
 
-## 1. Objetivo do projeto
+## 1. Objetivo
 
-Desenvolver a presença digital institucional da Napse, começando por uma homepage que explique com clareza o que a empresa faz, apresente sua abordagem de engenharia e transforme visitantes qualificados em conversas comerciais.
+Construir uma presença digital institucional que explique com clareza o que a Napse faz, apresente sua abordagem de engenharia e transforme visitantes qualificados em conversas comerciais.
 
-A página deve ser construída a partir de uma base estratégica e visual consistente, preparada para evoluir junto com a empresa. Este briefing orienta o projeto; documentos específicos de SEO, identidade visual, UX/UI, design e engenharia complementarão suas definições.
+O trabalho começa pelos fundamentos: negócio, posicionamento, conteúdo, SEO, identidade visual, experiência e design. Os materiais produzidos devem funcionar como referências consistentes para as etapas seguintes.
 
 ## 2. Sobre a Napse
 
 A Napse desenvolve soluções tecnológicas para ampliar a capacidade operacional de empresas.
 
-Seu foco está em:
-
+Seu foco de comunicação inclui:
 - agentes inteligentes e soluções agênticas;
 - automação e melhoria de processos empresariais;
 - integração entre sistemas;
@@ -27,17 +25,17 @@ Seu foco está em:
 
 A Napse também pode ser compreendida internamente como uma **Agent Factory**: uma estrutura de engenharia que investiga necessidades, projeta, desenvolve, testa, integra, implanta e evolui agentes, automações, componentes, ferramentas e sistemas.
 
-A ideia de Agent Factory descreve a lógica produtiva da empresa. A comunicação da homepage deve priorizar o valor para o cliente e explicar de forma acessível o que a Napse é capaz de construir.
+A expressão Agent Factory descreve a lógica produtiva da empresa. A comunicação da homepage deve priorizar o valor para o cliente e explicar de forma acessível o que a Napse é capaz de construir.
 
 ## 3. Posicionamento
 
 **Território:** engenharia de IA e capacidades operacionais.
 
-**Formulação de posicionamento de trabalho:**
+**Formulação de trabalho:**
 
 > Engenharia de IA para transformar processos em capacidades operacionais.
 
-A Napse deve ser percebida como uma empresa que entende necessidades empresariais e constrói soluções tecnológicas para atendê-las — não apenas como uma revendedora de ferramentas ou uma agência genérica de automação.
+A Napse deve ser percebida como uma empresa que entende necessidades empresariais e constrói soluções tecnológicas para atendê-las — não apenas como revendedora de ferramentas ou agência genérica de automação.
 
 A comunicação deve conectar tecnologia a problemas, processos e resultados operacionais concretos, sem exagerar as capacidades da inteligência artificial.
 
@@ -55,14 +53,7 @@ O cliente permanece responsável pelo negócio e pela operação do processo emp
 
 O processo de desenvolvimento deverá identificar oportunidades de reutilização desde o início.
 
-Quando houver potencial de repetição, partes das soluções poderão ser transformadas em ativos da Napse, como:
-
-- componentes e módulos;
-- agentes e workflows;
-- integrações e conectores;
-- templates e configurações;
-- padrões de arquitetura;
-- documentação e testes.
+Quando houver potencial de repetição, partes das soluções poderão ser transformadas em ativos da Napse, como componentes, agentes, workflows, integrações, conectores, templates, módulos, padrões de arquitetura, documentação e testes.
 
 Nem todo projeto será reutilizável. O objetivo é estruturar o trabalho para que oportunidades de generalização possam ser identificadas e aproveitadas sem comprometer as necessidades específicas de cada cliente.
 
@@ -84,26 +75,19 @@ Essa é uma ambição de evolução do negócio, não uma afirmação de que a p
 | Manutenção e evolução técnica contratadas | Napse |
 | Gestão técnica contínua | Napse, quando contratada e aplicável |
 
-A Napse poderá manter tecnicamente uma solução mesmo quando o cliente for responsável por operar o processo de negócio.
+A Napse poderá manter tecnicamente uma solução mesmo quando o cliente for responsável por operar o processo empresarial.
 
 ## 5. Público
 
 A Napse atende organizações e empreendedores que precisam ampliar sua capacidade operacional, automatizar ou melhorar processos, integrar sistemas ou desenvolver soluções tecnológicas específicas.
 
-Os potenciais compradores incluem:
-
-- proprietários e empreendedores;
-- executivos e diretores;
-- gestores operacionais;
-- responsáveis por tecnologia;
-- outros decisores envolvidos em processos, sistemas e operações.
+Os potenciais compradores incluem proprietários e empreendedores, executivos e diretores, gestores operacionais, responsáveis por tecnologia e outros decisores envolvidos em processos, sistemas e operações.
 
 O público pode incluir pequenas, médias e grandes empresas. A comunicação inicial não ficará restrita a um único setor vertical.
 
 ## 6. Escopo da oferta e da comunicação
 
 A homepage deverá priorizar:
-
 - desenvolvimento e implantação de agentes de IA;
 - soluções agênticas para processos empresariais;
 - automação inteligente;
@@ -126,25 +110,23 @@ A homepage deve facilitar o início dessa conversa e deixar claro que o visitant
 ## 8. Objetivos da homepage
 
 A homepage deverá:
-
 1. Explicar rapidamente o que a Napse faz.
 2. Apresentar agentes de IA e engenharia como meios para ampliar capacidades operacionais.
-3. Mostrar quais tipos de soluções a Napse desenvolve.
+3. Mostrar quais tipos de soluções a Napse pode desenvolver.
 4. Explicar como uma necessidade se transforma em uma solução implantada.
 5. Deixar clara a divisão entre a operação do negócio pelo cliente e a responsabilidade técnica da Napse.
 6. Comunicar uma abordagem de engenharia preparada para integração, manutenção e evolução.
 7. Converter visitantes relevantes em conversas comerciais.
-8. Formar uma base institucional que possa acompanhar a evolução dos produtos e da infraestrutura da Napse.
+8. Formar uma base institucional consistente com a identidade e o posicionamento da Napse.
 
 ## 9. Diretrizes de conteúdo
 
 A comunicação deve ser:
-
 - clara para decisores técnicos e não técnicos;
 - tecnicamente consistente;
 - orientada a problemas e capacidades operacionais;
 - objetiva e específica;
-- transparente sobre o que está disponível e o que está em desenvolvimento;
+- transparente sobre o que está disponível e o que é uma evolução futura;
 - livre de promessas exageradas sobre autonomia ou resultados da IA.
 
 Não utilizar métricas, logos de clientes, depoimentos, avaliações, certificações, cases ou funcionalidades que não tenham sido comprovados e autorizados.
@@ -153,113 +135,65 @@ A ausência de cases não deve ser compensada com provas sociais fictícias. A p
 
 ## 10. SEO e descoberta orgânica
 
-SEO faz parte do planejamento da homepage e deve orientar a arquitetura de informação e a produção de conteúdo.
+SEO é parte dos fundamentos da homepage e deverá orientar a arquitetura de informação e a produção de conteúdo.
 
-Temas iniciais coerentes com o posicionamento incluem:
+O tema prioritário de trabalho é **desenvolvimento de agentes de IA para empresas**, acompanhado por temas como agentes de IA para empresas, automação inteligente de processos, implementação de agentes de IA, integração de sistemas com IA e sistemas inteligentes para empresas.
 
-- desenvolvimento de agentes de IA;
-- agentes de IA para empresas;
-- automação inteligente de processos;
-- implementação de inteligência artificial em empresas;
-- integração de sistemas com IA;
-- sistemas inteligentes para empresas;
-- automação de processos empresariais.
+Esses termos são hipóteses semânticas iniciais. Volume de busca, concorrência, CPC e dificuldade deverão ser validados com ferramentas e fontes documentadas antes de conclusões quantitativas.
 
-Esses temas são pontos de partida para pesquisa, não uma seleção definitiva de palavras-chave. A estratégia deverá avaliar intenção de busca, relevância comercial, concorrência e dados de volume disponíveis antes de definir termos prioritários, URLs, títulos, descrições e headings.
+## 11. Identidade visual e referências
 
-As decisões de SEO deverão ser documentadas e posteriormente refletidas na implementação técnica do site.
+A presença digital deverá respeitar os ativos e tokens visuais fornecidos para a Napse:
+- logotipo horizontal com símbolo verde, wordmark “napse” e assinatura “DIGITAL SOLUTIONS”;
+- paleta verde profunda, esmeralda, sage e menta;
+- tipografia Manrope e Inter;
+- background de ondas luminosas em tons de verde;
+- personagem 3D humanoide com cérebro translúcido e jaqueta técnica branca.
 
-## 11. Identidade visual e referência
+O personagem 3D fornecido deverá ser utilizado como elemento visual principal do hero.
 
-A página deverá respeitar a identidade visual oficial da Napse e utilizar os elementos de marca disponíveis como fonte de referência para as decisões visuais.
+Os valores cromáticos, tipografia e tokens do Design Kit v1 devem ser preservados. O SVG reconstruído do símbolo incluído no kit é provisório e não substitui o logotipo fornecido.
 
-A imagem de homepage compartilhada durante o planejamento serve como referência de composição, hierarquia, organização de seções e tratamento visual. Ela não deve ser interpretada automaticamente como a identidade oficial da marca nem reproduzida literalmente.
+As screenshots e o prompt de referência orientam composição, hierarquia e atmosfera, mas não constituem copy final nem evidência de clientes, métricas, integrações ou produtos existentes.
 
-A direção de arte, os componentes, os fundos, as cores, a tipografia, os grafismos e os assets deverão ser tratados nos documentos próprios de identidade e design.
+## 12. Estrutura inicial da homepage
 
-Elementos 3D e animações poderão ser considerados quando contribuírem para a experiência e forem coerentes com a identidade. Blender e Three.js são opções técnicas a avaliar, não requisitos obrigatórios.
+A arquitetura de conteúdo proposta contempla:
+1. Hero e posicionamento.
+2. Contexto operacional.
+3. Capacidades desenvolvidas.
+4. Processo de engenharia.
+5. Integração e arquitetura.
+6. Evolução e reutilização.
+7. Modelo de trabalho e responsabilidades.
+8. FAQ.
+9. CTA final e footer.
 
-## 12. Experiência e estrutura de conteúdo
+A sequência e a hierarquia deverão ser refinadas com os wireframes e a pesquisa de SEO.
 
-A homepage deverá combinar apresentação institucional, explicação da oferta, clareza sobre o processo e conversão.
+## 13. Entregáveis de definição e design
 
-Uma estrutura inicial a ser validada em SEO e UX:
-
-1. **Hero:** posicionamento, proposta de valor e chamada para contato.
-2. **Contexto do problema:** processos manuais, tarefas repetitivas e limitações operacionais.
-3. **Capacidades:** agentes, automações, integrações e sistemas.
-4. **Processo de engenharia:** investigação, arquitetura, desenvolvimento, testes e implantação.
-5. **Abordagem técnica:** integração, modularidade, documentação e evolução.
-6. **Modelo de trabalho:** autonomia do cliente e responsabilidade técnica da Napse.
-7. **Contato:** convite para a conversa inicial.
-8. **FAQ:** respostas a dúvidas sobre escopo, integração, implantação, operação e manutenção.
-
-A arquitetura final, o conteúdo e a ordem das seções deverão ser definidos após a pesquisa de SEO e a etapa de wireframes.
-
-## 13. Diretrizes técnicas preliminares
-
-As tecnologias mencionadas como opções de interesse são:
-
-- React;
-- Next.js;
-- Three.js, caso haja necessidade de elementos 3D interativos;
-- Blender, caso uma peça 3D renderizada seja adequada à direção visual.
-
-A stack não está definida por este briefing. A escolha deverá considerar SEO, performance, acessibilidade, manutenção, hospedagem, complexidade real da homepage e possibilidade de evolução futura.
-
-A homepage é um projeto distinto da futura plataforma multiagente. Sua arquitetura deve evitar complexidade prematura, mantendo uma implementação organizada e sustentável.
-
-## 14. Entregáveis do projeto
-
-Os entregáveis previstos para a construção da presença digital incluem:
-
-- estratégia e posicionamento da homepage;
-- estratégia e especificação de SEO;
-- arquitetura de informação e sitemap institucional;
-- direção de arte e referências visuais;
-- documentação de design;
+- briefing e posicionamento;
+- estratégia de SEO e mapa de palavras-chave;
+- arquitetura de conteúdo e copy;
+- inventário de ativos;
+- identidade visual e moodboard;
+- direção de arte;
 - design system e tokens;
-- wireframes;
 - UI Kit;
+- sitemap e wireframes;
 - mockups responsivos;
-- assets gráficos e elementos visuais;
-- especificação técnica;
-- homepage implementada e validada.
+- catálogo e organização de assets;
+- especificações de interação, motion e responsividade.
 
-Os documentos devem permanecer separados por responsabilidade, conectados a este briefing e atualizados conforme as decisões forem tomadas. Não criar artefatos apenas para preencher uma estrutura: cada arquivo deve orientar uma atividade ou registrar uma decisão útil.
+Cada artefato deve ter uma finalidade clara e ser mantido em documento próprio, com referências cruzadas quando necessário.
 
-O fluxo de usuário detalhado da futura plataforma pertence ao projeto da plataforma. Para a homepage, basta especificar o percurso de conversão do visitante até o contato comercial.
+## 14. Critério geral de qualidade
 
-## 15. Sequência de trabalho
-
-A sequência proposta é:
-
-1. Consolidar os fundamentos e o posicionamento.
-2. Analisar os materiais de identidade visual da Napse.
-3. Pesquisar e documentar a estratégia de SEO.
-4. Definir arquitetura de informação e conteúdo.
-5. Desenvolver a direção de arte.
-6. Elaborar wireframes e especificações de UX.
-7. Construir design system, tokens e UI Kit.
-8. Produzir mockups e assets finais.
-9. Definir a arquitetura e a stack de implementação.
-10. Desenvolver, revisar e validar a homepage.
-
-A sequência pode ser ajustada quando houver dependências claras, mas a implementação não deve preceder as decisões fundamentais de conteúdo, SEO, experiência e direção visual.
-
----
-
-## 16. Critério geral de qualidade
-
-A homepage estará pronta para publicação quando:
-
-- representar corretamente o modelo de negócio e a oferta da Napse;
-- respeitar a identidade visual;
-- explicar a proposta de valor sem ambiguidades;
-- apresentar conteúdo coerente com a pesquisa de SEO;
-- funcionar adequadamente em dispositivos móveis e desktop;
-- atender aos requisitos relevantes de acessibilidade e performance;
-- ter seus links, formulários e chamadas para ação testados;
-- não conter alegações, resultados ou provas sociais sem evidência;
-- estar documentada de forma que possa ser mantida e evoluída.
-
+Os materiais estarão prontos para orientar as próximas etapas quando:
+- representarem corretamente o modelo de negócio e a oferta da Napse;
+- preservarem a identidade visual e os ativos fornecidos;
+- apresentarem conteúdo alinhado à estratégia de SEO;
+- diferenciarem fatos, hipóteses e ambições futuras;
+- não contiverem provas sociais ou alegações sem evidência;
+- estiverem organizados de forma modular, rastreável e consistente.
