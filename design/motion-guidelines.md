@@ -1,56 +1,74 @@
 # Motion Guidelines — Napse
 
-> **Escopo:** movimento e animação da experiência institucional.  
-> **Status:** diretrizes para avaliação em mockups.
+> **Normative source:** [Creative Engineering Spec](./creative-engineering-spec.md).  
+> **Background architecture:** [Background Continuity System](./background-continuity-system.md).
 
-## 1. Princípio
+## 1. Motion thesis
 
-Motion deve reforçar hierarquia, profundidade, continuidade ou feedback. Não deve existir apenas para demonstrar capacidade técnica.
+Motion reinforces continuity, depth, hierarchy and feedback. It must not exist merely to prove that the page uses advanced frontend technology.
 
-O ritmo deve ser controlado, sofisticado e discreto.
+The atmosphere is quiet, deliberate and premium. The overall experience should feel like one environment in motion, not a collection of animated sections.
 
-## 2. Tokens de referência
+## 2. Motion tokens
 
-Preservar os tempos do Design Kit v1:
-- fast: 140 ms;
-- normal: 220 ms;
-- slow: 420 ms.
+Preserve Design Kit v1 durations:
+- fast: 140ms;
+- normal: 220ms;
+- slow: 420ms.
 
-As curvas e durações poderão ser adaptadas à função da interação, sem descaracterizar o sistema.
+Use the appropriate easing for the interaction; avoid bounce or overshoot unless explicitly justified by the object and purpose.
 
-## 3. Hero e personagem
+## 3. Global background
 
-O personagem fornecido permanece uma imagem raster e será o elemento principal do hero.
+If the continuous background is animated:
+- use a single shared visual field, not independent canvases per section;
+- animate slowly with low amplitude;
+- let wave geometry drift or modulate light rather than visibly reset or loop at the viewport edge;
+- map the field to stable page coordinates so scrolling does not restart the scene;
+- avoid bright flashes, high-frequency noise and obvious pulsing;
+- preserve content contrast at every scroll position.
 
-Movimento adicional é opcional e deverá ser avaliado apenas depois dos mockups. Possibilidades:
-- entrada visual sutil;
-- parallax leve;
-- variação controlada de iluminação no background;
-- movimento ambiente lento, se houver produção de uma peça específica.
+A static SVG/CSS version is mandatory. The page must remain complete if WebGL is unavailable or motion is reduced.
 
-Não animar o personagem por padrão se isso exigir reconstrução desnecessária ou comprometer o desempenho.
+## 4. Three.js / GLSL selection
 
-## 4. Background
+Use Three.js or GLSL only when procedural continuity or real depth materially improves the result beyond the static SVG/CSS solution.
 
-Ondas e gradientes podem receber movimento lento e de baixa amplitude, desde que:
-- não afetem a leitura;
-- não gerem distração;
-- não produzam flashes;
-- não aumentem excessivamente o consumo de recursos;
-- tenham alternativa estática.
+If selected:
+- one renderer and one shared scene for the page atmosphere;
+- one minimal plane and a controlled shader field;
+- no unrelated particle systems or random decorative geometry;
+- canvas is decorative and has pointer-events disabled;
+- do not render text or meaningful content into canvas;
+- cap DPR on mobile;
+- pause when hidden or offscreen;
+- release GPU resources, listeners and observers;
+- provide the static fallback before enabling the animated layer.
 
-## 5. Interações
+Do not add React Three Fiber unless the real implementation stack is React and the integration justifies it.
 
-- hover deve ser sutil;
-- transições de foco devem ser claras;
-- expansão de FAQ deve ser fluida;
-- botões devem dar feedback sem deslocamento excessivo;
-- movimentos não devem alterar inesperadamente a posição do conteúdo.
+## 5. Hero and character
 
-## 6. Acessibilidade
+The supplied character is raster. Do not pretend it is a live 3D model. Keep it static by default. A single subtle entrance or very restrained parallax can be considered if it does not interfere with text, CTA, identity or performance.
 
-Respeitar `prefers-reduced-motion`. Fornecer estado estático equivalente quando a preferência estiver ativa. Movimento não pode ser o único meio de transmitir informação.
+## 6. Interface interactions
 
-## 7. Critério de aprovação
+- Buttons: subtle color/contrast change and restrained press feedback.
+- Navigation: clear open/close transition, no content jumps.
+- FAQ: smooth expansion with semantic state and no focus loss.
+- Diagram: reveal only when it helps explain relationships.
+- Hover: never the only way to discover information.
+- Avoid layout shifts and width/height animation that alters the page rhythm.
 
-Uma animação só deve permanecer se melhorar compreensão, orientação, feedback ou qualidade percebida sem comprometer acessibilidade e performance.
+## 7. Reduced motion
+
+Respect prefers-reduced-motion:
+- remove ambient movement;
+- disable parallax and scroll-driven scene effects;
+- retain the fully composed static background;
+- preserve all content and affordances;
+- never use motion as the sole carrier of information.
+
+## 8. Acceptance
+
+Motion passes only if it strengthens continuity or interaction, maintains a stable layout, remains readable, offers a reduced-motion alternative and does not compromise mobile behavior or the static fallback.
