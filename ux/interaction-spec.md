@@ -1,7 +1,7 @@
 # Especificação de interação — Homepage Napse
 
 > **Escopo:** comportamento dos elementos interativos da homepage.  
-> **Status:** especificação conceitual, sujeita aos wireframes e à definição do canal de contato.
+> **Status:** destino do CTA principal confirmado; detalhes de interação permanecem sujeitos à revisão final.
 
 ## 1. Objetivo
 
@@ -16,11 +16,13 @@ Definir como o visitante navega pela página e inicia uma conversa comercial. O 
 
 ## 3. CTA principal
 
-A ação principal conduz o visitante à conversa inicial gratuita.
+A ação principal conduz o visitante à conversa inicial gratuita pelo WhatsApp.
 
-Texto de trabalho: **Conversar sobre meu projeto**.
+Texto: **Conversar sobre meu projeto**.
 
-O destino final (WhatsApp, formulário, agenda ou outro canal) será definido antes dos mockups finais.
+Destino confirmado: https://wa.me/5518991657817
+
+Aplicar o mesmo destino aos CTAs do header, hero e CTA final. O link deve abrir a conversa em nova aba/janela, sem adicionar parâmetros ou mensagens pré-preenchidas que não foram solicitadas.
 
 ## 4. CTA secundário
 
