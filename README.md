@@ -27,7 +27,12 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 | [design/ui-kit.md](./design/ui-kit.md) | Componentes, variantes e regras de uso. |
 | [design/design-tokens.json](./design/design-tokens.json) | Tokens de cor, tipografia, espaçamento, raios e motion. |
 | [design/contrast-audit.md](./design/contrast-audit.md) | Auditoria inicial de contraste e regras de aplicação dos tokens. |
-| [design/mockup-rationale.md](./design/mockup-rationale.md) | Decisões visuais e responsivas dos mockups. |
+| [design/creative-engineering-spec.md](./design/creative-engineering-spec.md) | Especificação normativa consolidada para a próxima geração visual. |
+| [design/background-continuity-system.md](./design/background-continuity-system.md) | Regeneração e continuidade do background global. |
+| [design/button-color-matrix.md](./design/button-color-matrix.md) | Variantes e cores semânticas de botões por superfície. |
+| [design/visual-qa-checklist.md](./design/visual-qa-checklist.md) | Gate de qualidade visual, responsividade e acessibilidade. |
+| [design/mockup-rationale.md](./design/mockup-rationale.md) | Racional atualizado; mockups anteriores supersedidos. |
+| [references/agent-skills-stack.md](./references/agent-skills-stack.md) | Skills de design/frontend, motion, 3D, accessibility e QA pesquisadas em inglês. |
 | [ux/sitemap.md](./ux/sitemap.md) | Arquitetura inicial da informação. |
 | [ux/interaction-spec.md](./ux/interaction-spec.md) | Comportamento dos elementos interativos. |
 | [interfaces/wireframes](./interfaces/wireframes/) | Wireframes estruturais desktop e mobile em SVG. |
@@ -82,16 +87,21 @@ napse-foundations/
 - [x] Inventário de ativos, identidade visual e direção de arte.
 - [x] Avaliação estrutural e inspeção visual dos ativos originais, com pranchas PNG de revisão desktop/mobile.
 - [x] Moodboard documental.
-- [x] Design Foundations, UI Kit, tokens e auditoria inicial de contraste.
+- [x] Design Foundations, UI Kit, tokens, matriz de botões e auditoria inicial de contraste.
+- [x] Especificação criativa consolidada e sistema de continuidade do background.
+- [x] Skill stack de design/frontend pesquisada em inglês e documentada.
 - [x] Arquivos textuais do Design Kit v1 extraídos e preservados.
 - [x] Seis ativos PNG adicionados e verificados no GitHub.
 - [x] Prompt original arquivado e prompt criativo adaptado.
 - [x] Sitemap, interação e wireframe estrutural.
 - [x] Wireframes estruturais desktop e mobile em SVG.
 - [x] Mockups de alta fidelidade desktop e mobile em SVG.
-- [ ] Aprovação visual das pranchas PNG de revisão (composição, escala e recortes).
+- [ ] Arte final contínua do background (SVG; shader Three.js/GLSL somente se justificado).
+- [ ] Novos mockups e renderizações completas nos quatro viewports (1440, 1024, 768, 390).
 - [x] Destino do CTA principal confirmado: WhatsApp — https://wa.me/5518991657817.
-- [ ] Aprovação final da copy v2, acessibilidade, layout tablet e consistência visual.
+- [ ] Fechar revisão editorial da copy v2, metadados/SEO e claims.
+- [ ] Auditoria WCAG e visual no background efetivamente renderizado.
+- [ ] Aprovação final dos ativos e handoff antes de iniciar a implementação em landing-page.
 
 ## Manutenção
 
