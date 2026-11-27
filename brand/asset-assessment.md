@@ -82,3 +82,36 @@ O arquivo de ondas original é uma fonte visual horizontal, não um background p
 A derivação deve conservar a direção de luz, o espectro esmeralda/menta, a profundidade e a linguagem orgânica da imagem original. As ondas devem atravessar os limites entre seções sem emendas, sem terminar em uma faixa horizontal e sem reiniciar a cada container. O personagem e o logotipo devem parecer inseridos nesse mesmo ambiente.
 
 Ver [Background Continuity System](../design/background-continuity-system.md) e [Creative Engineering Spec](../design/creative-engineering-spec.md). As pranchas PNG geradas anteriormente continuam marcadas como exemplos de revisão, não como arte final aprovada.
+
+## 8. Posicionamento e integridade dos assets
+
+A inspeção visual dos bytes originais confirma detalhes importantes para a composição final:
+
+### Personagem — image(6).png
+
+- Resolução de origem: 1024 × 1536 px, PNG RGBA.
+- É um perfil humanoide voltado para a esquerda. O nariz e a direção do olhar conduzem naturalmente a atenção para a copy posicionada à esquerda do próprio asset.
+- Preservar o cérebro luminoso, o crânio translúcido, os elementos mecânicos do rosto/pescoço, a jaqueta branca, o emblema verde de três lóbulos e a identificação “napse / DIGITAL SOLUTIONS” na manga.
+- Preferir escala proporcional com `object-fit: contain`; não usar `cover` como método de enquadramento. O arquivo deve manter a proporção 2:3 e não sofrer corte destrutivo.
+- Desktop: colocar na coluna visual direita, em escala dominante, com o perfil voltado para o conteúdo.
+- Mobile: posicionar abaixo da copy e do CTA; usar largura proporcional, manter o corpo/patch da marca legível e não cortar cérebro/cabeça.
+- Qualquer redução/otimização deve ser derivada do original; preservar o master PNG e seu canal alfa.
+
+### Lockup — image(7).png
+
+- Resolução de origem: 2048 × 682 px, PNG RGBA, lockup horizontal.
+- A assinatura do wordmark é branca e o símbolo é verde; usar sobre Deep Forest/Dark Emerald ou outra superfície suficientemente escura.
+- Proporção aproximada 3:1; preservar a proporção e usar `object-fit: contain`.
+- Desktop: largura de referência entre 170 e 210 px no header, ajustada pelo espaço de navegação.
+- Mobile: largura de referência entre 140 e 160 px, sem competir com o controle do menu.
+- Não reconstruir o wordmark por texto HTML, não redesenhar o símbolo e não usar o placeholder do Design Kit v1 em substituição.
+
+### Background — Ondas futurísticas em tons de verde.png
+
+- Resolução de origem: 1672 × 941 px, PNG RGBA totalmente opaco.
+- É uma composição horizontal cinematográfica: campo escuro dominante, volume esmeralda/menta e uma onda luminosa que percorre a metade inferior e sobe à direita; a textura hexagonal/pontilhada é sutil e periférica.
+- A imagem é referência e material original do hero, não uma imagem de fundo de página inteira.
+- Não repetir, esticar nem aplicar separadamente em cada section.
+- A nova arte contínua deve reconstruir o campo com gradientes e curvas Bézier, mantendo a mesma direção de luz e a mesma topologia visual, com zonas de leitura escuras e pontos de luz atrás do personagem.
+
+Essas medidas são parâmetros iniciais de composição, não valores finais de CSS. A aprovação de crop/escala precisa ocorrer nos quatro viewports e no background efetivamente composto.
