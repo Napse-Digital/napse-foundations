@@ -64,11 +64,11 @@ O CTA principal tem destino confirmado: WhatsApp — https://wa.me/5518991657817
 ## 7. Pendências de validação
 
 - validar a renderização e os crops reais dos PNGs no navegador/editor;
-- confirmar o destino final do CTA principal;
+- validar a copy v2 e seus comprimentos nas telas reais;
 - revisar as dimensões do texto com a copy final aprovada;
 - validar o menu mobile, o accordion e o comportamento do header quando a especificação de interação for fechada;
 - revisar acessibilidade de contraste e tamanho dos alvos na interface renderizada.
 
 ## 8. Natureza do artefato
 
-Os SVGs são mockups de alta fidelidade para discussão e revisão. Não são código de implementação, nem protótipos funcionais. Os ativos originais são referenciados em `assets/` e não foram alterados.
+A copy v2 é uma proposta editorial para validação, não uma aprovação final. Os SVGs são mockups de alta fidelidade para discussão e revisão. Não são código de implementação, nem protótipos funcionais. Os ativos originais são referenciados por URLs diretas do repositório e não foram alterados.
