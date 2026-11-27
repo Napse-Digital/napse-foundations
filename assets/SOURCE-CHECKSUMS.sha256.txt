@@ -1,0 +1,9 @@
+Original source files (SHA-256 of bytes as received)
+
+e698042e01bf5c5351c7d7c8d559b2fa1a150a81057b4e9cd2c4a66ba0d0295b  napse-design-kit-v1.zip  [2,847,007 bytes]
+90d15a01b7d7705cff99d84994ff370d1206d396630564bad5fc303b69f0ea9d  Ondas futurísticas em tons de verde.png  [2,178,292 bytes]
+2eed38c4c2765d6a141837ebbfaa715b2d7202ac9174dc2d85ed974af4c175ae  image(6).png  [3,278,903 bytes]
+1e7781e689ba6bd0d1ef4ee3a6360da342932ab15f5ada85687d591512bc20a0  image(7).png  [711,567 bytes]
+1c4ab174a0c748542c68610717f611857f6d955f68325688deafa67c1d06332d  c3515b6b-178b-4956-8c9c-cc7bce3b9399.png  [1,293,140 bytes]
+d138adf7e4e794d9caf611044bf47aeaee81952b000be88bdf9bdd032f9a972f  cbdcf4a1-d76c-4e60-9e99-3812c25da6fe.png  [2,716,979 bytes]
+b442033bb63f46e7f06c6b854c7a483bede850412e721e90b1c7ddab9ee34940  2c4622ec-7401-4770-8a15-e9fbd2e2a92f.png  [2,540,872 bytes]
