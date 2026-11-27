@@ -76,7 +76,7 @@ napse-foundations/
 
 - [x] Briefing, posicionamento e modelo de oferta.
 - [x] Estratégia inicial de SEO e mapa semântico por seção.
-- [x] Arquitetura de conteúdo e primeira redação da homepage.
+- [x] Arquitetura de conteúdo e copy v2 proposta para revisão.
 - [x] Metadados, voz/tom e registro de claims.
 - [x] Inventário de ativos, identidade visual e direção de arte.
 - [x] Avaliação estrutural dos seis ativos e plano de aplicação.
@@ -90,7 +90,7 @@ napse-foundations/
 - [x] Mockups de alta fidelidade desktop e mobile em SVG.
 - [ ] Revisão visual final dos PNGs renderizados nos mockups (crop, transparência e contraste).
 - [x] Destino do CTA principal confirmado: WhatsApp — https://wa.me/5518991657817.
-- [ ] Revisão de copy, acessibilidade e consistência visual após validação.
+- [ ] Aprovação final da copy v2, acessibilidade e consistência visual após validação.
 
 ## Manutenção
 
