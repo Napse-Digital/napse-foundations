@@ -1,7 +1,7 @@
 # Sitemap — Napse
 
 > **Escopo:** arquitetura de informação da presença institucional.  
- > **Status:** sitemap de uma página consolidado; novas rotas dependem de conteúdo e finalidade próprios.
+> **Status:** sitemap de uma página consolidado; novas rotas dependem de conteúdo e finalidade próprios.
 
 ## 1. Estrutura inicial
 
