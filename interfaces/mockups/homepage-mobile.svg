@@ -208,7 +208,7 @@
  <rect x="22" y="7230" width="346" height="102" rx="13" fill="#F7FAF8" stroke="#DCE7E2"/>
  <text x="42" y="7265" class="mobfaqtitle">O que a Napse desenvolve?</text>
  <circle cx="340" cy="7255" r="13" fill="#E7F2EC"/><text x="340" y="7260" class="faqplus" text-anchor="middle">−</text>
- <text x="42" y="7295" class="mobfaqbody">Agentes de IA, automações, integrações, workflows e sistemas sob medida para necessidades oper…</text>
+ <text x="42" y="7295" class="mobfaqbody"><tspan x="42">Agentes, automações e integrações para</tspan><tspan x="42" dy="13">necessidades operacionais de empresas.</tspan></text>
 </g><g>
  <rect x="22" y="7342" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
  <text x="42" y="7377" class="mobfaqtitle">A Napse trabalha com soluções personalizadas?</text>
