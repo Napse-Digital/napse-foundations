@@ -146,40 +146,40 @@
  <circle cx="156" cy="2665" r="22" fill="#E7F2EC"/>
  <text x="156" y="2671" class="stepno" text-anchor="middle">01</text>
  <path d="M148 2720h150" stroke="#DCE7E2"/>
- <text x="148" y="2775" class="stepname">Entendimento</text>
- <text x="148" y="2820" class="stepbody">Contexto, processo, regras e necessidade.</text>
+ <text x="148" y="2770" class="stepname">Entendimento</text>
+ <text x="148" y="2830" class="stepbody"><tspan x="148">Contexto, processo,</tspan><tspan x="148" dy="19">regras e necessidade.</tspan></text>
  <text x="148" y="2925" class="linksmall">ETAPA DO PROJETO</text>
 </g><g>
  <rect x="355" y="2610" width="215" height="355" rx="20" fill="#FFFFFF" stroke="#DCE7E2"/>
  <circle cx="391" cy="2665" r="22" fill="#E7F2EC"/>
  <text x="391" y="2671" class="stepno" text-anchor="middle">02</text>
  <path d="M383 2720h150" stroke="#DCE7E2"/>
- <text x="383" y="2775" class="stepname">Arquitetura</text>
- <text x="383" y="2820" class="stepbody">Abordagem técnica, componentes, limites e critérios.</text>
+ <text x="383" y="2770" class="stepname">Arquitetura</text>
+ <text x="383" y="2830" class="stepbody"><tspan x="383">Abordagem técnica,</tspan><tspan x="383" dy="19">componentes, limites</tspan><tspan x="383" dy="19">e critérios.</tspan></text>
  <text x="383" y="2925" class="linksmall">ETAPA DO PROJETO</text>
 </g><g>
  <rect x="590" y="2610" width="215" height="355" rx="20" fill="#FFFFFF" stroke="#DCE7E2"/>
  <circle cx="626" cy="2665" r="22" fill="#E7F2EC"/>
  <text x="626" y="2671" class="stepno" text-anchor="middle">03</text>
  <path d="M618 2720h150" stroke="#DCE7E2"/>
- <text x="618" y="2775" class="stepname">Desenvolvimento</text>
- <text x="618" y="2820" class="stepbody">Agentes, automações, sistemas e integrações.</text>
+ <text x="618" y="2770" class="stepname">Desenvolvimento</text>
+ <text x="618" y="2830" class="stepbody"><tspan x="618">Agentes, automações,</tspan><tspan x="618" dy="19">sistemas e integrações.</tspan></text>
  <text x="618" y="2925" class="linksmall">ETAPA DO PROJETO</text>
 </g><g>
  <rect x="825" y="2610" width="215" height="355" rx="20" fill="#FFFFFF" stroke="#DCE7E2"/>
  <circle cx="861" cy="2665" r="22" fill="#E7F2EC"/>
  <text x="861" y="2671" class="stepno" text-anchor="middle">04</text>
  <path d="M853 2720h150" stroke="#DCE7E2"/>
- <text x="853" y="2775" class="stepname">Avaliação e implantação</text>
- <text x="853" y="2820" class="stepbody">Testes, validação e entrada em produção.</text>
+ <text x="853" y="2758" class="stepname"><tspan x="853">Avaliação e</tspan><tspan x="853" dy="22">implantação</tspan></text>
+ <text x="853" y="2830" class="stepbody"><tspan x="853">Testes, validação e</tspan><tspan x="853" dy="19">entrada em produção.</tspan></text>
  <text x="853" y="2925" class="linksmall">ETAPA DO PROJETO</text>
 </g><g>
  <rect x="1060" y="2610" width="215" height="355" rx="20" fill="#FFFFFF" stroke="#DCE7E2"/>
  <circle cx="1096" cy="2665" r="22" fill="#E7F2EC"/>
  <text x="1096" y="2671" class="stepno" text-anchor="middle">05</text>
  <path d="M1088 2720h150" stroke="#DCE7E2"/>
- <text x="1088" y="2775" class="stepname">Manutenção e evolução</text>
- <text x="1088" y="2820" class="stepbody">Acompanhamento técnico quando contratado.</text>
+ <text x="1088" y="2758" class="stepname"><tspan x="1088">Manutenção e</tspan><tspan x="1088" dy="22">evolução</tspan></text>
+ <text x="1088" y="2830" class="stepbody"><tspan x="1088">Acompanhamento técnico</tspan><tspan x="1088" dy="19">quando contratado.</tspan></text>
  <text x="1088" y="2925" class="linksmall">QUANDO CONTRATADA</text>
 </g>
 <rect x="120" y="3010" width="1195" height="88" rx="16" fill="#E6F0EB"/>
