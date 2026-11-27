@@ -1,34 +1,48 @@
-# Mockups de alta fidelidade — Homepage Napse
+# Mockups da homepage — Napse
 
-Este diretório preserva os mockups vetoriais (SVG) da homepage institucional. Os SVGs continuam sendo os artefatos-fonte de composição, mas alguns visualizadores não conseguem resolver imagens externas referenciadas dentro do vetor. Por isso, **não incorporar estes SVGs como imagens em Markdown** nem depender do preview embutido para revisão.
+> **Status:** primeira geração arquivada e **não aprovada** para implementação.  
+> **Razão:** as pranchas anteriores não consolidaram a continuidade do background, o nexo causal entre os elementos, os ritmos de container e a escala tipográfica exigidos pela direção de arte.  
+> **Próxima geração:** deve seguir integralmente a [Creative Engineering Spec](../../design/creative-engineering-spec.md).
 
-## Arquivos-fonte
+## Arquivos históricos
 
-- [Homepage desktop — SVG, 1440 px](./homepage-desktop.svg)
-- [Homepage mobile — SVG, 390 px](./homepage-mobile.svg)
+- [Homepage desktop — SVG, 1440px](./homepage-desktop.svg)
+- [Homepage mobile — SVG, 390px](./homepage-mobile.svg)
 
-Abra os arquivos diretamente no GitHub ou em um visualizador/editor compatível com SVG. Os PNGs de revisão visual gerados nesta rodada foram entregues separadamente nesta conversa; eles usam os três ativos originais e servem como alternativa de visualização.
+Estes vetores permanecem no histórico do repositório para rastreabilidade. Não utilizar como referência de implementação nem como amostra de qualidade final.
 
-## Ativos utilizados
+## Direção normativa
 
-- [Logotipo horizontal oficial fornecido](../../assets/image%287%29.png)
+- [Creative Engineering Spec](../../design/creative-engineering-spec.md)
+- [Background Continuity System](../../design/background-continuity-system.md)
+- [Button Color Matrix](../../design/button-color-matrix.md)
+- [Visual QA Checklist](../../design/visual-qa-checklist.md)
+- [Design Foundations](../../design/design.md)
+- [UI Kit](../../design/ui-kit.md)
+- [Responsive Guidelines](../../design/responsive-guidelines.md)
+- [Motion Guidelines](../../design/motion-guidelines.md)
+- [Interaction Spec](../../ux/interaction-spec.md)
+
+## Ativos originais
+
+- [Logotipo horizontal oficial](../../assets/image%287%29.png)
 - [Personagem 3D Napse — obrigatório no hero](../../assets/image%286%29.png)
-- [Background de ondas verdes](../../assets/Ondas%20futur%C3%ADsticas%20em%20tons%20de%20verde.png)
+- [Background original de ondas verdes](../../assets/Ondas%20futur%C3%ADsticas%20em%20tons%20de%20verde.png)
 
-## Conversão
+O PNG de ondas é a fonte visual original e deve permanecer intacto. Não esticar, tiling, ou recomprimir para preencher uma página longa. A nova extensão deve ser um derivado separado, com continuidade vetorial ou procedural e fallback estático.
 
-Os CTAs principais apontam para o WhatsApp: https://wa.me/5518991657817
+## Escopo e handoff
 
-## Documentação de apoio
+Este diretório pertence ao repositório de fundamentos e design. A implementação de produção será feita em [Napse-Digital/landing-page](https://github.com/Napse-Digital/landing-page), somente após concluir os ativos e especificações pendentes.
 
-- [Avaliação dos ativos](../../brand/asset-assessment.md)
-- [Racional visual](../../design/mockup-rationale.md)
-- [Auditoria de contraste](../../design/contrast-audit.md)
-- [Especificação de interação](../../ux/interaction-spec.md)
-- [Copy v2 da homepage](../../content/homepage-content.md)
+A próxima entrega visual precisa conter:
+1. background global contínuo;
+2. mockups completos desktop, notebook, tablet e mobile;
+3. pranchas raster full-page para revisão;
+4. inventário de crops e escala dos assets;
+5. estados visuais de botões, navegação e FAQ;
+6. evidência de inspeção nos quatro viewports.
 
-## Escopo
+O CTA de contato permanece no WhatsApp: https://wa.me/5518991657817
 
-Os SVGs são artefatos de design para discussão e revisão. Não são a implementação da homepage nem protótipos funcionais. O FAQ aparece em estado visual estático; seu comportamento final permanece especificado no documento de UX.
-
-Os PNGs desta conversa são pranchas raster para revisão visual e incluem o personagem, o logotipo e o background originais. Eles não substituem os SVGs-fonte nem alteram os ativos de marca no repositório.
+A copy v2 em content/homepage-content.md continua proposta editorial, não aprovada definitivamente.
