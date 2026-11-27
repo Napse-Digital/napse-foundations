@@ -1,7 +1,7 @@
 # Arquitetura de conteúdo — Homepage Napse
 
 > **Escopo:** estrutura de informação e narrativa da homepage institucional.  
-> **Status:** arquitetura proposta para orientar wireframes; conteúdo final será refinado depois de validação.  
+ > **Status:** arquitetura de informação consolidada para orientar design; copy final permanece em validação.\n> **Direção visual:** [Creative Engineering Spec](../design/creative-engineering-spec.md).  
 > **Documentos relacionados:** [Briefing](../briefing.md) · [Estratégia de SEO](../seo-strategy.md) · [Rascunho de conteúdo da homepage](./homepage-content.md).
 
 ## 1. Objetivo da arquitetura
