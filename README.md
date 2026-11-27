@@ -33,7 +33,9 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 
 - [Inventário de ativos](./brand/asset-inventory.md) — logotipo, personagem, background e screenshots recebidos.
 - [Catálogo de assets](./assets/README.md) — ativos e suas funções.
-- [Design Kit v1 — fonte organizada](./design-kit/v1-source/README.md) — arquivos textuais do ZIP recebido.
+- [Checksums das fontes](./assets/SOURCE-CHECKSUMS.sha256.txt) — hashes dos arquivos binários originais recebidos.
+- [Design Kit v1 — fonte organizada](./design-kit/v1-source/README.md) — arquivos textuais extraídos e preservados.
+- [README original do Design Kit](./design-kit/v1-source/README.original.md) — arquivo-fonte original.
 - [Prompt visual original](./references/homepage-visual-prompt-original.md) — cópia arquivada do prompt original.
 - [Brief criativo adaptado](./references/homepage-prompt-adapted.md) — reinterpretação do prompt conforme o posicionamento e SEO da Napse.
 - [Materiais-fonte](./references/source-materials.md) — relação entre arquivos originais e documentos derivados.
@@ -56,7 +58,8 @@ napse-foundations/
 ├── briefing.md
 ├── seo-strategy.md
 ├── assets/
-│   └── README.md
+│   ├── README.md
+│   └── SOURCE-CHECKSUMS.sha256.txt
 ├── brand/
 │   ├── asset-inventory.md
 │   ├── visual-identity.md
@@ -80,6 +83,7 @@ napse-foundations/
 ├── design-kit/
 │   └── v1-source/
 │       ├── README.md
+│       ├── README.original.md
 │       ├── index.html
 │       ├── tokens.json
 │       ├── design-system.css
@@ -106,21 +110,20 @@ napse-foundations/
 - [x] Briefing inicial.
 - [x] Estratégia inicial de SEO e mapa semântico por seção.
 - [x] Arquitetura de conteúdo e primeira redação da homepage.
-- [x] Metadados e voz/tom inicial.
-- [x] Registro de claims permitidos e condicionais.
+- [x] Metadados, voz/tom e registro de claims.
 - [x] Inventário de ativos, identidade visual e direção de arte.
 - [x] Moodboard documental.
 - [x] Design Foundations, UI Kit e tokens.
-- [x] Arquivos textuais do Design Kit v1 organizados.
+- [x] Arquivos textuais do Design Kit v1 extraídos e preservados.
 - [x] Prompt original arquivado e prompt criativo adaptado.
 - [x] Sitemap, interação e wireframe estrutural textual.
 - [x] Wireframes estruturais desktop e mobile em SVG.
 - [x] Diretrizes de responsividade e motion.
+- [x] Checksums dos arquivos binários recebidos.
+- [ ] Transferência dos PNGs para o diretório de assets.
 - [ ] Pesquisa de palavras-chave com dados de ferramenta.
-- [ ] Wireframes revisados após análise visual.
 - [ ] Mockups de alta fidelidade desktop e mobile.
 - [ ] Refinamento final do Design System e estados dos componentes.
-- [ ] Transferência dos arquivos binários para o diretório de assets.
 - [ ] Revisão final de conteúdo, SEO e consistência visual.
 
 ## Manutenção
