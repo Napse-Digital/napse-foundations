@@ -13,15 +13,15 @@
  .hero-h1{font:800 62px Manrope,Arial,sans-serif;letter-spacing:-3px;fill:#FFFFFF}
  .section-h2{font:800 43px Manrope,Arial,sans-serif;letter-spacing:-1.8px;fill:#10201C}
  .section-h2-light{font:800 43px Manrope,Arial,sans-serif;letter-spacing:-1.8px;fill:#FFFFFF}
- .eyebrow{font:700 12px Inter,Arial,sans-serif;letter-spacing:2px;fill:#348C6F}
+ .eyebrow{font:700 12px Inter,Arial,sans-serif;letter-spacing:2px;fill:#305B4F}
  .eyebrow-light{font:700 12px Inter,Arial,sans-serif;letter-spacing:2px;fill:#B2D6C9}
  .body{font:400 17px Inter,Arial,sans-serif;fill:#53615C}
  .body-light{font:400 16px Inter,Arial,sans-serif;fill:#C6D5CE}
- .meta{font:700 10px Inter,Arial,sans-serif;letter-spacing:1.5px;fill:#7C8984}
+ .meta{font:700 10px Inter,Arial,sans-serif;letter-spacing:1.5px;fill:#556A65}
  .cardtitle{font:700 19px Manrope,Arial,sans-serif;fill:#10201C}
  .cardbody{font:400 12px Inter,Arial,sans-serif;fill:#53615C}
- .linksmall{font:700 9px Inter,Arial,sans-serif;letter-spacing:1px;fill:#7C8984}
- .stepno{font:700 12px Inter,Arial,sans-serif;fill:#348C6F}
+ .linksmall{font:700 9px Inter,Arial,sans-serif;letter-spacing:1px;fill:#305B4F}
+ .stepno{font:700 12px Inter,Arial,sans-serif;fill:#305B4F}
  .stepname{font:700 18px Manrope,Arial,sans-serif;fill:#10201C}
  .stepbody{font:400 13px Inter,Arial,sans-serif;fill:#53615C}
  .faqtitle{font:600 16px Inter,Arial,sans-serif;fill:#10201C}
