@@ -11,10 +11,10 @@ Registrar os arquivos recebidos, sua finalidade e as regras básicas de utiliza�
 
 ### 2.1. Logotipo Napse
 
-| Arquivo recebido | Formato / dimensões | Descrição | Utilização |
-|---|---|---|---|
-| `image(7).png` | PNG, 2048 × 682, RGBA | Lockup horizontal com símbolo verde, wordmark “napse” branco e assinatura “DIGITAL SOLUTIONS”, exportado com transparência. | Versão principal entre os materiais recebidos para fundos escuros. |
-| `c3515b6b-178b-4956-8c9c-cc7bce3b9399.png` | PNG, 2048 × 682 | Lockup horizontal visualmente equivalente, em composição com fundo preto. | Referência/alternativa para fundos escuros; não usar sobre fundos variáveis sem recorte adequado. |
+| Arquivo recebido | Formato / dimensões | Tamanho | Descrição | Utilização |
+|---|---|---:|---|---|
+| `image(7).png` | PNG, 2048 × 682, RGBA | 711,567 bytes | Lockup horizontal com símbolo verde, wordmark “napse” branco e assinatura “DIGITAL SOLUTIONS”, exportado com transparência. | Versão principal entre os materiais recebidos para fundos escuros. |
+| `c3515b6b-178b-4956-8c9c-cc7bce3b9399.png` | PNG, 2048 × 682 | 1,293,140 bytes | Lockup horizontal visualmente equivalente, em composição com fundo preto. | Referência/alternativa para fundos escuros; não usar sobre fundos variáveis sem recorte adequado. |
 
 O logotipo fornecido deve ser utilizado na homepage. Não substituir sua assinatura, proporção ou desenho pelo símbolo reconstruído que acompanha o Design Kit v1.
 
@@ -24,34 +24,34 @@ Ainda não foi recebido um arquivo vetorial oficial do lockup completo. Os PNGs 
 
 ### 3.1. Personagem 3D — ativo obrigatório do hero
 
-| Arquivo recebido | Formato / dimensões | Descrição | Utilização |
-|---|---|---|---|
-| `image(6).png` | PNG, 1024 × 1536, RGBA | Personagem humanoide com crânio translúcido, cérebro luminoso esmeralda/menta, estrutura mecânica e jaqueta técnica branca com marca Napse. | **Deve ser utilizado como elemento visual principal do hero da homepage.** |
+| Arquivo recebido | Formato / dimensões | Tamanho | Descrição | Utilização |
+|---|---|---:|---|---|
+| `image(6).png` | PNG, 1024 × 1536, RGBA | 3,278,903 bytes | Personagem humanoide com crânio translúcido, cérebro luminoso esmeralda/menta, estrutura mecânica e jaqueta técnica branca com marca Napse. | **Deve ser utilizado como elemento visual principal do hero da homepage.** |
 
 O personagem não é uma sugestão opcional nem um placeholder. É o elemento visual protagonista definido para o hero. Seu recorte, escala, posicionamento e tratamento responsivo deverão ser definidos nos wireframes e mockups, preservando sua aparência.
 
 ### 3.2. Background de ondas
 
-| Arquivo recebido | Formato / dimensões | Descrição | Utilização |
-|---|---|---|---|
-| `Ondas futurísticas em tons de verde.png` | PNG, 1672 × 941 | Fundo escuro com ondas luminosas em verdes, iluminação menta e padrões geométricos discretos. | Background principal do hero e possível recurso de transição/painéis escuros. |
+| Arquivo recebido | Formato / dimensões | Tamanho | Descrição | Utilização |
+|---|---|---:|---|---|
+| `Ondas futurísticas em tons de verde.png` | PNG, 1672 × 941 | 2,178,292 bytes | Fundo escuro com ondas luminosas em verdes, iluminação menta e padrões geométricos discretos. | Background principal do hero e possível recurso de transição/painéis escuros. |
 
 As cores, gradientes e atmosfera deste asset devem ser mantidos. Crop e posição poderão ser adaptados por breakpoint.
 
 ## 4. Referências de interface
 
-| Arquivo recebido | Formato / dimensões | Descrição | Tratamento |
-|---|---|---|---|
-| `cbdcf4a1-d76c-4e60-9e99-3812c25da6fe.png` | PNG, 1672 × 941 | Screenshot de referência do hero e header. | Referência de composição e hierarquia, não de copy definitiva. |
-| `2c4622ec-7401-4770-8a15-e9fbd2e2a92f.png` | PNG, 941 × 1672 | Screenshot vertical de uma homepage completa. | Referência de ritmo, seções e organização geral. |
+| Arquivo recebido | Formato / dimensões | Tamanho | Descrição | Tratamento |
+|---|---|---:|---|---|
+| `cbdcf4a1-d76c-4e60-9e99-3812c25da6fe.png` | PNG, 1672 × 941 | 2,716,979 bytes | Screenshot de referência do hero e header. | Referência de composição e hierarquia, não de copy definitiva. |
+| `2c4622ec-7401-4770-8a15-e9fbd2e2a92f.png` | PNG, 941 × 1672 | 2,540,872 bytes | Screenshot vertical de uma homepage completa. | Referência de ritmo, seções e organização geral. |
 
 Esses screenshots não são fontes definitivas de informações comerciais. Textos, métricas, logos, depoimentos, preços e estados de integração presentes neles devem ser revisados ou removidos conforme os documentos de conteúdo.
 
 ## 5. Design Kit v1 recebido
 
-Arquivo: `napse-design-kit-v1.zip`.
+Arquivo: `napse-design-kit-v1.zip` — 2,847,007 bytes.
 
-Conteúdo:
+Conteúdo do ZIP:
 - `README.md`;
 - `index.html`;
 - `tokens.json`;
@@ -60,14 +60,14 @@ Conteúdo:
 - `assets/napse-mark.svg`;
 - `assets/napse-ai-entity.png`.
 
-O kit fornece tokens cromáticos, tipografia, espaçamentos, raios, sombras, motion, estilos de componentes e uma prévia visual.
+Os arquivos textuais do ZIP foram extraídos e preservados em [design-kit/v1-source](../design-kit/v1-source/README.md). Seus arquivos originais podem ser conferidos por hash. A ilustração PNG do personagem está registrada neste inventário, mas a cópia binária ainda não foi carregada no GitHub.
 
 ### Tratamento do conteúdo do kit
 
 - **Cores:** preservar os valores fornecidos.
 - **Tipografia:** preservar Manrope para títulos e Inter para corpo/interface.
 - **Espaçamento, raios, sombras e motion:** manter como base do sistema de design.
-- **CSS e Tailwind:** manter e organizar como arquivos de referência.
+- **CSS, tokens e Tailwind:** preservar os arquivos-fonte originais e manter documentação de trabalho em `design/`.
 - **Personagem 3D:** preservar e utilizar no hero.
 - **SVG `napse-mark.svg`:** reconstrução provisória; arquivar como referência do kit, mas não usar como logotipo oficial da Napse.
 
@@ -107,5 +107,8 @@ assets/
     └── homepage-fullpage-reference.png
 ```
 
-O inventário registra os arquivos recebidos. Os binários originais deverão ser incluídos junto dos documentos de design no repositório quando a transferência de arquivos binários estiver disponível.
+## 9. Integridade e transferência
 
+Os hashes SHA-256 e os tamanhos em bytes dos arquivos originais estão registrados em [assets/SOURCE-CHECKSUMS.sha256.txt](../assets/SOURCE-CHECKSUMS.sha256.txt).
+
+Os arquivos PNG foram recebidos, inspecionados e identificados, mas ainda não foram adicionados como blobs binários ao repositório: a integração GitHub disponível nesta sessão permite gravar arquivos textuais UTF-8, mas não oferece uma operação de upload binário. O registro de hashes preserva uma referência verificável para a transferência posterior, sem substituir os originais por versões reconstruídas.
