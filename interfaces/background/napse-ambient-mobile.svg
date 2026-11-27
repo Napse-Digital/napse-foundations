@@ -1,80 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none" role="img" aria-labelledby="title-mobile desc-mobile">
-  <title id="title-mobile">Napse continuous emerald ambient background — mobile</title>
-  <desc id="desc-mobile">A seamless deep forest atmosphere with continuous emerald light ribbons, subtle geometric texture and mint highlights. No external image references.</desc>
-  <defs>
-    <linearGradient id="base-mobile" x1="0" y1="0" x2="390" y2="844" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#081715"/>
-      <stop offset=".48" stop-color="#0D241E"/>
-      <stop offset="1" stop-color="#081715"/>
-    </linearGradient>
-    <radialGradient id="glow-a-mobile" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(290 573.9200000000001) rotate(90) scale(523.28 226.2)">
-      <stop stop-color="#6D9E8F" stop-opacity=".34"/>
-      <stop offset=".44" stop-color="#305B4F" stop-opacity=".20"/>
-      <stop offset="1" stop-color="#081715" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow-b-mobile" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25 700.52) rotate(90) scale(320.72 187.2)">
-      <stop stop-color="#1E443A" stop-opacity=".36"/>
-      <stop offset="1" stop-color="#081715" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="ribbon-mobile" x1="0" y1="354.47999999999996" x2="390" y2="658.32" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#305B4F" stop-opacity=".04"/>
-      <stop offset=".38" stop-color="#6D9E8F" stop-opacity=".24"/>
-      <stop offset=".72" stop-color="#9BC7B8" stop-opacity=".30"/>
-      <stop offset="1" stop-color="#1E443A" stop-opacity=".04"/>
-    </linearGradient>
-    <linearGradient id="line-mobile" x1="0" y1="464.20000000000005" x2="390" y2="295.4" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#305B4F" stop-opacity=".25"/>
-      <stop offset=".42" stop-color="#9BC7B8" stop-opacity=".96"/>
-      <stop offset=".72" stop-color="#B2D6C9" stop-opacity=".86"/>
-      <stop offset="1" stop-color="#6D9E8F" stop-opacity=".25"/>
-    </linearGradient>
-    <linearGradient id="line-low-mobile" x1="0" y1="489.52" x2="390" y2="607.68" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#1E443A" stop-opacity=".12"/>
-      <stop offset=".5" stop-color="#6D9E8F" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#305B4F" stop-opacity=".14"/>
-    </linearGradient>
-    <linearGradient id="fade-bottom-mobile" x1="0" y1="573.9200000000001" x2="0" y2="844" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#081715" stop-opacity="0"/>
-      <stop offset="1" stop-color="#081715" stop-opacity=".9"/>
-    </linearGradient>
-    <filter id="blur-wide-mobile" x="-30%" y="-60%" width="160%" height="220%">
-      <feGaussianBlur stdDeviation="24"/>
-    </filter>
-    <filter id="blur-soft-mobile" x="-30%" y="-60%" width="160%" height="220%">
-      <feGaussianBlur stdDeviation="9"/>
-    </filter>
-    <pattern id="dots-mobile" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#9BC7B8" fill-opacity=".26"/>
-    </pattern>
-    <pattern id="hex-mobile" width="48" height="42" patternUnits="userSpaceOnUse">
-      <path d="M12 1 L24 8 L24 22 L12 29 L0 22 L0 8 Z" stroke="#6D9E8F" stroke-opacity=".18" stroke-width="1" fill="none" transform="translate(8 3)"/>
-    </pattern>
-    <mask id="texture-mask-mobile">
-      <rect width="390" height="844" fill="black"/>
-      <ellipse cx="319.79999999999995" cy="211" rx="109.20000000000002" ry="185.68" fill="white" opacity=".58"/>
-      <ellipse cx="58.5" cy="692.0799999999999" rx="93.6" ry="151.92" fill="white" opacity=".38"/>
-    </mask>
-  </defs>
+<title id="title-mobile">Napse ambient emerald field — mobile</title>
+<desc id="desc-mobile">Continuous dark emerald atmosphere with organic mint light ribbons, subtle edge texture and no external image dependencies.</desc>
+<defs>
+ <linearGradient id="base-mobile" x1="0" y1="0" x2="390" y2="844" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#081715"/><stop offset=".52" stop-color="#0B201B"/><stop offset="1" stop-color="#081715"/>
+ </linearGradient>
+ <radialGradient id="ambient-mobile" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(305 607.68) rotate(90) scale(464.20000000000005 429.00000000000006)">
+  <stop stop-color="#6D9E8F" stop-opacity=".42"/><stop offset=".34" stop-color="#305B4F" stop-opacity=".28"/><stop offset=".72" stop-color="#1E443A" stop-opacity=".10"/><stop offset="1" stop-color="#081715" stop-opacity="0"/>
+ </radialGradient>
+ <radialGradient id="ambient-left-mobile" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(15 708.9599999999999) rotate(90) scale(320.72 171.6)">
+  <stop stop-color="#1E443A" stop-opacity=".34"/><stop offset="1" stop-color="#081715" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="light-mobile" x1="0" y1="422" x2="390" y2="337.6" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#6D9E8F" stop-opacity=".42"/><stop offset=".38" stop-color="#9BC7B8" stop-opacity=".88"/><stop offset=".68" stop-color="#B2D6C9" stop-opacity=".98"/><stop offset="1" stop-color="#6D9E8F" stop-opacity=".48"/>
+ </linearGradient>
+ <linearGradient id="lowlight-mobile" x1="0" y1="489.52" x2="390" y2="607.68" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#305B4F" stop-opacity=".18"/><stop offset=".5" stop-color="#6D9E8F" stop-opacity=".48"/><stop offset="1" stop-color="#1E443A" stop-opacity=".12"/>
+ </linearGradient>
+ <linearGradient id="fade-bottom-mobile" x1="0" y1="607.68" x2="0" y2="844" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#081715" stop-opacity="0"/><stop offset="1" stop-color="#081715" stop-opacity=".58"/>
+ </linearGradient>
+ <filter id="glow-wide-mobile" x="-35%" y="-100%" width="170%" height="300%"><feGaussianBlur stdDeviation="48"/></filter>
+ <filter id="glow-mid-mobile" x="-35%" y="-100%" width="170%" height="300%"><feGaussianBlur stdDeviation="25"/></filter>
+ <filter id="glow-tight-mobile" x="-35%" y="-100%" width="170%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+ <pattern id="dots-mobile" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9BC7B8" fill-opacity=".22"/></pattern>
+ <pattern id="hex-mobile" width="48" height="42" patternUnits="userSpaceOnUse"><path d="M12 1 L24 8 L24 22 L12 29 L0 22 L0 8 Z" stroke="#6D9E8F" stroke-opacity=".16" stroke-width="1" fill="none" transform="translate(8 3)"/></pattern>
+ <mask id="texture-mask-mobile"><rect width="390" height="844" fill="black"/><ellipse cx="327.59999999999997" cy="185.68" rx="93.6" ry="135.04" fill="white" opacity=".48"/><ellipse cx="46.8" cy="717.4" rx="85.8" ry="118.16000000000001" fill="white" opacity=".30"/></mask>
+</defs>
+<rect width="390" height="844" fill="url(#base-mobile)"/>
+<rect width="390" height="844" fill="url(#ambient-mobile)"/>
+<rect width="390" height="844" fill="url(#ambient-left-mobile)"/>
+<rect width="390" height="844" fill="url(#dots-mobile)" opacity=".09" mask="url(#texture-mask-mobile)"/>
+<rect width="390" height="844" fill="url(#hex-mobile)" opacity=".22" mask="url(#texture-mask-mobile)"/>
 
-  <rect width="390" height="844" fill="url(#base-mobile)"/>
-  <rect width="390" height="844" fill="url(#glow-a-mobile)"/>
-  <rect width="390" height="844" fill="url(#glow-b-mobile)"/>
+<!-- One continuous ribbon, layered only by luminosity and blur. -->
+<path d="M-80 500 C 30 505 88 580 150 680 C 218 785 305 810 390 730 C 460 662 485 555 510 490" stroke="#305B4F" stroke-opacity=".58" stroke-width="210" stroke-linecap="round" filter="url(#glow-wide-mobile)"/>
+<path d="M-80 500 C 30 505 88 580 150 680 C 218 785 305 810 390 730 C 460 662 485 555 510 490" stroke="#6D9E8F" stroke-opacity=".46" stroke-width="106" stroke-linecap="round" filter="url(#glow-mid-mobile)"/>
+<path d="M-80 500 C 30 505 88 580 150 680 C 218 785 305 810 390 730 C 460 662 485 555 510 490" stroke="#9BC7B8" stroke-opacity=".42" stroke-width="34" stroke-linecap="round" filter="url(#glow-mid-mobile)"/>
+<path d="M-80 500 C 30 505 88 580 150 680 C 218 785 305 810 390 730 C 460 662 485 555 510 490" stroke="url(#light-mobile)" stroke-width="7" stroke-linecap="round" filter="url(#glow-tight-mobile)"/>
+<path d="M-80 500 C 30 505 88 580 150 680 C 218 785 305 810 390 730 C 460 662 485 555 510 490" stroke="#B2D6C9" stroke-opacity=".82" stroke-width="1.8" stroke-linecap="round"/>
 
-  <!-- Fine, peripheral texture only: it must never compete with copy or character. -->
-  <rect width="390" height="844" fill="url(#dots-mobile)" opacity=".11" mask="url(#texture-mask-mobile)"/>
-  <rect width="390" height="844" fill="url(#hex-mobile)" opacity=".30" mask="url(#texture-mask-mobile)"/>
+<!-- Secondary contours are lower in luminance, making the primary wave feel dimensional. -->
+<path d="M-90 565 C 25 570 110 650 180 750 C 248 850 330 865 425 785" stroke="#6D9E8F" stroke-opacity=".34" stroke-width="80" stroke-linecap="round" filter="url(#glow-mid-mobile)"/>
+<path d="M-90 565 C 25 570 110 650 180 750 C 248 850 330 865 425 785" stroke="url(#lowlight-mobile)" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+<path d="M-70 670 C 55 680 130 760 207 835 C 278 904 360 912 450 850" stroke="#9BC7B8" stroke-opacity=".20" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M-90 565 C 25 570 110 650 180 750 C 248 850 330 865 425 785" stroke="#B2D6C9" stroke-opacity=".12" stroke-width=".8" transform="translate(0 24)" stroke-linecap="round"/>
 
-  <!-- Broad organic light ribbons. Their curves run across the same global field. -->
-  <path d="M-90 500 C 30 485 86 560 155 660 C 230 770 302 792 390 715 C 470 646 485 545 510 490 C 343.2 168.8 304.2 101.28 241.8 194.12 C 148.2 337.6 70.2 320.72 -120 379.8 L -120 844 L 510 844 L 510 202.56 C 358.8 253.2 343.2 354.47999999999996 390 438.88 Z" fill="url(#ribbon-mobile)" opacity=".65"/>
-  <path d="M-110 570 C 30 555 110 650 184 745 C 255 840 330 845 412 770" stroke="#6D9E8F" stroke-opacity=".22" stroke-width="85" filter="url(#blur-wide-mobile)"/>
-  <path d="M-110 570 C 30 555 110 650 184 745 C 255 840 330 845 412 770" stroke="url(#line-low-mobile)" stroke-width="28" opacity=".45" filter="url(#blur-soft-mobile)"/>
-  <path d="M-90 500 C 30 485 86 560 155 660 C 230 770 302 792 390 715 C 470 646 485 545 510 490" stroke="url(#line-mobile)" stroke-width="5" stroke-linecap="round" filter="url(#blur-soft-mobile)"/>
-  <path d="M-90 500 C 30 485 86 560 155 660 C 230 770 302 792 390 715 C 470 646 485 545 510 490" stroke="url(#line-mobile)" stroke-width="1.8" stroke-linecap="round" opacity=".9"/>
-  <path d="M-110 570 C 30 555 110 650 184 745 C 255 840 330 845 412 770" stroke="url(#line-low-mobile)" stroke-width="2" stroke-linecap="round" opacity=".58"/>
-  <path d="M-70 680 C 65 675 128 748 205 820 C 270 883 350 900 440 830" stroke="#9BC7B8" stroke-opacity=".18" stroke-width="1.1" stroke-linecap="round"/>
-
-  <!-- A subtle inner contour adds depth without turning the background into a pattern. -->
-  <path d="M-110 570 C 30 555 110 650 184 745 C 255 840 330 845 412 770" stroke="#B2D6C9" stroke-opacity=".13" stroke-width=".7" stroke-linecap="round" transform="translate(0 22)"/>
-
-  <rect width="390" height="844" fill="url(#fade-bottom-mobile)"/>
+<rect width="390" height="844" fill="url(#fade-bottom-mobile)"/>
 </svg>
