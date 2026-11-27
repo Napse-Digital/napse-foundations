@@ -43,8 +43,8 @@
 <text x="22" y="205" class="mh1">Engenharia de IA</text>
 <text x="22" y="248" class="mh1">para transformar</text>
 <text x="22" y="291" class="mh1">processos em</text>
-<text x="22" y="334" class="mh1" fill="#B2D6C9">capacidades</text>
-<text x="22" y="377" class="mh1" fill="#B2D6C9">operacionais.</text>
+<text x="22" y="334" class="mh1" style="fill:#B2D6C9">capacidades</text>
+<text x="22" y="377" class="mh1" style="fill:#B2D6C9">operacionais.</text>
 <text x="22" y="426" class="mBodyLight">Desenvolvemos agentes, automações e integrações</text>
 <text x="22" y="447" class="mBodyLight">sob medida para conectar inteligência aos processos</text>
 <text x="22" y="468" class="mBodyLight">da sua empresa — da arquitetura à implantação.</text>
@@ -205,29 +205,29 @@
 <text x="22" y="7090" class="eyebrow">PERGUNTAS FREQUENTES</text>
 <text x="22" y="7150" class="mh2">Antes de começar.</text>
 <g>
- <rect x="22" y="7135" width="346" height="102" rx="13" fill="#F7FAF8" stroke="#DCE7E2"/>
- <text x="42" y="7170" class="mobfaqtitle">O que a Napse desenvolve?</text>
- <circle cx="340" cy="7160" r="13" fill="#E7F2EC"/><text x="340" y="7165" class="faqplus" text-anchor="middle">−</text>
- <text x="42" y="7200" class="mobfaqbody">Agentes de IA, automações, integrações, workflows e sistemas sob medida para necessidades oper…</text>
+ <rect x="22" y="7230" width="346" height="102" rx="13" fill="#F7FAF8" stroke="#DCE7E2"/>
+ <text x="42" y="7265" class="mobfaqtitle">O que a Napse desenvolve?</text>
+ <circle cx="340" cy="7255" r="13" fill="#E7F2EC"/><text x="340" y="7260" class="faqplus" text-anchor="middle">−</text>
+ <text x="42" y="7295" class="mobfaqbody">Agentes de IA, automações, integrações, workflows e sistemas sob medida para necessidades oper…</text>
 </g><g>
- <rect x="22" y="7247" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
- <text x="42" y="7282" class="mobfaqtitle">A Napse trabalha com soluções personalizadas?</text>
- <circle cx="340" cy="7272" r="13" fill="#E7F2EC"/><text x="340" y="7277" class="faqplus" text-anchor="middle">+</text>
+ <rect x="22" y="7342" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="7377" class="mobfaqtitle">A Napse trabalha com soluções personalizadas?</text>
+ <circle cx="340" cy="7367" r="13" fill="#E7F2EC"/><text x="340" y="7372" class="faqplus" text-anchor="middle">+</text>
  
 </g><g>
- <rect x="22" y="7359" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
- <text x="42" y="7394" class="mobfaqtitle">É possível integrar sistemas que já utilizamos?</text>
- <circle cx="340" cy="7384" r="13" fill="#E7F2EC"/><text x="340" y="7389" class="faqplus" text-anchor="middle">+</text>
+ <rect x="22" y="7454" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="7489" class="mobfaqtitle">É possível integrar sistemas que já utilizamos?</text>
+ <circle cx="340" cy="7479" r="13" fill="#E7F2EC"/><text x="340" y="7484" class="faqplus" text-anchor="middle">+</text>
  
 </g><g>
- <rect x="22" y="7471" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
- <text x="42" y="7506" class="mobfaqtitle">Quem opera a solução depois da implantação?</text>
- <circle cx="340" cy="7496" r="13" fill="#E7F2EC"/><text x="340" y="7501" class="faqplus" text-anchor="middle">+</text>
+ <rect x="22" y="7566" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="7601" class="mobfaqtitle">Quem opera a solução depois da implantação?</text>
+ <circle cx="340" cy="7591" r="13" fill="#E7F2EC"/><text x="340" y="7596" class="faqplus" text-anchor="middle">+</text>
  
 </g><g>
- <rect x="22" y="7583" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
- <text x="42" y="7618" class="mobfaqtitle">Como começa um projeto?</text>
- <circle cx="340" cy="7608" r="13" fill="#E7F2EC"/><text x="340" y="7613" class="faqplus" text-anchor="middle">+</text>
+ <rect x="22" y="7678" width="346" height="74" rx="13" fill="#FFFFFF" stroke="#DCE7E2"/>
+ <text x="42" y="7713" class="mobfaqtitle">Como começa um projeto?</text>
+ <circle cx="340" cy="7703" r="13" fill="#E7F2EC"/><text x="340" y="7708" class="faqplus" text-anchor="middle">+</text>
  
 </g>
 
