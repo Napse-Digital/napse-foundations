@@ -10,30 +10,33 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 
 ## Documentos principais
 
-| Arquivo | Responsabilidade | Estado |
-|---|---|---|
-| [briefing.md](./briefing.md) | Contexto, objetivos, posicionamento, público, oferta e diretrizes gerais. | Briefing inicial |
-| [seo-strategy.md](./seo-strategy.md) | Estratégia de SEO, temas de busca, intenção, estrutura e mensuração. | Estratégia inicial |
-| [content/homepage-content.md](./content/homepage-content.md) | Rascunho de conteúdo e copy da homepage. | Primeira versão |
-| [content/content-architecture.md](./content/content-architecture.md) | Narrativa, seções e hierarquia de informação. | Proposta |
-| [content/metadata.md](./content/metadata.md) | Title, meta description e metadados sociais. | Proposta |
-| [brand/visual-identity.md](./brand/visual-identity.md) | Fundamentos da identidade visual. | Consolidado a partir dos materiais recebidos |
-| [brand/art-direction.md](./brand/art-direction.md) | Direção de arte para a homepage. | Direção inicial |
-| [brand/moodboard.md](./brand/moodboard.md) | Repertório e referências visuais. | Inicial |
-| [design/design.md](./design/design.md) | Fundamentos de interface e sistema visual. | Versão inicial |
-| [design/ui-kit.md](./design/ui-kit.md) | Componentes, variantes e regras de uso. | Fundação inicial |
-| [design/design-tokens.json](./design/design-tokens.json) | Tokens cromáticos, tipográficos, espaçamentos, raios e motion. | Preservados do Design Kit v1 |
-| [ux/sitemap.md](./ux/sitemap.md) | Arquitetura inicial da informação. | Proposta |
-| [ux/wireframes/homepage-structure.md](./ux/wireframes/homepage-structure.md) | Estrutura textual dos wireframes. | Primeira versão |
+| Arquivo | Responsabilidade |
+|---|---|
+| [briefing.md](./briefing.md) | Contexto, objetivos, posicionamento, público, oferta e diretrizes gerais. |
+| [seo-strategy.md](./seo-strategy.md) | Estratégia de SEO, temas de busca, intenção, estrutura e mensuração. |
+| [content/homepage-content.md](./content/homepage-content.md) | Rascunho de conteúdo e copy da homepage. |
+| [content/content-architecture.md](./content/content-architecture.md) | Narrativa, seções e hierarquia de informação. |
+| [content/metadata.md](./content/metadata.md) | Title, meta description e metadados sociais. |
+| [content/voice-and-tone.md](./content/voice-and-tone.md) | Voz e tom de comunicação. |
+| [content/claims-register.md](./content/claims-register.md) | Registro do que pode ou não ser afirmado sem evidência. |
+| [brand/visual-identity.md](./brand/visual-identity.md) | Fundamentos da identidade visual. |
+| [brand/art-direction.md](./brand/art-direction.md) | Direção de arte da homepage. |
+| [brand/moodboard.md](./brand/moodboard.md) | Repertório e referências visuais. |
+| [design/design.md](./design/design.md) | Fundamentos de interface e sistema visual. |
+| [design/ui-kit.md](./design/ui-kit.md) | Componentes, variantes e regras de uso. |
+| [design/design-tokens.json](./design/design-tokens.json) | Tokens de cor, tipografia, espaçamento, raios e motion. |
+| [ux/sitemap.md](./ux/sitemap.md) | Arquitetura inicial da informação. |
+| [ux/interaction-spec.md](./ux/interaction-spec.md) | Comportamento dos elementos interativos. |
+| [interfaces/wireframes](./interfaces/wireframes/) | Wireframes estruturais desktop e mobile em SVG. |
 
-## Materiais-fonte e referências
+## Materiais-fonte
 
 - [Inventário de ativos](./brand/asset-inventory.md) — logotipo, personagem, background e screenshots recebidos.
 - [Catálogo de assets](./assets/README.md) — ativos e suas funções.
 - [Design Kit v1 — fonte organizada](./design-kit/v1-source/README.md) — arquivos textuais do ZIP recebido.
 - [Prompt visual original](./references/homepage-visual-prompt-original.md) — cópia arquivada do prompt original.
-- [Brief criativo adaptado](./references/homepage-prompt-adapted.md) — reinterpretação do prompt conforme o posicionamento e o SEO da Napse.
-- [Materiais-fonte](./references/source-materials.md) — relação entre os arquivos originais e os documentos derivados.
+- [Brief criativo adaptado](./references/homepage-prompt-adapted.md) — reinterpretação do prompt conforme o posicionamento e SEO da Napse.
+- [Materiais-fonte](./references/source-materials.md) — relação entre arquivos originais e documentos derivados.
 
 ## Princípios de trabalho
 
@@ -63,7 +66,9 @@ napse-foundations/
 │   ├── content-architecture.md
 │   ├── homepage-content.md
 │   ├── metadata.md
-│   └── seo-keyword-map.md
+│   ├── seo-keyword-map.md
+│   ├── voice-and-tone.md
+│   └── claims-register.md
 ├── design/
 │   ├── design.md
 │   ├── ui-kit.md
@@ -75,6 +80,7 @@ napse-foundations/
 ├── design-kit/
 │   └── v1-source/
 │       ├── README.md
+│       ├── index.html
 │       ├── tokens.json
 │       ├── design-system.css
 │       ├── tailwind.config.js
@@ -83,6 +89,11 @@ napse-foundations/
 │   ├── homepage-visual-prompt-original.md
 │   ├── homepage-prompt-adapted.md
 │   └── source-materials.md
+├── interfaces/
+│   └── wireframes/
+│       ├── README.md
+│       ├── homepage-desktop.svg
+│       └── homepage-mobile.svg
 └── ux/
     ├── sitemap.md
     ├── interaction-spec.md
@@ -93,18 +104,21 @@ napse-foundations/
 ## Estado do trabalho
 
 - [x] Briefing inicial.
-- [x] Estratégia inicial de SEO.
+- [x] Estratégia inicial de SEO e mapa semântico por seção.
 - [x] Arquitetura de conteúdo e primeira redação da homepage.
+- [x] Metadados e voz/tom inicial.
+- [x] Registro de claims permitidos e condicionais.
 - [x] Inventário de ativos, identidade visual e direção de arte.
 - [x] Moodboard documental.
 - [x] Design Foundations, UI Kit e tokens.
 - [x] Arquivos textuais do Design Kit v1 organizados.
 - [x] Prompt original arquivado e prompt criativo adaptado.
 - [x] Sitemap, interação e wireframe estrutural textual.
+- [x] Wireframes estruturais desktop e mobile em SVG.
 - [x] Diretrizes de responsividade e motion.
 - [ ] Pesquisa de palavras-chave com dados de ferramenta.
-- [ ] Wireframes gráficos.
-- [ ] Mockups desktop e mobile.
+- [ ] Wireframes revisados após análise visual.
+- [ ] Mockups de alta fidelidade desktop e mobile.
 - [ ] Refinamento final do Design System e estados dos componentes.
 - [ ] Transferência dos arquivos binários para o diretório de assets.
 - [ ] Revisão final de conteúdo, SEO e consistência visual.
