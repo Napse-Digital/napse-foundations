@@ -1,0 +1,40 @@
+name: Export Napse web assets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/image(6).png'
+      - 'assets/image(7).png'
+      - 'assets/Ondas futurísticas em tons de verde.png'
+      - 'tools/export-web-assets.py'
+      - '.github/workflows/export-web-assets.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  export-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source assets
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Pillow
+        run: python -m pip install --disable-pip-version-check Pillow
+      - name: Generate non-destructive derivatives
+        run: python tools/export-web-assets.py
+      - name: Commit generated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/derived
+          if git diff --cached --quiet; then
+            echo "No asset changes."
+          else
+            git commit -m "assets: export optimized Napse web derivatives"
+            git push
+          fi
