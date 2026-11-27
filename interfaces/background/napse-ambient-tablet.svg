@@ -1,50 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="768" height="1024" viewBox="0 0 768 1024" fill="none" role="img" aria-labelledby="title-tablet desc-tablet">
-<title id="title-tablet">Napse ambient emerald field — tablet</title>
-<desc id="desc-tablet">Continuous dark emerald atmosphere with organic mint light ribbons, subtle edge texture and no external image dependencies.</desc>
+<title id="title-tablet">Napse emerald ambient field — tablet</title>
+<desc id="desc-tablet">Continuous deep-forest atmosphere with softly illuminated organic emerald wave contours and subtle peripheral texture.</desc>
 <defs>
- <linearGradient id="base-tablet" x1="0" y1="0" x2="768" y2="1024" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#081715"/><stop offset=".52" stop-color="#0B201B"/><stop offset="1" stop-color="#081715"/>
- </linearGradient>
- <radialGradient id="ambient-tablet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(599.04 696.32) rotate(90) scale(471.04 460.79999999999995)">
-  <stop stop-color="#6D9E8F" stop-opacity=".42"/><stop offset=".34" stop-color="#305B4F" stop-opacity=".28"/><stop offset=".72" stop-color="#1E443A" stop-opacity=".10"/><stop offset="1" stop-color="#081715" stop-opacity="0"/>
- </radialGradient>
- <radialGradient id="ambient-left-tablet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(153.60000000000002 860.16) rotate(90) scale(389.12 337.92)">
-  <stop stop-color="#1E443A" stop-opacity=".34"/><stop offset="1" stop-color="#081715" stop-opacity="0"/>
- </radialGradient>
- <linearGradient id="light-tablet" x1="0" y1="512" x2="768" y2="409.6" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#6D9E8F" stop-opacity=".42"/><stop offset=".38" stop-color="#9BC7B8" stop-opacity=".88"/><stop offset=".68" stop-color="#B2D6C9" stop-opacity=".98"/><stop offset="1" stop-color="#6D9E8F" stop-opacity=".48"/>
- </linearGradient>
- <linearGradient id="lowlight-tablet" x1="0" y1="593.92" x2="768" y2="737.28" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#305B4F" stop-opacity=".18"/><stop offset=".5" stop-color="#6D9E8F" stop-opacity=".48"/><stop offset="1" stop-color="#1E443A" stop-opacity=".12"/>
- </linearGradient>
- <linearGradient id="fade-bottom-tablet" x1="0" y1="696.32" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#081715" stop-opacity="0"/><stop offset="1" stop-color="#081715" stop-opacity=".58"/>
- </linearGradient>
- <filter id="glow-wide-tablet" x="-35%" y="-100%" width="170%" height="300%"><feGaussianBlur stdDeviation="66"/></filter>
- <filter id="glow-mid-tablet" x="-35%" y="-100%" width="170%" height="300%"><feGaussianBlur stdDeviation="34"/></filter>
- <filter id="glow-tight-tablet" x="-35%" y="-100%" width="170%" height="300%"><feGaussianBlur stdDeviation="13"/></filter>
- <pattern id="dots-tablet" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9BC7B8" fill-opacity=".22"/></pattern>
- <pattern id="hex-tablet" width="64" height="56" patternUnits="userSpaceOnUse"><path d="M12 1 L24 8 L24 22 L12 29 L0 22 L0 8 Z" stroke="#6D9E8F" stroke-opacity=".16" stroke-width="1" fill="none" transform="translate(8 3)"/></pattern>
- <mask id="texture-mask-tablet"><rect width="768" height="1024" fill="black"/><ellipse cx="645.12" cy="225.28" rx="184.32" ry="163.84" fill="white" opacity=".48"/><ellipse cx="92.16" cy="870.4" rx="168.96" ry="143.36" fill="white" opacity=".30"/></mask>
+ <linearGradient id="base-tablet" x1="0" y1="0" x2="768" y2="1024" gradientUnits="userSpaceOnUse"><stop stop-color="#081715"/><stop offset=".52" stop-color="#0B201B"/><stop offset="1" stop-color="#081715"/></linearGradient>
+ <radialGradient id="ambient-tablet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(599.04 696.32) rotate(90) scale(471.04 460.79999999999995)"><stop stop-color="#6D9E8F" stop-opacity=".50"/><stop offset=".36" stop-color="#305B4F" stop-opacity=".25"/><stop offset=".74" stop-color="#1E443A" stop-opacity=".08"/><stop offset="1" stop-color="#081715" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ambient-left-tablet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(153.60000000000002 860.16) rotate(90) scale(389.12 337.92)"><stop stop-color="#1E443A" stop-opacity=".32"/><stop offset="1" stop-color="#081715" stop-opacity="0"/></radialGradient>
+ <linearGradient id="light-tablet" x1="0" y1="512" x2="768" y2="409.6" gradientUnits="userSpaceOnUse"><stop stop-color="#6D9E8F" stop-opacity=".52"/><stop offset=".38" stop-color="#9BC7B8" stop-opacity=".92"/><stop offset=".68" stop-color="#B2D6C9" stop-opacity=".98"/><stop offset="1" stop-color="#6D9E8F" stop-opacity=".56"/></linearGradient>
+ <linearGradient id="lowlight-tablet" x1="0" y1="593.92" x2="768" y2="737.28" gradientUnits="userSpaceOnUse"><stop stop-color="#305B4F" stop-opacity=".12"/><stop offset=".5" stop-color="#6D9E8F" stop-opacity=".30"/><stop offset="1" stop-color="#1E443A" stop-opacity=".08"/></linearGradient>
+ <linearGradient id="fade-bottom-tablet" x1="0" y1="696.32" x2="0" y2="1024" gradientUnits="userSpaceOnUse"><stop stop-color="#081715" stop-opacity="0"/><stop offset="1" stop-color="#081715" stop-opacity=".62"/></linearGradient>
+ <filter id="glow-wide-tablet" x="-35%" y="-100%" width="170%" height="300%"><feGaussianBlur stdDeviation="104"/></filter>
+ <filter id="glow-mid-tablet" x="-35%" y="-100%" width="170%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
+ <filter id="glow-tight-tablet" x="-35%" y="-100%" width="170%" height="300%"><feGaussianBlur stdDeviation="24"/></filter>
+ <pattern id="dots-tablet" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9BC7B8" fill-opacity=".20"/></pattern>
+ <pattern id="hex-tablet" width="64" height="56" patternUnits="userSpaceOnUse"><path d="M12 1 L24 8 L24 22 L12 29 L0 22 L0 8 Z" stroke="#6D9E8F" stroke-opacity=".14" stroke-width="1" fill="none" transform="translate(8 3)"/></pattern>
+ <mask id="texture-mask-tablet"><rect width="768" height="1024" fill="black"/><ellipse cx="645.12" cy="225.28" rx="184.32" ry="163.84" fill="white" opacity=".42"/><ellipse cx="92.16" cy="870.4" rx="168.96" ry="143.36" fill="white" opacity=".26"/></mask>
 </defs>
 <rect width="768" height="1024" fill="url(#base-tablet)"/>
 <rect width="768" height="1024" fill="url(#ambient-tablet)"/>
 <rect width="768" height="1024" fill="url(#ambient-left-tablet)"/>
-<rect width="768" height="1024" fill="url(#dots-tablet)" opacity=".09" mask="url(#texture-mask-tablet)"/>
-<rect width="768" height="1024" fill="url(#hex-tablet)" opacity=".22" mask="url(#texture-mask-tablet)"/>
+<rect width="768" height="1024" fill="url(#dots-tablet)" opacity=".085" mask="url(#texture-mask-tablet)"/>
+<rect width="768" height="1024" fill="url(#hex-tablet)" opacity=".18" mask="url(#texture-mask-tablet)"/>
 
-<!-- One continuous ribbon, layered only by luminosity and blur. -->
-<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="#305B4F" stroke-opacity=".58" stroke-width="260" stroke-linecap="round" filter="url(#glow-wide-tablet)"/>
-<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="#6D9E8F" stroke-opacity=".46" stroke-width="132" stroke-linecap="round" filter="url(#glow-mid-tablet)"/>
-<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="#9BC7B8" stroke-opacity=".42" stroke-width="42" stroke-linecap="round" filter="url(#glow-mid-tablet)"/>
-<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="url(#light-tablet)" stroke-width="8" stroke-linecap="round" filter="url(#glow-tight-tablet)"/>
-<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="#B2D6C9" stroke-opacity=".82" stroke-width="2.2" stroke-linecap="round"/>
+<!-- Soft light volume: blurred strokes only, with no hard-edged filled ribbon. -->
+<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="#305B4F" stroke-opacity=".16" stroke-width="250" stroke-linecap="round" filter="url(#glow-wide-tablet)"/>
+<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="#6D9E8F" stroke-opacity=".15" stroke-width="100" stroke-linecap="round" filter="url(#glow-mid-tablet)"/>
+<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="#9BC7B8" stroke-opacity=".26" stroke-width="38" stroke-linecap="round" filter="url(#glow-tight-tablet)"/>
+<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="url(#light-tablet)" stroke-width="6" stroke-linecap="round" filter="url(#glow-tight-tablet)"/>
+<path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="#B2D6C9" stroke-opacity=".84" stroke-width="2" stroke-linecap="round"/>
 
-<!-- Secondary contours are lower in luminance, making the primary wave feel dimensional. -->
-<path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="#6D9E8F" stroke-opacity=".34" stroke-width="105" stroke-linecap="round" filter="url(#glow-mid-tablet)"/>
-<path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="url(#lowlight-tablet)" stroke-width="3.4" stroke-linecap="round" opacity=".7"/>
-<path d="M-100 675 C 105 670 220 760 345 875 C 470 985 600 1000 740 920 C 805 882 850 820 900 785" stroke="#9BC7B8" stroke-opacity=".20" stroke-width="1.1" stroke-linecap="round"/>
-<path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="#B2D6C9" stroke-opacity=".12" stroke-width=".8" transform="translate(0 32)" stroke-linecap="round"/>
-
+<!-- Secondary contours stay lower-contrast and never compete with the main light ribbon. -->
+<path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="#6D9E8F" stroke-opacity=".10" stroke-width="82" stroke-linecap="round" filter="url(#glow-mid-tablet)"/>
+<path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="url(#lowlight-tablet)" stroke-width="1.5" stroke-linecap="round" opacity=".52"/>
+<path d="M-100 675 C 105 670 220 760 345 875 C 470 985 600 1000 740 920 C 805 882 850 820 900 785" stroke="#9BC7B8" stroke-opacity=".12" stroke-width=".9" stroke-linecap="round"/>
+<path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="#B2D6C9" stroke-opacity=".08" stroke-width=".7" transform="translate(0 32)" stroke-linecap="round"/>
 <rect width="768" height="1024" fill="url(#fade-bottom-tablet)"/>
 </svg>
