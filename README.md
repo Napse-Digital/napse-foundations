@@ -80,7 +80,7 @@ napse-foundations/
 - [x] Arquitetura de conteúdo e copy v2 proposta para revisão.
 - [x] Metadados, voz/tom e registro de claims.
 - [x] Inventário de ativos, identidade visual e direção de arte.
-- [x] Avaliação estrutural dos seis ativos e plano de aplicação.
+- [x] Avaliação estrutural e inspeção visual dos ativos originais, com pranchas PNG de revisão desktop/mobile.
 - [x] Moodboard documental.
 - [x] Design Foundations, UI Kit, tokens e auditoria inicial de contraste.
 - [x] Arquivos textuais do Design Kit v1 extraídos e preservados.
@@ -89,9 +89,9 @@ napse-foundations/
 - [x] Sitemap, interação e wireframe estrutural.
 - [x] Wireframes estruturais desktop e mobile em SVG.
 - [x] Mockups de alta fidelidade desktop e mobile em SVG.
-- [ ] Revisão visual final dos PNGs renderizados nos mockups (crop, transparência e contraste).
+- [ ] Aprovação visual das pranchas PNG de revisão (composição, escala e recortes).
 - [x] Destino do CTA principal confirmado: WhatsApp — https://wa.me/5518991657817.
-- [ ] Aprovação final da copy v2, acessibilidade e consistência visual após validação.
+- [ ] Aprovação final da copy v2, acessibilidade, layout tablet e consistência visual.
 
 ## Manutenção
 
