@@ -1,7 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
+/*
+ * Napse Design Kit v1 — reference stylesheet.
+ * Tokens and component rules only; this is not the landing implementation.
+ */
+
 :root {
-  color-scheme: light;
+  /* Immutable brand primitives — do not recolor. */
   --napse-deep-forest: #081715;
   --napse-dark-emerald: #1E443A;
   --napse-forest: #305B4F;
@@ -16,35 +21,222 @@
   --napse-body: #53615C;
   --napse-muted: #7C8984;
   --napse-line: #DCE7E2;
+
+  /* Semantic aliases — always resolve to the brand primitives. */
+  --napse-page-background: var(--napse-deep-forest);
+  --napse-surface-dark: var(--napse-dark-emerald);
+  --napse-text-on-dark: #FFFFFF;
+  --napse-text-on-light: var(--napse-ink);
+  --napse-body-on-light: var(--napse-body);
+  --napse-action-on-dark-bg: var(--napse-pale-mint);
+  --napse-action-on-dark-text: var(--napse-ink);
+  --napse-action-on-dark-hover: var(--napse-mint);
+  --napse-action-on-light-bg: var(--napse-deep-forest);
+  --napse-action-on-light-text: #FFFFFF;
+  --napse-action-on-light-hover: var(--napse-dark-emerald);
+  --napse-action-secondary-dark-text: var(--napse-pale-mint);
+  --napse-action-secondary-light-text: var(--napse-deep-forest);
+  --napse-focus-ring: var(--napse-mint);
+
+  /* Typography. */
   --font-display: 'Manrope', 'Arial', sans-serif;
   --font-body: 'Inter', 'Arial', sans-serif;
+
+  /* Geometry and spacing. */
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 18px;
   --radius-xl: 24px;
   --radius-pill: 999px;
+  --space-unit: 4px;
+
+  /* Restrained elevation. */
   --shadow-card: 0 12px 36px rgba(16, 48, 39, .07);
   --shadow-float: 0 20px 60px rgba(7, 31, 24, .16);
-  --gradient-hero: radial-gradient(ellipse at 76% 74%, rgba(155,199,184,.54), transparent 36%), radial-gradient(ellipse at 24% 105%, rgba(52,140,111,.50), transparent 42%), linear-gradient(120deg, #050D0B 0%, #081715 52%, #102B23 100%);
-  --gradient-mint: linear-gradient(135deg, #B2D6C9 0%, #78B9A2 52%, #348C6F 100%);
-  --gradient-wave: linear-gradient(180deg, rgba(8,23,21,0) 0%, rgba(52,140,111,.34) 62%, rgba(178,214,201,.72) 100%);
-  --gradient-dark-panel: radial-gradient(ellipse at 50% 120%, rgba(81,169,137,.35), transparent 48%), linear-gradient(135deg, #06120F 0%, #0B211B 58%, #102D24 100%);
+
+  /* Atmospheric gradients reuse only the original Napse palette. */
+  --gradient-page-field:
+    radial-gradient(ellipse at 76% 24%, rgba(107, 158, 143, .22), transparent 34%),
+    radial-gradient(ellipse at 18% 64%, rgba(48, 91, 79, .34), transparent 42%),
+    linear-gradient(180deg, var(--napse-deep-forest) 0%, var(--napse-dark-emerald) 56%, var(--napse-deep-forest) 100%);
+  --gradient-dark-panel:
+    radial-gradient(ellipse at 50% 120%, rgba(107, 158, 143, .18), transparent 52%),
+    linear-gradient(135deg, var(--napse-deep-forest) 0%, var(--napse-dark-emerald) 100%);
+
+  --motion-fast: 140ms ease;
+  --motion-normal: 220ms ease;
+  --motion-slow: 420ms cubic-bezier(.2, .7, .2, 1);
 }
 
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--napse-canvas); color: var(--napse-ink); font-family: var(--font-body); line-height: 1.6; }
-h1, h2, h3, h4, .display { font-family: var(--font-display); letter-spacing: -.035em; line-height: 1.15; }
-button, .button { font: 600 14px var(--font-body); border: 0; cursor: pointer; border-radius: var(--radius-md); padding: 13px 18px; transition: transform 220ms ease, box-shadow 220ms ease, background 220ms ease; }
-.button-primary { background: var(--gradient-mint); color: #09231A; box-shadow: 0 8px 20px rgba(52,140,111,.15); }
-.button-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(52,140,111,.24); }
-.button-secondary { color: #F3F8F5; background: rgba(255,255,255,.04); border: 1px solid rgba(178,214,201,.52); }
-.button-secondary-light { color: var(--napse-dark-emerald); background: transparent; border: 1px solid var(--napse-line); }
-.card { background: var(--napse-surface); border: 1px solid rgba(220,231,226,.85); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
-.card-dark { background: var(--gradient-dark-panel); color: #F3F8F5; border: 1px solid rgba(155,199,184,.12); border-radius: var(--radius-xl); box-shadow: var(--shadow-float); }
-.eyebrow { display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(52,140,111,.25); border-radius: var(--radius-pill); color: var(--napse-forest); padding: 5px 11px; font: 700 10px var(--font-body); letter-spacing: .09em; text-transform: uppercase; }
-.eyebrow::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--napse-accent); }
-.icon-tile { display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 42px; border-radius: 12px; color: var(--napse-accent); background: linear-gradient(145deg, #F2F8F5, #E2F0EA); }
-.icon-tile svg { width: 20px; height: 20px; stroke: currentColor; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-.status-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--napse-accent); box-shadow: 0 0 0 4px rgba(52,140,111,.10); }
 
-/* Tokens and base components preserved from Napse Design Kit v1. */
+/* One shared background field; section wrappers must remain transparent. */
+.napse-page-field {
+  min-height: 100%;
+  color: var(--napse-text-on-dark);
+  background-color: var(--napse-page-background);
+  background-image: var(--gradient-page-field);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  isolation: isolate;
+}
+
+.napse-page-field > header,
+.napse-page-field > main,
+.napse-page-field > footer,
+.napse-page-field section {
+  background: transparent;
+}
+
+.napse-page-field__art {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Do not apply independent background images to each section. */
+.napse-section {
+  position: relative;
+  background: transparent;
+}
+
+.napse-container {
+  width: min(100% - 40px, 1240px);
+  margin-inline: auto;
+}
+
+h1, h2, h3, h4, .napse-display {
+  font-family: var(--font-display);
+  letter-spacing: -.035em;
+  line-height: 1.08;
+}
+
+body {
+  margin: 0;
+  color: var(--napse-text-on-dark);
+  background: var(--napse-page-background);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+/* Button variants must be chosen by the surface behind them. */
+.button,
+button {
+  min-height: 48px;
+  border: 0;
+  border-radius: var(--radius-md);
+  padding: 13px 22px;
+  font: 600 14px var(--font-body);
+  cursor: pointer;
+  transition:
+    color var(--motion-normal),
+    background-color var(--motion-normal),
+    border-color var(--motion-normal),
+    box-shadow var(--motion-normal),
+    transform var(--motion-fast);
+}
+
+.button-primary--on-dark {
+  color: var(--napse-action-on-dark-text);
+  background: var(--napse-action-on-dark-bg);
+  box-shadow: 0 8px 24px rgba(155, 199, 184, .12);
+}
+.button-primary--on-dark:hover {
+  background: var(--napse-action-on-dark-hover);
+  transform: translateY(-1px);
+}
+.button-primary--on-dark:active { background: var(--napse-sage); }
+
+.button-primary--on-light {
+  color: var(--napse-action-on-light-text);
+  background: var(--napse-action-on-light-bg);
+}
+.button-primary--on-light:hover {
+  background: var(--napse-action-on-light-hover);
+  transform: translateY(-1px);
+}
+.button-primary--on-light:active { background: var(--napse-forest); }
+
+.button-secondary--on-dark {
+  color: var(--napse-action-secondary-dark-text);
+  background: transparent;
+  border: 1px solid rgba(178, 214, 201, .56);
+}
+.button-secondary--on-light {
+  color: var(--napse-action-secondary-light-text);
+  background: transparent;
+  border: 1px solid var(--napse-forest);
+}
+
+.button-tertiary--on-dark {
+  color: var(--napse-pale-mint);
+  background: transparent;
+  padding-inline: 0;
+}
+.button-tertiary--on-light {
+  color: var(--napse-deep-forest);
+  background: transparent;
+  padding-inline: 0;
+}
+
+.button:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--napse-focus-ring);
+  outline-offset: 3px;
+}
+
+.card-dark {
+  color: var(--napse-text-on-dark);
+  background: var(--gradient-dark-panel);
+  border: 1px solid rgba(155, 199, 184, .14);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-float);
+}
+
+.card-light {
+  color: var(--napse-text-on-light);
+  background: var(--napse-surface);
+  border: 1px solid var(--napse-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.eyebrow--on-dark {
+  color: var(--napse-pale-mint);
+  font: 700 11px var(--font-body);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.eyebrow--on-light {
+  color: var(--napse-forest);
+  font: 700 11px var(--font-body);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .napse-container { width: min(100% - 64px, 928px); }
+}
+
+@media (min-width: 1200px) {
+  .napse-container { width: min(100% - 200px, 1240px); }
+}
+
+@media (max-width: 767px) {
+  .button,
+  button { min-height: 48px; padding-inline: 18px; }
+}
