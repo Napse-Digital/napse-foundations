@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" role="img" aria-labelledby="title-desktop desc-desktop">
+  <title id="title-desktop">Napse continuous emerald ambient background — desktop</title>
+  <desc id="desc-desktop">A seamless deep forest atmosphere with continuous emerald light ribbons, subtle geometric texture and mint highlights. No external image references.</desc>
+  <defs>
+    <linearGradient id="base-desktop" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081715"/>
+      <stop offset=".48" stop-color="#0D241E"/>
+      <stop offset="1" stop-color="#081715"/>
+    </linearGradient>
+    <radialGradient id="glow-a-desktop" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1280 680) rotate(90) scale(620 927.9999999999999)">
+      <stop stop-color="#6D9E8F" stop-opacity=".34"/>
+      <stop offset=".44" stop-color="#305B4F" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#081715" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-b-desktop" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 830) rotate(90) scale(380 768)">
+      <stop stop-color="#1E443A" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#081715" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon-desktop" x1="0" y1="420" x2="1600" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#305B4F" stop-opacity=".04"/>
+      <stop offset=".38" stop-color="#6D9E8F" stop-opacity=".24"/>
+      <stop offset=".72" stop-color="#9BC7B8" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#1E443A" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="line-desktop" x1="0" y1="550" x2="1600" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#305B4F" stop-opacity=".25"/>
+      <stop offset=".42" stop-color="#9BC7B8" stop-opacity=".96"/>
+      <stop offset=".72" stop-color="#B2D6C9" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#6D9E8F" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="line-low-desktop" x1="0" y1="580" x2="1600" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E443A" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#6D9E8F" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#305B4F" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="fade-bottom-desktop" x1="0" y1="680" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081715" stop-opacity="0"/>
+      <stop offset="1" stop-color="#081715" stop-opacity=".9"/>
+    </linearGradient>
+    <filter id="blur-wide-desktop" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <filter id="blur-soft-desktop" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <pattern id="dots-desktop" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#9BC7B8" fill-opacity=".26"/>
+    </pattern>
+    <pattern id="hex-desktop" width="64" height="56" patternUnits="userSpaceOnUse">
+      <path d="M12 1 L24 8 L24 22 L12 29 L0 22 L0 8 Z" stroke="#6D9E8F" stroke-opacity=".18" stroke-width="1" fill="none" transform="translate(8 3)"/>
+    </pattern>
+    <mask id="texture-mask-desktop">
+      <rect width="1600" height="1000" fill="black"/>
+      <ellipse cx="1312" cy="250" rx="448.00000000000006" ry="220" fill="white" opacity=".58"/>
+      <ellipse cx="240" cy="820" rx="384" ry="180" fill="white" opacity=".38"/>
+    </mask>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#base-desktop)"/>
+  <rect width="1600" height="1000" fill="url(#glow-a-desktop)"/>
+  <rect width="1600" height="1000" fill="url(#glow-b-desktop)"/>
+
+  <!-- Fine, peripheral texture only: it must never compete with copy or character. -->
+  <rect width="1600" height="1000" fill="url(#dots-desktop)" opacity=".095" mask="url(#texture-mask-desktop)"/>
+  <rect width="1600" height="1000" fill="url(#hex-desktop)" opacity=".30" mask="url(#texture-mask-desktop)"/>
+
+  <!-- Broad organic light ribbons. Their curves run across the same global field. -->
+  <path d="M-140 475 C 120 466 260 520 418 660 C 590 812 770 880 955 785 C 1150 685 1290 495 1500 315 C 1570 255 1640 230 1740 220 C 1408 200 1248 120 992 230 C 608 400 288 380 -120 450 L -120 1000 L 1720 1000 L 1720 240 C 1472 300 1408 420 1600 520 Z" fill="url(#ribbon-desktop)" opacity=".65"/>
+  <path d="M-150 555 C 110 540 265 650 430 785 C 615 936 810 960 1000 860 C 1205 752 1345 565 1540 420 C 1610 370 1675 350 1740 345" stroke="#6D9E8F" stroke-opacity=".22" stroke-width="118" filter="url(#blur-wide-desktop)"/>
+  <path d="M-150 555 C 110 540 265 650 430 785 C 615 936 810 960 1000 860 C 1205 752 1345 565 1540 420 C 1610 370 1675 350 1740 345" stroke="url(#line-low-desktop)" stroke-width="42" opacity=".45" filter="url(#blur-soft-desktop)"/>
+  <path d="M-140 475 C 120 466 260 520 418 660 C 590 812 770 880 955 785 C 1150 685 1290 495 1500 315 C 1570 255 1640 230 1740 220" stroke="url(#line-desktop)" stroke-width="7" stroke-linecap="round" filter="url(#blur-soft-desktop)"/>
+  <path d="M-140 475 C 120 466 260 520 418 660 C 590 812 770 880 955 785 C 1150 685 1290 495 1500 315 C 1570 255 1640 230 1740 220" stroke="url(#line-desktop)" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+  <path d="M-150 555 C 110 540 265 650 430 785 C 615 936 810 960 1000 860 C 1205 752 1345 565 1540 420 C 1610 370 1675 350 1740 345" stroke="url(#line-low-desktop)" stroke-width="2.6" stroke-linecap="round" opacity=".58"/>
+  <path d="M-130 670 C 110 655 285 765 455 880 C 640 1005 835 1010 1030 905 C 1215 805 1375 655 1570 530" stroke="#9BC7B8" stroke-opacity=".18" stroke-width="1.1" stroke-linecap="round"/>
+
+  <!-- A subtle inner contour adds depth without turning the background into a pattern. -->
+  <path d="M-150 555 C 110 540 265 650 430 785 C 615 936 810 960 1000 860 C 1205 752 1345 565 1540 420 C 1610 370 1675 350 1740 345" stroke="#B2D6C9" stroke-opacity=".13" stroke-width=".7" stroke-linecap="round" transform="translate(0 30)"/>
+
+  <rect width="1600" height="1000" fill="url(#fade-bottom-desktop)"/>
+</svg>
