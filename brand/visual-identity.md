@@ -1,166 +1,140 @@
-# Fundamentos de identidade visual — Napse
+# Identidade visual — Napse
 
-> **Escopo:** identidade visual aplicada à presença digital institucional.  
-> **Status:** consolidação inicial baseada nos materiais enviados e no design kit v1.  
-> **Fonte relacionada:** [Inventário de ativos de marca](./asset-inventory.md).
+> **Escopo:** fundamentos visuais para a presença digital institucional.  
+> **Base:** logotipos, background, personagem 3D, screenshots e Design Kit v1 fornecidos.
 
-## 1. Impressão de marca
+## 1. Personalidade visual
 
-A identidade visual apresentada para a Napse combina:
+A identidade apresentada para a Napse combina inteligência, tecnologia, sofisticação, confiabilidade, inovação e clareza.
 
-- tecnologia e inteligência;
-- sofisticação e clareza;
-- confiança e precisão;
-- inovação sem aparência lúdica;
-- estética contemporânea e orientada a ambientes empresariais.
+Sua linguagem visual é construída a partir de:
+- verdes profundos, esmeralda e menta;
+- ambientes escuros com iluminação volumétrica;
+- superfícies claras para leitura;
+- formas orgânicas e biomórficas;
+- ondas luminosas e padrões geométricos discretos;
+- tipografia contemporânea;
+- elementos 3D com acabamento premium.
 
-A linguagem procura representar tecnologia avançada por meio de formas orgânicas, superfícies translúcidas, estruturas conectadas, contrastes controlados e uma paleta de verdes profundos e menta.
+A direção deve transmitir tecnologia avançada e precisão sem recorrer a clichês genéricos de inteligência artificial.
 
-## 2. Símbolo e wordmark
+## 2. Logotipo
 
-O símbolo visual é uma forma orgânica de três lóbulos interconectados, com aparência contínua e volumétrica nas aplicações renderizadas.
+O lockup fornecido apresenta:
+- símbolo orgânico verde de três lóbulos interconectados;
+- wordmark “napse”;
+- assinatura “DIGITAL SOLUTIONS”.
 
-O lockup recebido combina o símbolo com o wordmark em letras minúsculas — “napse” — e a assinatura “DIGITAL SOLUTIONS”.
+O logotipo fornecido em PNG deve ser utilizado como ativo de marca. Preservar proporção, alinhamento, espaçamento e assinatura.
 
-### Diretrizes iniciais
+O SVG de três lóbulos presente no Design Kit v1 é uma reconstrução provisória e **não deve ser utilizado como substituto do símbolo oficial**.
 
-- Preservar o símbolo como elemento distintivo.
-- Usar o lockup horizontal em áreas institucionais e de navegação quando houver espaço.
-- Usar o símbolo isolado apenas em contextos em que a marca já esteja identificada ou quando a dimensão não comportar o lockup.
-- Em fundos escuros, priorizar a versão clara com símbolo verde.
-- Não reconstruir a tipografia do wordmark por aproximação em texto corrido.
-- Não usar o SVG provisório do kit como substituto definitivo do vetor oficial.
+## 3. Paleta cromática
 
-As regras completas de área de proteção, redução mínima, versões monocromáticas e aplicação em fundos diversos devem ser consolidadas quando houver o arquivo oficial e o manual completo da marca.
+Os valores do Design Kit v1 foram aprovados como base e devem ser preservados.
 
-## 3. Paleta cromática de trabalho
-
-O material fornecido trabalha com verdes profundos, esmeralda, sage e menta, equilibrados por superfícies claras e neutros escuros.
-
-| Nome de trabalho | Hex | Papel visual |
+| Nome | Hex | Aplicação |
 |---|---|---|
 | Deep Forest | `#081715` | Fundo escuro principal |
 | Dark Emerald | `#1E443A` | Superfícies e painéis escuros |
-| Forest | `#305B4F` | Profundidade e apoio |
-| Muted Green | `#556A65` | Elementos secundários e texto em contextos adequados |
-| Sage | `#6D9E8F` | Tons intermediários |
-| Mint | `#9BC7B8` | Realces e elementos de marca |
-| Pale Mint | `#B2D6C9` | Destaques claros e superfícies de acento |
-| Accent | `#348C6F` | Ações e estados de destaque |
-| Canvas | `#F0F4F2` | Fundo claro de páginas |
-| Surface | `#FFFFFF` | Cards e superfícies |
-| Ink | `#10201C` | Texto principal em fundo claro |
-| Body | `#53615C` | Texto de leitura |
+| Forest | `#305B4F` | Verde intermediário |
+| Muted Green | `#556A65` | Elementos secundários |
+| Sage | `#6D9E8F` | Tom intermediário |
+| Mint | `#9BC7B8` | Realces e acentos |
+| Pale Mint | `#B2D6C9` | Destaques suaves |
+| Accent | `#348C6F` | Ações e elementos ativos |
+| Canvas | `#F0F4F2` | Fundo claro |
+| White | `#FFFFFF` | Superfícies |
+| Ink | `#10201C` | Texto principal |
+| Body | `#53615C` | Corpo de texto |
 | Muted | `#7C8984` | Texto auxiliar |
 | Line | `#DCE7E2` | Bordas e divisores |
 
-**Status da paleta:** valores registrados a partir do prompt visual e do design kit enviado. O README do kit caracteriza os tokens como aproximações reconstruídas da referência. Até que sejam confrontados com o manual de identidade ou arquivos-fonte de marca, devem ser tratados como paleta de trabalho, não como certificação de cores oficiais.
+Não substituir, recalibrar ou alterar esses valores por aproximações de screenshot. As referências devem consumir os valores do arquivo [design-tokens.json](../design/design-tokens.json).
 
-### Relação entre cores e superfícies
-
-- O verde profundo sustenta a presença institucional e cria contraste.
-- O esmeralda organiza painéis, fundos e elementos de profundidade.
-- A menta serve para realçar informação e ações importantes.
-- Off-white e branco criam áreas de leitura e descanso visual.
-- Texto e ícones devem manter contraste suficiente em todas as combinações.
-
-Não introduzir roxo, violeta, rosa ou azul elétrico na linguagem principal apresentada nos materiais.
+Não usar roxo, violeta, rosa ou azul elétrico na linguagem principal.
 
 ## 4. Tipografia
 
-O design kit propõe duas famílias:
-
-| Papel | Família | Aplicação |
+| Papel | Família | Uso |
 |---|---|---|
-| Display | Manrope | Títulos, headings e mensagens de maior impacto |
-| Interface/body | Inter | Parágrafos, formulários, navegação, dados e elementos de interface |
+| Display | Manrope | Títulos, headings e mensagens de impacto |
+| Body / UI | Inter | Texto corrido, navegação, dados e interface |
 
-### Princípios tipográficos
+Diretrizes:
+- títulos bold/semibold;
+- tracking levemente negativo em headings;
+- entrelinha compacta em títulos;
+- corpo regular e confortável;
+- labels curtas em caixa alta e tracking ampliado.
 
-- Títulos com peso semibold ou bold, conforme a hierarquia.
-- Headings compactos, com entrelinha controlada e tracking levemente negativo.
-- Corpo de texto regular, com boa legibilidade.
-- Labels curtas, com caixa alta e espaçamento entre letras.
-- Evitar títulos longos em caixa alta quando isso prejudicar leitura ou responsividade.
+## 5. Formas e superfícies
 
-As famílias devem ser testadas em diferentes tamanhos e dispositivos. O carregamento de fontes não pode comprometer a performance; definir fallback adequado e estratégia de carregamento durante a implementação.
-
-## 5. Linguagem formal
-
-### Formas
-
-- Geometria orgânica e contínua inspirada no símbolo.
-- Curvas fluidas e ondas luminosas.
-- Estruturas geométricas discretas, como hexágonos e pontos conectados.
-- Cards com cantos arredondados controlados.
-- Diagramas que representem sistemas, fluxos e integração.
+### Geometria
+- símbolo orgânico como referência formal;
+- curvas fluidas e ondas;
+- conexões, pontos e padrões hexagonais discretos;
+- cards com cantos de 8 a 24 px;
+- badges em formato de pílula.
 
 ### Superfícies
+- fundo escuro profundo com luz verde;
+- painéis dark emerald;
+- superfícies brancas e off-white;
+- glassmorphism moderado;
+- bordas finas;
+- sombras suaves.
 
-- Fundos escuros com profundidade atmosférica.
-- Superfícies brancas e off-white com bordas finas.
-- Glassmorphism de forma seletiva, especialmente em elementos de destaque.
-- Sombras suaves, sem aparência excessivamente flutuante.
-- Bordas de baixo contraste, porém perceptíveis.
+## 6. Iluminação e background
 
-### Ícones
+O background de ondas fornecido é parte essencial da linguagem visual. Seus gradientes e reflexos em tons de verde devem ser preservados.
 
-A referência do kit adota linguagem linear inspirada em Lucide:
+A iluminação deverá:
+- criar profundidade;
+- conduzir o olhar;
+- reforçar o personagem no hero;
+- respeitar contraste e legibilidade.
 
-- traços consistentes e relativamente finos;
+Evitar glow exagerado, partículas excessivas ou grafismos que concorram com a mensagem.
+
+## 7. Personagem 3D
+
+O personagem humanoide fornecido é um ativo central da identidade visual aplicada à homepage e deverá aparecer obrigatoriamente no hero.
+
+Elementos característicos:
+- crânio translúcido;
+- cérebro luminoso;
+- estrutura mecânica detalhada;
+- jaqueta técnica branca;
+- emblema Napse no peito e identificação na manga;
+- iluminação esmeralda e menta.
+
+Preservar sua identidade visual e acabamento. Não substituir por uma ilustração genérica. A direção de arte definirá crop, escala e comportamento responsivo.
+
+## 8. Ícones
+
+Sistema linear inspirado em Lucide:
+- traços finos e consistentes;
 - extremidades arredondadas;
-- construção geométrica simples;
-- uso de verde ou cinza conforme a superfície;
-- proporções consistentes entre ícones.
+- construção simples;
+- proporções uniformes;
+- verde ou cinza conforme a superfície.
 
-## 6. Atmosfera e iluminação
+## 9. Princípios de aplicação
 
-O repertório visual inclui:
+1. Preservar os ativos fornecidos.
+2. Manter a paleta e os tokens do kit.
+3. Usar o personagem como destaque do hero.
+4. Equilibrar áreas escuras e claras.
+5. Reservar iluminação e transparência para pontos de destaque.
+6. Garantir legibilidade e contraste.
+7. Evitar decoração sem função.
+8. Manter unidade entre marca, ilustração, componentes e conteúdo.
 
-- iluminação esmeralda e menta;
-- reflexos suaves;
-- gradientes radiais em áreas selecionadas;
-- ondas orgânicas luminosas;
-- materiais translúcidos;
-- profundidade volumétrica;
-- padrões geométricos sutis.
+## 10. Relação com outros documentos
 
-A luz deve cumprir papel de hierarquia, profundidade e orientação. Não deve ser aplicada como efeito indiscriminado em todos os elementos.
-
-## 7. Elementos de imagem
-
-### Personagem 3D
-
-O personagem humanoide com crânio translúcido, cérebro luminoso e jaqueta técnica branca é um ativo visual fornecido para a marca/site.
-
-Características visuais:
-- perfil humanoide em busto;
-- anatomia e estrutura mecânica;
-- cérebro luminoso em tons turquesa/esmeralda;
-- materiais translúcidos;
-- jaqueta técnica branca com símbolo e patch Napse;
-- iluminação verde de recorte.
-
-O ativo pode funcionar como elemento principal do hero, desde que o layout preserve espaço para mensagem e conversão. Não deve ser usado em todas as seções nem ser tratado como prova de existência de um produto ou agente específico.
-
-### Background de ondas
-
-O background fornecido combina campo escuro, ondas verdes luminosas, pontos e padrões hexagonais discretos. Pode ser usado em hero, transições ou painéis escuros, com atenção a corte, responsividade, contraste e peso do arquivo.
-
-## 8. Princípios de consistência
-
-1. Usar a paleta verde como sistema, não como aplicação de gradientes em todos os elementos.
-2. Manter uma hierarquia clara entre superfícies escuras e claras.
-3. Reservar os elementos visuais mais expressivos para poucos pontos da página.
-4. Evitar excesso de brilho, glow e glassmorphism.
-5. Manter coerência entre ícones, bordas, raios e sombras.
-6. Não introduzir elementos visuais genéricos de IA que enfraqueçam a identidade.
-7. Respeitar as proporções e a integridade dos ativos de marca.
-
-## 9. Relação com os próximos documentos
-
-- [Inventário de ativos](./asset-inventory.md) registra os arquivos e sua procedência.
-- [Direção de arte](./art-direction.md) define como essa linguagem será aplicada na homepage.
-- `../design/design.md` traduz os princípios em regras de interface e componentes.
-- `../design/design-tokens.json` registra os tokens em formato consumível por ferramentas.
+- [Inventário de ativos](./asset-inventory.md)
+- [Direção de arte](./art-direction.md)
+- [Design Foundations](../design/design.md)
+- [Design Tokens](../design/design-tokens.json)
 
