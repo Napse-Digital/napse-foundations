@@ -189,7 +189,11 @@ Não animar todos os elementos. A atmosfera do hero pode receber movimento contr
 
 Os tokens devem ser mantidos consistentes entre JSON e CSS. Alterações devem ser documentadas, não feitas de forma isolada.
 
-## 14. Critério de conclusão
+## 14. Contraste
+
+A paleta do Design Kit v1 deve ser preservada, mas cada token precisa ser aplicado de acordo com sua função e contraste. Consultar a [auditoria de contraste](./contrast-audit.md): texto normal em superfícies claras utiliza Ink/Body; labels e links pequenos utilizam Forest; metadados pequenos utilizam Muted Green; Accent permanece prioritariamente em elementos gráficos e estados.
+
+## 15. Critério de conclusão
 
 O sistema de design estará pronto para mockups de alta fidelidade quando:
 - paleta e tipografia estiverem refletidas nos tokens;
