@@ -11,13 +11,9 @@ Este diretório preserva os arquivos textuais do pacote `napse-design-kit-v1.zip
 - [tailwind.config.js](./tailwind.config.js) — configuração original, preservada sem alteração.
 - [assets/napse-mark.svg](./assets/napse-mark.svg) — SVG original, preservado sem alteração; símbolo provisório, não é o logotipo oficial.
 
-Os arquivos textuais acima foram conferidos por hash Git blob em relação aos arquivos extraídos do ZIP original.
-
 ## Ativo 3D
 
-O ZIP original também contém `assets/napse-ai-entity.png`, o personagem 3D Napse. Ele deve ser utilizado no hero da homepage. Seu uso está documentado em [Inventário de ativos](../../brand/asset-inventory.md) e [Direção de arte](../../brand/art-direction.md).
-
-A cópia binária PNG não foi transferida para o GitHub nesta etapa, pois a integração disponível nesta sessão cria e atualiza arquivos textuais UTF-8, mas não disponibiliza uma operação de upload binário. A origem, dimensão, hash e função do ativo estão registrados no inventário e em [SOURCE-CHECKSUMS.sha256.txt](../../assets/SOURCE-CHECKSUMS.sha256.txt).
+O ZIP original contém `assets/napse-ai-entity.png`, o personagem 3D Napse. A imagem do personagem está presente no repositório em [assets/image(6).png](../../assets/image%286%29.png) e deve ser utilizada no hero da homepage.
 
 ## Como interpretar a prévia original
 
