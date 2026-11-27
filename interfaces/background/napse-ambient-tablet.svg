@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="1024" viewBox="0 0 768 1024" fill="none" role="img" aria-labelledby="title-tablet desc-tablet">
+  <title id="title-tablet">Napse continuous emerald ambient background — tablet</title>
+  <desc id="desc-tablet">A seamless deep forest atmosphere with continuous emerald light ribbons, subtle geometric texture and mint highlights. No external image references.</desc>
+  <defs>
+    <linearGradient id="base-tablet" x1="0" y1="0" x2="768" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081715"/>
+      <stop offset=".48" stop-color="#0D241E"/>
+      <stop offset="1" stop-color="#081715"/>
+    </linearGradient>
+    <radialGradient id="glow-a-tablet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(614.4000000000001 696.32) rotate(90) scale(634.88 445.43999999999994)">
+      <stop stop-color="#6D9E8F" stop-opacity=".34"/>
+      <stop offset=".44" stop-color="#305B4F" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#081715" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-b-tablet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(192 849.92) rotate(90) scale(389.12 368.64)">
+      <stop stop-color="#1E443A" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#081715" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon-tablet" x1="0" y1="430.08" x2="768" y2="798.72" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#305B4F" stop-opacity=".04"/>
+      <stop offset=".38" stop-color="#6D9E8F" stop-opacity=".24"/>
+      <stop offset=".72" stop-color="#9BC7B8" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#1E443A" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="line-tablet" x1="0" y1="563.2" x2="768" y2="358.4" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#305B4F" stop-opacity=".25"/>
+      <stop offset=".42" stop-color="#9BC7B8" stop-opacity=".96"/>
+      <stop offset=".72" stop-color="#B2D6C9" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#6D9E8F" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="line-low-tablet" x1="0" y1="593.92" x2="768" y2="737.28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E443A" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#6D9E8F" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#305B4F" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="fade-bottom-tablet" x1="0" y1="696.32" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081715" stop-opacity="0"/>
+      <stop offset="1" stop-color="#081715" stop-opacity=".9"/>
+    </linearGradient>
+    <filter id="blur-wide-tablet" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <filter id="blur-soft-tablet" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <pattern id="dots-tablet" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#9BC7B8" fill-opacity=".26"/>
+    </pattern>
+    <pattern id="hex-tablet" width="64" height="56" patternUnits="userSpaceOnUse">
+      <path d="M12 1 L24 8 L24 22 L12 29 L0 22 L0 8 Z" stroke="#6D9E8F" stroke-opacity=".18" stroke-width="1" fill="none" transform="translate(8 3)"/>
+    </pattern>
+    <mask id="texture-mask-tablet">
+      <rect width="768" height="1024" fill="black"/>
+      <ellipse cx="629.76" cy="256" rx="215.04000000000002" ry="225.28" fill="white" opacity=".58"/>
+      <ellipse cx="115.19999999999999" cy="839.68" rx="184.32" ry="184.32" fill="white" opacity=".38"/>
+    </mask>
+  </defs>
+
+  <rect width="768" height="1024" fill="url(#base-tablet)"/>
+  <rect width="768" height="1024" fill="url(#glow-a-tablet)"/>
+  <rect width="768" height="1024" fill="url(#glow-b-tablet)"/>
+
+  <!-- Fine, peripheral texture only: it must never compete with copy or character. -->
+  <rect width="768" height="1024" fill="url(#dots-tablet)" opacity=".095" mask="url(#texture-mask-tablet)"/>
+  <rect width="768" height="1024" fill="url(#hex-tablet)" opacity=".30" mask="url(#texture-mask-tablet)"/>
+
+  <!-- Broad organic light ribbons. Their curves run across the same global field. -->
+  <path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490 C 675.84 204.8 599.04 122.88 476.15999999999997 235.52 C 291.84000000000003 409.6 138.24 389.12 -120 460.8 L -120 1024 L 888 1024 L 888 245.76 C 706.5600000000001 307.2 675.84 430.08 768 532.48 Z" fill="url(#ribbon-tablet)" opacity=".65"/>
+  <path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="#6D9E8F" stroke-opacity=".22" stroke-width="118" filter="url(#blur-wide-tablet)"/>
+  <path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="url(#line-low-tablet)" stroke-width="42" opacity=".45" filter="url(#blur-soft-tablet)"/>
+  <path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="url(#line-tablet)" stroke-width="7" stroke-linecap="round" filter="url(#blur-soft-tablet)"/>
+  <path d="M-120 510 C 75 500 170 565 270 685 C 390 830 500 890 630 795 C 740 715 790 590 890 490" stroke="url(#line-tablet)" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+  <path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="url(#line-low-tablet)" stroke-width="2.6" stroke-linecap="round" opacity=".58"/>
+  <path d="M-100 675 C 105 670 220 760 345 875 C 470 985 600 1000 740 920 C 805 882 850 820 900 785" stroke="#9BC7B8" stroke-opacity=".18" stroke-width="1.1" stroke-linecap="round"/>
+
+  <!-- A subtle inner contour adds depth without turning the background into a pattern. -->
+  <path d="M-130 575 C 70 570 185 675 300 790 C 420 910 540 945 675 860 C 760 805 800 720 880 650" stroke="#B2D6C9" stroke-opacity=".13" stroke-width=".7" stroke-linecap="round" transform="translate(0 30)"/>
+
+  <rect width="768" height="1024" fill="url(#fade-bottom-tablet)"/>
+</svg>
