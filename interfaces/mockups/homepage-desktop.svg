@@ -49,7 +49,7 @@
 <circle cx="130" cy="222" r="4" fill="#9BC7B8"/><text x="145" y="226" class="eyebrow-light">ENGENHARIA DE IA</text>
 <text x="112" y="325" class="hero-h1">Engenharia de IA para</text>
 <text x="112" y="397" class="hero-h1">transformar processos em</text>
-<text x="112" y="469" class="hero-h1" fill="#B2D6C9">capacidades operacionais.</text>
+<text x="112" y="469" class="hero-h1" style="fill:#B2D6C9">capacidades operacionais.</text>
 <text x="114" y="527" class="body-light">Desenvolvemos agentes de IA, automações e integrações sob medida</text>
 <text x="114" y="554" class="body-light">para conectar inteligência aos processos da sua empresa — da</text>
 <text x="114" y="581" class="body-light">arquitetura à implantação.</text>
