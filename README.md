@@ -88,8 +88,8 @@ napse-foundations/
 - [x] Sitemap, interação e wireframe estrutural.
 - [x] Wireframes estruturais desktop e mobile em SVG.
 - [x] Mockups de alta fidelidade desktop e mobile em SVG.
-- [ ] Revisão visual final dos PNGs renderizados nos mockups.
-- [ ] Confirmação do destino final do CTA principal.
+- [ ] Revisão visual final dos PNGs renderizados nos mockups (crop, transparência e contraste).
+- [x] Destino do CTA principal confirmado: WhatsApp — https://wa.me/5518991657817.
 - [ ] Revisão de copy, acessibilidade e consistência visual após validação.
 
 ## Manutenção
