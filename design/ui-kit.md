@@ -1,185 +1,158 @@
 # UI Kit — Napse
 
-> **Escopo:** biblioteca de padrões visuais para a presença digital institucional.  
-> **Status:** fundação baseada no Design Kit v1; componentes finais serão definidos junto aos mockups.  
-> **CSS de referência:** [design-system.css](./design-system.css).
+> **Normative source:** [Creative Engineering Spec](./creative-engineering-spec.md).  
+> **Supporting references:** [Button Color Matrix](./button-color-matrix.md) · [Design Tokens](./design-tokens.json) · [Visual QA Checklist](./visual-qa-checklist.md).
 
-## 1. Propósito
+## 1. Purpose
 
-O UI Kit registra componentes recorrentes e define sua aparência, uso, variantes e estados. Seu objetivo é manter consistência visual e evitar decisões isoladas durante a elaboração dos mockups.
+Define the anatomy, visual roles, variants and states of recurring homepage components. This kit is a design handoff, not an implementation component library.
 
-O kit atual fornece uma base inicial. Ele não representa a biblioteca completa nem a especificação final de interações.
+The UI must feel like one composition over one continuous visual field. Avoid turning every message into a boxed card or using isolated panels that break the background.
 
-## 2. Princípios
+## 2. Visual rules
 
-- Reutilizar padrões existentes antes de criar novas variantes.
-- Manter hierarquia visual clara.
-- Preservar a paleta verde-esmeralda/menta.
-- Garantir consistência de tipografia, bordas, raios e ícones.
-- Criar variantes somente quando houver diferença real de contexto ou função.
-- Documentar todos os estados interativos.
-- Garantir uso por mouse, teclado e toque.
+- Preserve Manrope headings and Inter body/interface.
+- Use only the established Napse color tokens.
+- Apply colors semantically to surfaces, text, actions and states.
+- Prefer open editorial composition, diagrams and typographic hierarchy over repeated cards.
+- Use one dominant surface per visual group; avoid nested cards.
+- Every container, border, shadow or glow must have a structural reason.
+- Use consistent icon geometry and stroke weight.
+- No generic AI iconography, decorative emoji, arbitrary gradients or unrelated visual effects.
 
-## 3. Componentes iniciais
+## 3. Button system
 
-### 3.1. Botão primário
+### Primary on dark
 
-**Classe do kit:** `.button-primary`
+- Fill: Pale Mint #B2D6C9.
+- Text: Ink #10201C.
+- Hover: Mint #9BC7B8.
+- Active: Sage #6D9E8F with Deep Forest text.
+- No gradient fill.
 
-Uso: ação principal, sobretudo o CTA de contato.
+Use on the global Deep Forest field or Dark Emerald panels.
 
-Aparência:
-- fundo em gradiente menta;
-- texto escuro;
-- raio médio;
-- sombra discreta;
-- resposta visual sutil ao hover.
+### Primary on light
 
-### 3.2. Botão secundário escuro
+- Fill: Deep Forest #081715.
+- Text: White #FFFFFF.
+- Hover: Dark Emerald #1E443A.
+- Active: Forest #305B4F.
 
-**Classe do kit:** `.button-secondary`
+Use on Canvas or White surfaces. A white button on White/Canvas is prohibited.
 
-Uso: ação secundária em superfície escura.
+### Secondary on dark
 
-Aparência:
-- fundo translúcido;
-- borda menta com baixa opacidade;
-- texto claro.
+Transparent background, Pale Mint text, Pale Mint border at restrained opacity.
 
-### 3.3. Botão secundário claro
+### Secondary on light
 
-**Classe do kit:** `.button-secondary-light`
+Transparent background, Deep Forest text, Forest or Dark Emerald border.
 
-Uso: navegação auxiliar em superfície clara.
+### Tertiary
 
-Aparência:
-- fundo transparente;
-- borda discreta;
-- texto em verde escuro.
+Text link with contextual high-contrast color and clear hover/focus treatment.
 
-### 3.4. Card claro
+Only one primary action may dominate a conversion block. Do not make the secondary action visually equal to it. Detailed states and color pairs are defined in [Button Color Matrix](./button-color-matrix.md).
 
-**Classe do kit:** `.card`
+## 4. Geometry and type
 
-Uso: capacidades, etapas, blocos explicativos e conteúdo agrupado.
+| Component | Rule |
+|---|---|
+| Primary button height | 52–56px desktop; 48–52px mobile |
+| Touch target | At least 44 × 44px |
+| Button radius | 12px |
+| Button horizontal padding | 20–24px desktop; 18–22px mobile |
+| Heading family | Manrope |
+| Body/UI family | Inter |
+| Icon stroke | Consistent linear style |
+| Standard spacing increments | 4px base |
 
-Aparência:
-- superfície branca;
-- borda leve;
-- raio large;
-- sombra discreta.
+Do not mix pill buttons, tiny square buttons and high-radius controls without a documented component-specific reason.
 
-Cards sem interação não devem sugerir clique.
+## 5. Component patterns
 
-### 3.5. Card escuro
+### Header / navigation
 
-**Classe do kit:** `.card-dark`
+Official lockup, concise navigation and one primary contact action. The header shares the global background and never appears as a separate white bar. Mobile navigation exposes clear open/closed states, keyboard support and predictable focus.
 
-Uso: agrupamento de informações técnicas e painéis de destaque.
+### Text and editorial block
 
-Aparência:
-- fundo escuro esmeralda;
-- texto claro;
-- borda sutil;
-- raio extra large;
-- sombra controlada.
+A label, heading, explanatory copy and optional CTA. Preserve line length and spacing; avoid forcing the entire block into a card.
 
-### 3.6. Eyebrow / badge
+### Capability group
 
-**Classe do kit:** `.eyebrow`
+Use a structured editorial grid, numbered list or restrained surface only if it clarifies a capability. Avoid four identical cards with decorative icon tiles by default.
 
-Uso: rótulo curto de seção.
+### Process / timeline
 
-Aparência:
-- formato de pílula;
-- caixa alta;
-- tracking ampliado;
-- ponto verde;
-- borda discreta.
+Use a connected sequence with a consistent line, numbering and short explanatory copy. Do not turn every stage into a nested card.
 
-O badge deve ser subordinado ao heading.
+### Integration diagram
 
-### 3.7. Icon tile
+A conceptual relationship between systems, data, channels and agents. It must not imply actual connected integrations, live status or vendor partnerships.
 
-**Classe do kit:** `.icon-tile`
+### Evolution / reuse
 
-Uso: suporte visual a cards e etapas.
+A visual progression from project-specific engineering to documented patterns and reusable components. Do not present this as a ready-made product.
 
-Aparência:
-- tile quadrado;
-- fundo menta claro;
-- ícone linear verde;
-- dimensões consistentes.
+### Responsibility split
 
-### 3.8. Indicador de status
+Two clearly labeled zones for client-owned business operation and Napse-owned engineering/technical operation when contracted. Use contrast and alignment, not unnecessary borders around every paragraph.
 
-**Classe do kit:** `.status-dot`
+### FAQ accordion
 
-Uso: estado real e verificável de um elemento.
+Semantic disclosure control with explicit expanded/collapsed state, focus-visible style, keyboard operation and controlled expansion motion.
 
-Não usar para sugerir que uma integração está conectada se isso não for verdadeiro. Quando status importar, incluir rótulo de texto além da cor.
+### Final CTA / footer
 
-## 4. Ícones
+A single primary WhatsApp conversion action over the same continuous background. The footer is the end of the content, not the end of the visual environment.
 
-A referência do kit é um sistema linear inspirado em Lucide.
+## 6. States
 
-Regras:
-- traço consistente;
-- terminais arredondados;
-- construção geométrica simples;
-- mesma escala para funções equivalentes;
-- ícone escolhido por significado, não só decoração;
-- rótulo acessível quando funcional.
-
-## 5. Componentes a especificar nos wireframes
-
-- header e navegação;
-- menu mobile;
-- links inline;
-- cards de capacidades;
-- etapas do processo;
-- diagrama de integração;
-- accordion de FAQ;
-- CTA final;
-- footer;
-- formulário de contato, caso seja definido;
-- campos, erros e confirmação, se houver formulário.
-
-Não fixar comportamentos finais antes da especificação de interação.
-
-## 6. Estados
-
-Cada componente interativo deverá prever os estados aplicáveis:
+Interactive components define relevant:
 - default;
 - hover;
 - focus-visible;
-- active;
+- active/pressed;
 - disabled;
 - loading;
-- erro;
-- sucesso.
+- error;
+- success.
 
-## 7. Responsividade e acessibilidade
+States may not depend solely on color. Focus-visible must remain clear over the global background.
 
-- componentes devem funcionar em mouse, teclado e toque;
-- não usar hover como único meio de acesso;
-- alvos de toque devem ter tamanho confortável;
-- foco deve ser visível;
-- textos e ícones devem manter contraste;
-- movimento deve respeitar preferência reduzida;
-- cards e diagramas devem adaptar-se sem reduzir texto a tamanhos ilegíveis.
+## 7. Accessibility
 
-## 8. Contraste e uso de cor
+- keyboard operation for all controls;
+- accessible names for icon-only actions;
+- visible focus;
+- 44 × 44px minimum touch targets;
+- semantic heading order;
+- sufficient contrast on actual rendered surfaces;
+- reduced-motion equivalent;
+- no content available only through hover or canvas.
 
-- Texto normal em superfícies claras deve usar Ink ou Body.
-- Eyebrows, links e números pequenos devem usar Forest (`#305B4F`).
-- Metadados pequenos devem usar Muted Green (`#556A65`).
-- Accent (`#348C6F`) é prioritariamente para ícones, linhas, bordas, pontos e estados; evitar como texto pequeno em branco/canvas.
-- Muted (`#7C8984`) não deve ser usado para texto normal pequeno em branco/canvas.
-- Preservar os valores de cor do kit; alterar a função de uso antes de propor novos valores.
-- Consultar a [auditoria de contraste](./contrast-audit.md).
+## 8. Color and contrast
 
-## 9. Critério de conclusão
+- Text on light surfaces: Ink or Body.
+- Small links and section labels on light surfaces: Forest.
+- Small metadata on light surfaces: Muted Green.
+- Accent: restrained graphic details, lines and status marks; avoid normal small text on White/Canvas.
+- White and Pale Mint are used on dark surfaces only where the tested contrast remains adequate.
 
-O UI Kit estará pronto para orientar o handoff quando cada componente utilizado nos mockups tiver anatomia, variantes, tokens, estados, comportamento, regras responsivas e critérios de acessibilidade documentados.
+The official token values do not change. See [Contrast Audit](./contrast-audit.md).
 
+## 9. Handoff requirements
+
+Every component shown in the final mockups must have:
+- purpose and semantic role;
+- anatomy;
+- variants and surface context;
+- dimensions and spacing;
+- typography/color tokens;
+- interactive states where relevant;
+- responsive behavior;
+- accessibility notes.
+
+The mockup is not approved if any element is visually decorative but semantically misleading.
