@@ -41,7 +41,7 @@ button, .button { font: 600 14px var(--font-body); border: 0; cursor: pointer; b
 .button-secondary-light { color: var(--napse-dark-emerald); background: transparent; border: 1px solid var(--napse-line); }
 .card { background: var(--napse-surface); border: 1px solid rgba(220,231,226,.85); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
 .card-dark { background: var(--gradient-dark-panel); color: #F3F8F5; border: 1px solid rgba(155,199,184,.12); border-radius: var(--radius-xl); box-shadow: var(--shadow-float); }
-.eyebrow { display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(52,140,111,.25); border-radius: var(--radius-pill); color: var(--napse-accent); padding: 5px 11px; font: 700 10px var(--font-body); letter-spacing: .09em; text-transform: uppercase; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(52,140,111,.25); border-radius: var(--radius-pill); color: var(--napse-forest); padding: 5px 11px; font: 700 10px var(--font-body); letter-spacing: .09em; text-transform: uppercase; }
 .eyebrow::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--napse-accent); }
 .icon-tile { display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 42px; border-radius: 12px; color: var(--napse-accent); background: linear-gradient(145deg, #F2F8F5, #E2F0EA); }
 .icon-tile svg { width: 20px; height: 20px; stroke: currentColor; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
