@@ -1,82 +1,118 @@
 # Napse Foundations
 
-Repositório de fundamentos, decisões e especificações para a construção da presença digital institucional da **Napse**, começando pela homepage e mantendo coerência com a evolução futura da empresa.
+Repositório de fundamentos, decisões, referências e artefatos de marca, conteúdo, SEO, UX e design da presença digital institucional da **Napse Digital Solutions**.
 
-Este repositório reúne documentos estratégicos, de conteúdo, SEO, identidade, experiência, design e implementação. Cada arquivo deve ter uma responsabilidade clara e funcionar como referência para as etapas seguintes do projeto.
+O objetivo é manter materiais de referência e especificações criativas organizados, coerentes e rastreáveis — do posicionamento à direção de arte, dos textos aos componentes visuais.
 
 ## Objetivo
 
-Construir uma presença digital que explique o posicionamento da Napse, apresente sua oferta de engenharia de IA e capacidades operacionais e gere conversas comerciais qualificadas.
+Construir uma identidade digital consistente para a Napse, com uma homepage que comunique sua atuação em engenharia de IA, agentes inteligentes, automação e integração de sistemas para ampliar a capacidade operacional de empresas.
 
-A homepage deve refletir o modelo real da empresa: engenharia e implantação de soluções, com reutilização de componentes como princípio produtivo e possibilidade de evolução de soluções recorrentes para produtos configuráveis.
+## Documentos principais
 
-## Documentos
-
-| Arquivo | Responsabilidade | Status |
+| Arquivo | Responsabilidade | Estado |
 |---|---|---|
-| [briefing.md](./briefing.md) | Contexto do projeto, negócio, posicionamento, público, oferta, jornada comercial e entregáveis. | Briefing inicial |
-| [seo-strategy.md](./seo-strategy.md) | Direção de SEO, hipóteses de palavras-chave, intenção de busca, estrutura de conteúdo, requisitos técnicos e mensuração. | Estratégia inicial; pesquisa de palavras-chave pendente |
+| [briefing.md](./briefing.md) | Contexto, objetivos, posicionamento, público, oferta e diretrizes gerais. | Briefing inicial |
+| [seo-strategy.md](./seo-strategy.md) | Estratégia de SEO, temas de busca, intenção, estrutura e mensuração. | Estratégia inicial |
+| [content/homepage-content.md](./content/homepage-content.md) | Rascunho de conteúdo e copy da homepage. | Primeira versão |
+| [content/content-architecture.md](./content/content-architecture.md) | Narrativa, seções e hierarquia de informação. | Proposta |
+| [content/metadata.md](./content/metadata.md) | Title, meta description e metadados sociais. | Proposta |
+| [brand/visual-identity.md](./brand/visual-identity.md) | Fundamentos da identidade visual. | Consolidado a partir dos materiais recebidos |
+| [brand/art-direction.md](./brand/art-direction.md) | Direção de arte para a homepage. | Direção inicial |
+| [brand/moodboard.md](./brand/moodboard.md) | Repertório e referências visuais. | Inicial |
+| [design/design.md](./design/design.md) | Fundamentos de interface e sistema visual. | Versão inicial |
+| [design/ui-kit.md](./design/ui-kit.md) | Componentes, variantes e regras de uso. | Fundação inicial |
+| [design/design-tokens.json](./design/design-tokens.json) | Tokens cromáticos, tipográficos, espaçamentos, raios e motion. | Preservados do Design Kit v1 |
+| [ux/sitemap.md](./ux/sitemap.md) | Arquitetura inicial da informação. | Proposta |
+| [ux/wireframes/homepage-structure.md](./ux/wireframes/homepage-structure.md) | Estrutura textual dos wireframes. | Primeira versão |
 
-Novos documentos serão adicionados conforme as etapas do projeto forem desenvolvidas. O índice deve ser atualizado sempre que um documento for criado, renomeado ou removido.
+## Materiais-fonte e referências
 
-## Princípios do projeto
+- [Inventário de ativos](./brand/asset-inventory.md) — logotipo, personagem, background e screenshots recebidos.
+- [Catálogo de assets](./assets/README.md) — ativos e suas funções.
+- [Design Kit v1 — fonte organizada](./design-kit/v1-source/README.md) — arquivos textuais do ZIP recebido.
+- [Prompt visual original](./references/homepage-visual-prompt-original.md) — cópia arquivada do prompt original.
+- [Brief criativo adaptado](./references/homepage-prompt-adapted.md) — reinterpretação do prompt conforme o posicionamento e o SEO da Napse.
+- [Materiais-fonte](./references/source-materials.md) — relação entre os arquivos originais e os documentos derivados.
 
-1. **Decisões antes da implementação.** Não começar a desenvolver a interface antes de compreender o negócio, a mensagem, a estrutura de conteúdo e a experiência necessária.
-2. **Uma responsabilidade por documento.** Manter briefing, estratégia de SEO, identidade, design, UX, conteúdo e especificações técnicas separados, mas conectados.
-3. **Coerência entre artefatos.** Um documento posterior não deve contradizer decisões anteriores sem registrar a alteração.
-4. **Realidade acima de aparência.** Não inventar clientes, depoimentos, métricas, certificações, cases, produtos ou capacidades.
-5. **Evolução controlada.** A homepage institucional e a futura plataforma multiagente são projetos relacionados, mas não devem ser confundidos nem acoplados prematuramente.
-6. **Ativos reutilizáveis.** Sempre que fizer sentido, padrões e componentes produzidos no projeto devem ser documentados para reaproveitamento.
+## Princípios de trabalho
 
-## Modelo da Napse — contexto resumido
+1. Coerência com o posicionamento e o modelo real da Napse.
+2. Procedência clara: distinguir ativos fornecidos, referências, hipóteses e decisões.
+3. Fidelidade visual: preservar a paleta, os tokens e os ativos fornecidos; o personagem 3D deve estar presente no hero.
+4. Conteúdo verdadeiro: não inventar clientes, métricas, cases, depoimentos, avaliações, integrações ou funcionalidades.
+5. SEO útil: otimizar para intenção e relevância comercial, sem repetição artificial.
+6. Documentação modular: cada assunto em seu arquivo, com referências cruzadas.
+7. Evolução controlada: não antecipar decisões que ainda não foram tomadas.
 
-A Napse desenvolve agentes de IA, automações, integrações, workflows e sistemas inteligentes para ampliar a capacidade operacional de empresas.
+## Organização atual
 
-Seu modelo inicial é baseado em engenharia e implantação. O cliente conduz o negócio e opera o processo empresarial; a Napse responde pela engenharia e pela parte técnica da solução, incluindo manutenção e evolução quando contratadas.
+```text
+napse-foundations/
+├── README.md
+├── briefing.md
+├── seo-strategy.md
+├── assets/
+│   └── README.md
+├── brand/
+│   ├── asset-inventory.md
+│   ├── visual-identity.md
+│   ├── art-direction.md
+│   └── moodboard.md
+├── content/
+│   ├── content-architecture.md
+│   ├── homepage-content.md
+│   ├── metadata.md
+│   └── seo-keyword-map.md
+├── design/
+│   ├── design.md
+│   ├── ui-kit.md
+│   ├── design-tokens.json
+│   ├── design-system.css
+│   ├── tailwind.config.js
+│   ├── motion-guidelines.md
+│   └── responsive-guidelines.md
+├── design-kit/
+│   └── v1-source/
+│       ├── README.md
+│       ├── tokens.json
+│       ├── design-system.css
+│       ├── tailwind.config.js
+│       └── assets/
+├── references/
+│   ├── homepage-visual-prompt-original.md
+│   ├── homepage-prompt-adapted.md
+│   └── source-materials.md
+└── ux/
+    ├── sitemap.md
+    ├── interaction-spec.md
+    └── wireframes/
+        └── homepage-structure.md
+```
 
-A reutilização de componentes deve ser considerada desde o primeiro projeto. Soluções recorrentes poderão evoluir para produtos configuráveis e, no longo prazo, integrar uma infraestrutura própria mais ampla.
+## Estado do trabalho
 
-Consulte [briefing.md](./briefing.md) para o contexto completo.
-
-## Como trabalhar neste repositório
-
-- Leia o briefing antes de produzir novos artefatos.
-- Consulte os documentos relacionados antes de tomar decisões que afetem conteúdo, SEO, identidade, UX ou implementação.
-- Identifique claramente o que está definido, o que é uma hipótese e o que ainda precisa ser validado.
-- Não registre como fato algo que ainda é uma intenção ou possibilidade.
-- Atualize os documentos afetados quando uma decisão mudar.
-- Mantenha os links relativos entre documentos para facilitar a navegação no repositório.
-- Atualize esta página quando novos documentos entrarem no projeto.
-
-## Fluxo de trabalho previsto
-
-1. Fundamentos e briefing.
-2. Pesquisa e estratégia de SEO.
-3. Análise e consolidação da identidade visual.
-4. Arquitetura de informação e conteúdo.
-5. Direção de arte e especificações de experiência.
-6. Wireframes.
-7. Design system e UI Kit.
-8. Mockups e assets.
-9. Arquitetura técnica.
-10. Implementação, validação e publicação.
-
-A ordem poderá ser ajustada quando houver dependências justificadas. Não criar documentos ou diretórios apenas para preencher uma estrutura: cada artefato deve apoiar uma decisão, uma atividade ou uma entrega concreta.
-
-## Estado atual
-
-- [x] Briefing inicial da presença digital.
+- [x] Briefing inicial.
 - [x] Estratégia inicial de SEO.
+- [x] Arquitetura de conteúdo e primeira redação da homepage.
+- [x] Inventário de ativos, identidade visual e direção de arte.
+- [x] Moodboard documental.
+- [x] Design Foundations, UI Kit e tokens.
+- [x] Arquivos textuais do Design Kit v1 organizados.
+- [x] Prompt original arquivado e prompt criativo adaptado.
+- [x] Sitemap, interação e wireframe estrutural textual.
+- [x] Diretrizes de responsividade e motion.
 - [ ] Pesquisa de palavras-chave com dados de ferramenta.
-- [ ] Definição do mercado geográfico prioritário.
-- [ ] Análise consolidada dos ativos de identidade visual.
-- [ ] Arquitetura final de informação e conteúdo.
-- [ ] Wireframes e especificações de UX.
-- [ ] Design system, UI Kit e mockups.
-- [ ] Especificação técnica e implementação.
+- [ ] Wireframes gráficos.
+- [ ] Mockups desktop e mobile.
+- [ ] Refinamento final do Design System e estados dos componentes.
+- [ ] Transferência dos arquivos binários para o diretório de assets.
+- [ ] Revisão final de conteúdo, SEO e consistência visual.
 
-Os itens pendentes não representam bloqueios permanentes; indicam atividades ainda não concluídas.
+## Manutenção
 
----
-
-**Napse Digital** — Foundations
+- Consultar o briefing antes de criar novos artefatos.
+- Consultar identidade, SEO e arquitetura de conteúdo antes de alterar a homepage.
+- Atualizar o README quando novos documentos forem adicionados.
+- Preservar materiais originais e registrar a origem de suas derivações.
+- Não marcar uma etapa como concluída apenas porque existe um arquivo; o conteúdo precisa estar revisado e coerente.
