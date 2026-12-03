@@ -264,9 +264,9 @@ export default function StudioPage() {
                     <div className="family-grid">
                       {families.map((item) => <button key={item.id} className={family === item.id ? "family-option chosen" : "family-option"} onClick={() => setFamily(item.id)}><span>{item.title}</span><small>{item.detail}</small>{family === item.id && <Check size={14} />}</button>)}
                     </div>
-                    <label className="field-label" htmlFor="visual-brief">What should the image communicate? <span>{subject.length}/500</span></label>
+                    <label className="field-label" htmlFor="visual-brief">Visual concept / content note <span>{subject.length}/500</span></label>
                     <textarea id="visual-brief" maxLength={500} value={subject} onChange={(event) => setSubject(event.target.value)} placeholder="Ex.: Um sistema modular conectando diferentes ferramentas em uma operação coesa..." rows={5} />
-                    <div className="field-hint"><CircleHelp size={13} /> Descreva a ideia, não a estética. A direção visual é aplicada automaticamente.</div>
+                    <div className="field-hint"><CircleHelp size={13} /> O FLUX interpreta o briefing. O modo offline cria uma composição abstrata baseada na família visual.</div>
                     <div className="quick-starts">
                       <div className="quick-start-head"><span className="field-label">Start from a content idea</span><span>FIRST-WEEK SERIES</span></div>
                       <div className="quick-start-grid">
@@ -285,7 +285,7 @@ export default function StudioPage() {
                       <input id="cloud-password" className="text-input" type="password" autoComplete="off" value={password} onChange={(event) => setPassword(event.target.value)} placeholder="STUDIO_ACCESS_PASSWORD" />
                       <p className="advanced-hint">Usada apenas na chamada remota. Não é enviada ao modelo nem salva na biblioteca.</p>
                     </details>
-                    <div className="prompt-preview"><div><span className="eyebrow">PROMPT ASSEMBLY</span><span className="prompt-status"><Check size={12} /> BRAND CONTEXT INJECTED</span></div><p>{promptPreview}</p></div>
+                    <div className="prompt-preview"><div><span className="eyebrow">FLUX PROMPT ASSEMBLY</span><span className="prompt-status"><Check size={12} /> BRAND CONTEXT INJECTED</span></div><p>{promptPreview}</p></div>
                     <div className="batch-control">
                       <span className="field-label">Variations per run <span>UP TO 3 REQUESTS</span></span>
                       <div><button className={batchSize === 1 ? "batch-choice active" : "batch-choice"} onClick={() => setBatchSize(1)}>1 image</button><button className={batchSize === 3 ? "batch-choice active" : "batch-choice"} onClick={() => setBatchSize(3)}>3 variations</button></div>
@@ -305,7 +305,7 @@ export default function StudioPage() {
                         : selectedAsset ? <div className="result-preview"><img src={assetUrls[selectedAsset.id] ?? ""} alt={selectedAsset.title} /><div className="result-overlay"><span>{selectedAsset.family} / GENERATED</span><button onClick={() => handleDownload(selectedAsset, format)}><Download size={14} /> Export {formats.find((item) => item.id === format)?.ratio}</button></div></div>
                         : <div className="empty-preview"><div className="empty-art"><div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" /><div className="art-core"><Aperture size={44} strokeWidth={1} /></div><div className="art-node node-one" /><div className="art-node node-two" /></div><span className="eyebrow">A CANVAS FOR SYSTEMS THINKING</span><h3>Make the invisible,<br /><em>visible.</em></h3><p>Your next visual asset starts with a clear idea.</p></div>}
                     </div>
-                    <div className="preview-caption"><span><Layers3 size={14} /> {selectedAsset ? selectedAsset.title : "Creative output / awaiting input"}</span><span>{selectedAsset ? formatDate(selectedAsset.createdAt) : "1024 × 1024 · JPEG source"}</span></div>
+                    <div className="preview-caption"><span><Layers3 size={14} /> {selectedAsset ? selectedAsset.title : "Creative output / awaiting input"}</span><span>{selectedAsset ? `${selectedAsset.blob.type === "image/svg+xml" ? "1200 × 1200 · SVG source" : "1024 × 1024 · JPEG source"} · ${formatDate(selectedAsset.createdAt)}` : "1200 × 1200 · Awaiting output"}</span></div>
                     <div className="workflow-strip"><div className="workflow-step active"><span>01</span><div><strong>Direction</strong><small>Brand context</small></div></div><ArrowRight size={14} /><div className="workflow-step"><span>02</span><div><strong>Generation</strong><small>Image model</small></div></div><ArrowRight size={14} /><div className="workflow-step"><span>03</span><div><strong>Selection</strong><small>Human review</small></div></div></div>
                     <div className="safety-note"><ShieldCheck size={15} /><span><strong>Human approval required.</strong> Generated images are drafts until reviewed. No asset is published automatically.</span></div>
                   </section>
