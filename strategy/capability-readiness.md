@@ -13,8 +13,8 @@ A Napse possui ativos relevantes de engenharia, marca e software, mas a tese de 
 | Capacidade | Estado observado | Prioridade | Próxima entrega mínima |
 |---|---|---|---|
 | Posicionamento e responsabilidade comercial | A nova tese de managed capabilities diverge do briefing atual, que descreve engenharia e implantação com operação empresarial sob responsabilidade do cliente. | P0 | Decisão explícita sobre o que a Napse assume e o que fica com o cliente. |
-| Segmentação/ICP | Quatro questões abertas no relatório; não há ICP vencedor comprovado. | P0 | ICP, anti-ICP, buyer, gatilho e scorecard. |
-| Oferta comercial | Há uma cadeia de capacidades proposta, mas nenhum primeiro Capability Spec comprovado. | P0 | Uma capacidade, um KPI, um escopo, dependências e exclusões. |
+| Segmentação/ICP | Napse generalista por design; saúde é o primeiro mercado de entrada. Subsegmento e ICP comprador ainda não validados. | P0 | ICP, anti-ICP, buyer, gatilho e scorecard. |
+| Oferta comercial | Lead Conversion & Recovery possui Capability Spec v0.1 em estado DESIGNED; ainda não VALIDATED. | P0 | Validar Lead Conversion & Recovery em saúde; KPI, escopo e SLAs numéricos dependem de discovery e baseline. |
 | Discovery e baseline | Modelo de discovery pago sugerido, sem método de baseline validado. | P0 | Roteiro, modelo de dados, período, fontes e critério de sucesso. |
 | Economia unitária | Não existem custos reais preenchidos no material. | P0 | Custo-hora, custos diretos, preço mínimo e margem por cliente. |
 | Contrato/SOW | Não foi demonstrada documentação contratual por capacidade. | P0 | SOW, SLA, DPA quando aplicável, change request, aceite e limites. |
@@ -28,6 +28,9 @@ A Napse possui ativos relevantes de engenharia, marca e software, mas a tese de 
 | Plataforma própria | NAF, MedCortex e Desktop são ativos distintos, com fronteiras específicas. | P2 para a venda inicial | Não fundir repositórios nem construir plataforma genérica antes de validar uma capacidade. |
 
 ## 3. Evidências observadas nos repositórios
+
+### Estratégia de capacidades
+O Capability Spec `strategy/capabilities/lead-conversion-and-recovery.md` está em estado DESIGNED v0.1. Define a capacidade transversal, perfil de saúde, responsabilidade, mensuração, baseline, SLA, aceite e validação com cinco compradores. Não prova demanda, implantação ou operação.
 
 ### Napse Foundations
 O README descreve o repositório como base de marca, conteúdo, SEO, UX e design. O briefing atual posiciona a Napse em engenharia de IA e diz que o cliente mantém a operação do processo enquanto a Napse responde pela engenharia. A nova tese deve ser decidida e versionada, não propagada para o site sem governança.
@@ -64,7 +67,7 @@ O README informa que o shell e Git Todo foram entregues, enquanto GitHub OAuth/P
 ### P0 — amanhã
 1. Decidir a fronteira de responsabilidade da Napse.
 2. Aprovar ICP inicial e anti-ICP.
-3. Escolher uma única capacidade piloto.
+3. Manter Lead Conversion & Recovery como capacidade transversal; escolher o processo/subsegmento de saúde para primeiro piloto.
 4. Especificar baseline, escopo, SLA, exceções e RACI.
 5. Calcular preço mínimo com custo completo.
 6. Configurar pipeline comercial e lista de contas.
