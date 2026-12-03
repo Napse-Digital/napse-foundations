@@ -4,7 +4,8 @@ A private, local-first creative workspace for Napse. The application is intentio
 
 ## MVP capabilities
 
-- Generate one image at a time with Cloudflare Workers AI / FLUX.1 schnell.
+- Generate one image or a sequential batch of three variations with Cloudflare Workers AI / FLUX.1 schnell.
+- Start from ten first-week content ideas or write a custom visual brief.
 - Apply Napse palette, family direction and anti-direction to every prompt.
 - Preview the assembled prompt before sending it.
 - Store generated assets in browser IndexedDB (no database or storage subscription).
