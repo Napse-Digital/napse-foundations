@@ -43,6 +43,7 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 ## Creative Engine
 
 - [NAPSE Creative Engine](./creative-engine/README.md) — direção visual operacional, design system, produção social e gerador offline de ativos SVG.
+- [Napse Creative Studio](./creative-studio/README.md) — aplicação privada para geração de imagens, biblioteca local e exportação de formatos sociais.
 
 ## Materiais-fonte
 
@@ -81,6 +82,12 @@ napse-foundations/
 ├── interfaces/
 │   ├── wireframes/
 │   └── mockups/
+├── creative-engine/
+│   ├── asset-factory/
+│   └── prompt-library/
+├── creative-studio/
+│   ├── app/
+│   └── lib/
 └── ux/
 ```
 
