@@ -57,9 +57,9 @@ Os nomes abaixo são papéis, não novos valores oficiais. Derivar via `color-mi
 
 | Token semântico | Origem | Uso |
 |---|---|---|
-| `surface-sage-soft` | Canvas + Sage em baixa proporção | superfícies claras amplas |
-| `surface-sage-raised` | Canvas + Mint | cards claros e painéis |
-| `surface-mint-wash` | Pale Mint + Canvas | destaque suave |
+| `surface-sage-soft` | Canvas + Sage (16%) | superfícies claras amplas |
+| `surface-sage-raised` | Canvas + Mint (24%) | cards claros e painéis |
+| `surface-mint-wash` | Pale Mint + Canvas (30%) | destaque suave |
 | `surface-forest-soft` | Dark Emerald + Sage | cards verdes intermediários |
 | `surface-forest-deep` | Deep Forest + Dark Emerald | zonas de foco |
 | `border-sage` | Forest/Line com alpha | bordas claras discretas |
