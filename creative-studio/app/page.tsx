@@ -2,9 +2,9 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
-  Aperture, ArrowDownToLine, ArrowLeft, ArrowRight, Check, ChevronDown,
-  CircleHelp, Clock3, Command, Download, ExternalLink, FolderOpen,
-  Grid2X2, ImagePlus, Layers3, LockKeyhole, MoreHorizontal, Plus,
+  Aperture, ArrowRight, Check, ChevronDown,
+  CircleHelp, Clock3, Download, ExternalLink, FolderOpen,
+  Grid2X2, ImagePlus, Layers3, LockKeyhole, Plus,
   RefreshCw, Search, Settings2, ShieldCheck, Sparkles, Trash2, WandSparkles,
   X, Zap,
 } from "lucide-react";
@@ -67,6 +67,7 @@ export default function StudioPage() {
   const [password, setPassword] = useState("");
   const [authenticated, setAuthenticated] = useState(false);
   const [assets, setAssets] = useState<AssetRecord[]>([]);
+  const [assetUrls, setAssetUrls] = useState<Record<string, string>>({});
   const [generating, setGenerating] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
@@ -79,7 +80,11 @@ export default function StudioPage() {
     listAssets().then(setAssets).catch(() => setError("A biblioteca local não pôde ser carregada neste navegador."));
   }, []);
 
-  const selectedFamily = families.find((item) => item.id === family)!;
+  useEffect(() => {
+    const entries = assets.map((asset) => [asset.id, URL.createObjectURL(asset.blob)] as const);
+    setAssetUrls(Object.fromEntries(entries));
+    return () => entries.forEach(([, url]) => URL.revokeObjectURL(url));
+  }, [assets]);
   const promptPreview = useMemo(() => buildPrompt(subject || "An abstract visual expression of intelligent operational capacity", family, format), [subject, family, format]);
   const filteredAssets = useMemo(() => assets.filter((asset) => {
     const term = search.toLowerCase();
@@ -241,7 +246,7 @@ export default function StudioPage() {
                     <div className="preview-toolbar"><div><span className="eyebrow">02 / OUTPUT PREVIEW</span><h2>Visual workspace</h2></div><span className="preview-badge"><span className="status-dot" /> READY</span></div>
                     <div className={generating ? "preview-stage is-loading" : "preview-stage"}>
                       {generating ? <div className="loading-state"><div className="loading-orbit"><Aperture size={32} /></div><strong>Building visual matter</strong><span>Applying Napse art direction · Rendering image</span><div className="loading-track"><i /></div></div>
-                        : selectedAsset ? <div className="result-preview"><img src={URL.createObjectURL(selectedAsset.blob)} alt={selectedAsset.title} /><div className="result-overlay"><span>{selectedAsset.family} / GENERATED</span><button onClick={() => handleDownload(selectedAsset, format)}><Download size={14} /> Export {formats.find((item) => item.id === format)?.ratio}</button></div></div>
+                        : selectedAsset ? <div className="result-preview"><img src={assetUrls[selectedAsset.id] ?? ""} alt={selectedAsset.title} /><div className="result-overlay"><span>{selectedAsset.family} / GENERATED</span><button onClick={() => handleDownload(selectedAsset, format)}><Download size={14} /> Export {formats.find((item) => item.id === format)?.ratio}</button></div></div>
                         : <div className="empty-preview"><div className="empty-art"><div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" /><div className="art-core"><Aperture size={44} strokeWidth={1} /></div><div className="art-node node-one" /><div className="art-node node-two" /></div><span className="eyebrow">A CANVAS FOR SYSTEMS THINKING</span><h3>Make the invisible,<br /><em>visible.</em></h3><p>Your next visual asset starts with a clear idea.</p></div>}
                     </div>
                     <div className="preview-caption"><span><Layers3 size={14} /> {selectedAsset ? selectedAsset.title : "Creative output / awaiting input"}</span><span>{selectedAsset ? formatDate(selectedAsset.createdAt) : "1024 × 1024 · JPEG source"}</span></div>
@@ -255,7 +260,7 @@ export default function StudioPage() {
                 <section className="library-panel">
                   <div className="library-toolbar"><div><span className="eyebrow">LOCAL ASSET STORAGE</span><h2>{assets.length} visual assets</h2></div><div className="search-box"><Search size={15} /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search assets..." /></div><button className="secondary-button" onClick={() => setTab("generate")}><Plus size={15} /> New generation</button></div>
                   {filteredAssets.length === 0 ? <div className="library-empty"><FolderOpen size={28} /><h3>{assets.length ? "No matching assets" : "Your library is waiting."}</h3><p>{assets.length ? "Try another search term." : "Generate your first visual and it will be saved in this browser."}</p><button className="secondary-button" onClick={() => setTab("generate")}><ImagePlus size={15} /> Create first asset</button></div> :
-                    <div className="asset-grid">{filteredAssets.map((asset) => <article className="asset-card" key={asset.id}><button className="asset-image" onClick={() => setSelectedAsset(asset)}><img src={URL.createObjectURL(asset.blob)} alt={asset.title} /></button><div className="asset-card-info"><div><span className="asset-family">{asset.family}</span><h3>{asset.title}</h3><small><Clock3 size={12} /> {formatDate(asset.createdAt)}</small></div><button className="icon-button" onClick={() => handleDelete(asset)} title="Delete asset"><Trash2 size={15} /></button></div><div className="asset-actions"><button onClick={() => handleDownload(asset, "portrait")}><Download size={13} /> 4:5</button><button onClick={() => handleDownload(asset, "square")}><Download size={13} /> 1:1</button><button onClick={() => handleDownload(asset, "story")}><Download size={13} /> 9:16</button></div></article>)}</div>}
+                    <div className="asset-grid">{filteredAssets.map((asset) => <article className="asset-card" key={asset.id}><button className="asset-image" onClick={() => setSelectedAsset(asset)}><img src={assetUrls[asset.id] ?? ""} alt={asset.title} /></button><div className="asset-card-info"><div><span className="asset-family">{asset.family}</span><h3>{asset.title}</h3><small><Clock3 size={12} /> {formatDate(asset.createdAt)}</small></div><button className="icon-button" onClick={() => handleDelete(asset)} title="Delete asset"><Trash2 size={15} /></button></div><div className="asset-actions"><button onClick={() => handleDownload(asset, "portrait")}><Download size={13} /> 4:5</button><button onClick={() => handleDownload(asset, "square")}><Download size={13} /> 1:1</button><button onClick={() => handleDownload(asset, "story")}><Download size={13} /> 9:16</button></div></article>)}</div>}
                   <p className="storage-note"><ShieldCheck size={14} /> Assets are stored in IndexedDB on this device. Clearing browser data may remove them. No cloud storage is configured in this MVP.</p>
                 </section>
               )}
