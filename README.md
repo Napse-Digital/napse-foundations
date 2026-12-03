@@ -42,7 +42,13 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 
 ## Engenharia e governança
 
+- [Status da migração Notion → GitHub](./docs/operations/notion-github-migration-status-2026-12-03.md) — inventário de evidências, bloqueios e critérios de conclusão.
+
 - [Política de versionamento trunk-only](./docs/engineering/TRUNK-ONLY-VERSION-CONTROL.md) — padrão obrigatório de commits diretos no trunk, validação local, CI, releases e segurança.
+
+## Napse Core — Client Experience Engineering
+
+- [Client Experience Engineering](./client-experience-engine/README.md) — capacidade de intake, briefing, direção específica do cliente, pipeline de entrega e gates de qualidade. Foundation v0.1; não implica implementação ou validação comercial.
 
 ## Creative Engine
 
