@@ -148,9 +148,9 @@ A presença digital deverá respeitar os ativos e tokens visuais fornecidos para
 - paleta verde profunda, esmeralda, sage e menta;
 - tipografia Manrope e Inter;
 - background de ondas luminosas em tons de verde;
-- personagem 3D humanoide com cérebro translúcido e jaqueta técnica branca.
+- arte humanoide 3D anterior, preservada somente no arquivo histórico de ativos.
 
-O personagem 3D fornecido deverá ser utilizado como elemento visual principal do hero.
+A homepage atual não deve utilizar o personagem 3D. O hero deve usar uma composição editorial ou topologia operacional vetorial 2D, sem WebGL ou 3D.
 
 Os valores cromáticos, tipografia e tokens do Design Kit v1 devem ser preservados. O SVG reconstruído do símbolo incluído no kit é provisório e não substitui o logotipo fornecido.
 

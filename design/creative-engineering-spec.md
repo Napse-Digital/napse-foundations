@@ -24,7 +24,7 @@ A próxima geração deve obedecer às regras desta especificação, mesmo quand
 
 A homepage deve parecer uma peça digital única, premium e deliberadamente composta: atmosfera orgânica e luminosa, engenharia precisa, conteúdo editorial e hierarquia inequívoca. A linguagem deve ser sexy sem ser espalhafatosa, tecnológica sem parecer um template de IA e inteligente sem depender de clichês de circuitos, robôs genéricos, neon aleatório ou painéis sem função.
 
-O personagem 3D fornecido, a marca oficial e a linguagem de ondas esmeralda são os três elementos com nexo causal. Nenhum deve ser aplicado como decoração isolada. O personagem representa a presença da Napse; as ondas representam o ambiente energético/inteligente; a tipografia e os diagramas conectam a atmosfera à oferta real de engenharia.
+A marca oficial, o campo de ondas esmeralda e a topologia operacional 2D são os elementos com nexo causal. Nenhum deve ser aplicado como decoração isolada. A topologia representa relações reais entre processo, contexto, agentes e sistemas; as ondas formam o ambiente visual; a tipografia conecta a atmosfera à oferta de engenharia. A arte humanoide 3D anterior está arquivada e não deve aparecer na homepage atual.
 
 ## 3. Regra central: um único campo visual contínuo
 
@@ -58,35 +58,28 @@ A hierarquia técnica recomendada:
 
 1. **Fonte visual original:** manter Ondas futurísticas em tons de verde.png intacto para referência de cor, brilho, profundidade e direção das ondas.
 2. **Arte vetorial estática:** criar um SVG de fundo de página inteira, em coordenadas contínuas, com gradientes, máscaras, curvas Bézier longas e textura controlada. Esse é o fallback de alta qualidade e permanece nítido em qualquer densidade.
-3. **Camada procedural opcional:** uma única cena/canvas global em Three.js com um plano e GLSL ShaderMaterial para gerar um campo de ondas/ruído suave. A cena fica por trás do conteúdo e não é reiniciada entre as sections.
-4. **Fallback:** SVG/CSS estático equivalente, sem depender de WebGL para leitura, contraste, conteúdo ou conversão.
+3. **Camada ambiental:** SVG/CSS global, com gradientes de baixa frequência, curvas vetoriais e movimento de baixa amplitude quando justificado.
+4. **Fallback:** o mesmo SVG/CSS em estado estático, sem depender de WebGL, canvas ou renderização 3D.
 
-A camada procedural deve aprofundar a arte original, não substituí-la por outro universo visual. Ela pode modular luminosidade e deslocamento com baixa amplitude, mas não deve adicionar partículas aleatórias, geometrias decorativas ou movimentos que não tenham relação com o campo de ondas.
+A camada ambiental deve aprofundar a arte original, sem adicionar partículas aleatórias, geometrias 3D, objetos flutuantes ou movimentos que não tenham relação com o campo de ondas.
 
-### 3.3. Regras para Three.js / WebGL
+### 3.3. Regras para SVG / CSS
 
-Three.js é uma opção válida quando resolve um problema visual concreto: continuidade do ambiente, ondas procedurais, profundidade e transição coerente entre trechos da página. Não é uma obrigação em todos os componentes.
+A homepage atual usa SVG/CSS para background, ilustrações e motion. Não adicionar Three.js, GLSL, WebGL, canvas 3D ou renderização 3D. A continuidade deve ser resolvida com um campo global, máscaras longas, gradientes de baixa frequência e curvas vetoriais.
 
-Para esta experiência, a arquitetura de referência é **uma cena global compartilhada**, não diversos canvases por section:
+- uma única camada ambiental compartilhada;
+- sem reiniciar o background na troca de section;
+- sem canvas para conteúdo acessível;
+- animar prioritariamente opacity e transform;
+- respeitar prefers-reduced-motion;
+- interromper loops quando a página não estiver visível;
+- manter fallback estático completo.
 
-- um renderer e uma cena;
-- um plano visual ou geometria mínima;
-- um shader responsável pelo campo de ondas/gradiente;
-- cores amostradas e calibradas a partir da paleta Napse e do PNG original;
-- coordenadas estáveis em relação ao scroll, sem reinicializar a composição na troca de section;
-- canvas decorativo com pointer-events: none e sem bloquear texto/controles;
-- não utilizar canvas para renderizar tipografia ou conteúdo que deveria ser HTML acessível;
-- limitar DPR em dispositivos móveis e reduzir qualidade adaptativamente;
-- pausar ou reduzir o render quando a aba estiver oculta ou a camada não estiver visível;
-- liberar buffers, texturas, listeners e recursos WebGL no ciclo de vida;
-- honrar prefers-reduced-motion, economia de dados e dispositivos com baixa capacidade;
-- nunca deixar um canvas preto/vazio se WebGL falhar.
-
-**Critério de escolha:** se SVG + CSS produzirem a mesma qualidade e continuidade com menor custo, preferir SVG + CSS. Three.js/GLSL entra quando a continuidade procedural ou o movimento justificarem o custo técnico.
+**Critério de escolha:** SVG + CSS são a implementação padrão e aprovada. Não adicionar dependência 3D à homepage.
 
 ### 3.4. Transições de superfície
 
-A paleta Canvas/White continua válida, mas não deve ser usada como uma sequência de blocos retangulares que interrompem a atmosfera principal. A direção padrão da próxima versão é uma experiência predominantemente escura, de fundo contínuo, com painéis e superfícies de contraste aplicados com parcimônia.
+A direção atual Soft Emerald Systems usa superfícies sage/canvas suaves como protagonistas, com Deep Forest e Dark Emerald como âncoras de contraste. A página continua compartilhando um único campo ambiental; as superfícies são planos editoriais integrados, com fades longos e sem faixas horizontais abruptas. Não usar branco puro como superfície padrão.
 
 Se uma superfície clara for necessária para legibilidade, deve ser um elemento intencional, com função e limites definidos, não um background de seção que corta o campo global. Não criar um painel branco que encoste em outro painel branco sem contorno, sem contraste e sem propósito.
 
@@ -221,16 +214,17 @@ O sistema não deve transformar cada informação em um card. A página precisa 
 - header integrado ao mesmo background global;
 - lockup oficial à esquerda, navegação concisa e CTA com variante Primary on dark;
 - headline e texto no lado esquerdo, com largura de leitura controlada;
-- personagem à direita, em escala grande, preservando cabeça, cérebro, crânio translúcido, jaqueta e marca Napse;
-- ondas luminosas interagem com o contorno do personagem, mas não prejudicam legibilidade;
-- fade inferior do personagem e do background mistura o hero ao campo global sem borda horizontal visível.
+- topologia operacional vetorial 2D à direita, ou composição editorial com espaço negativo;
+- linhas, nós e módulos representam relações reais de processo, contexto, agente e sistemas;
+- ondas e superfícies se misturam ao campo global sem borda horizontal visível;
+- nenhum personagem 3D, objeto 3D, WebGL ou efeito orbital genérico.
 
 ### Mobile
 
 - header compacto, com menu acessível;
-- headline, texto e CTA antes do personagem;
-- personagem abaixo do copy, em escala apropriada;
-- crop sem cortar a cabeça ou a identificação da marca;
+- headline, texto e CTA antes da topologia 2D;
+- topologia abaixo do copy, em escala apropriada quando empilhada;
+- reorganizar módulos sem cortes, rótulos ilegíveis ou overflow;
 - a luz e o background continuam para o restante da página, não terminam em um bloco retangular;
 - não inserir hero-image como uma imagem quadrada isolada com um fundo diferente.
 
@@ -279,7 +273,7 @@ Motion deve ampliar a sensação de profundidade, inteligência e continuidade. 
 
 - movimento atmosférico de ondas: lento, baixo em amplitude e contínuo;
 - hero: entrada única e controlada;
-- personagem: estático por padrão; parallax mínimo apenas se não danificar a leitura;
+- topologia 2D: entrada curta e desenho de paths apenas quando ajudam a leitura; sem parallax 3D;
 - botões: hover/focus/pressed discretos;
 - FAQ: expansão fluida, com estado semântico;
 - navegação mobile: estados aberto/fechado claros;
@@ -290,12 +284,12 @@ Motion deve ampliar a sensação de profundidade, inteligência e continuidade. 
 
 Os arquivos originais são fontes imutáveis. Não substituir, deformar, recortar de forma destrutiva ou recomprimir repetidamente.
 
-- personagem: PNG RGBA original 1024 × 1536; preparar derivados por breakpoint preservando alfa e detalhes;
+- arte humanoide 3D anterior: preservar no arquivo histórico, mas não carregar na homepage;
 - lockup: PNG RGBA original 2048 × 682; manter proporção e não redesenhar o logotipo;
 - ondas: PNG 1672 × 941; preservar o original e usar como referência visual para o campo contínuo;
 - screenshots recebidas: usar para pesquisa de composição, nunca como layout pronto ou prova de funcionalidade.
 
-Derivados para implementação devem ser exportados em formatos modernos quando apropriado (AVIF/WebP com fallback), com dimensões responsivas e sem artefatos em bordas transparentes. A versão-fonte PNG deve permanecer intacta. O background vetorial deve preferir SVG quando estático e shader quando houver necessidade real de continuidade procedural.
+Derivados para implementação devem ser exportados em formatos modernos quando apropriado (AVIF/WebP com fallback), com dimensões responsivas e sem artefatos em bordas transparentes. A versão-fonte PNG deve permanecer intacta. O background vetorial deve usar SVG/CSS estático e motion discreto, sem shader ou WebGL.
 
 ## 15. Acessibilidade, performance e robustez
 
@@ -309,7 +303,7 @@ Derivados para implementação devem ser exportados em formatos modernos quando 
 - imagens significativas precisam de alt apropriado; arte decorativa deve ser ignorada por tecnologias assistivas;
 - fallback de fundo estático deve existir;
 - reservar dimensões de imagens para evitar CLS;
-- otimizar o personagem (LCP) e adiar assets decorativos abaixo da dobra;
+- não carregar o personagem 3D arquivado; otimizar o SVG do hero e adiar assets decorativos abaixo da dobra;
 - carregar fontes evitando troca visual brusca;
 - medir LCP, INP e CLS quando houver implementação executável;
 - nunca alegar performance ou acessibilidade validadas sem evidência de navegador.
@@ -325,7 +319,7 @@ A próxima geração **não pode ser aprovada** se qualquer item abaixo falhar:
 - [ ] nenhum PNG foi esticado/repetido para cobrir a página toda.
 
 ### Composição
-- [ ] personagem, ondas e marca têm relação visual clara;
+- [ ] topologia 2D, ondas e marca têm relação visual clara;
 - [ ] nenhuma seção parece um template separado;
 - [ ] container, grid e alinhamentos permanecem consistentes;
 - [ ] conteúdo tem espaçamento deliberado, sem buracos ou colisões;
@@ -348,7 +342,7 @@ A próxima geração **não pode ser aprovada** se qualquer item abaixo falhar:
 
 ## 17. Entregáveis exigidos na próxima geração
 
-1. background contínuo autoral (SVG estático e, se justificado, proposta procedural Three.js/GLSL);
+1. background contínuo autoral em SVG/CSS, com fallback estático;
 2. mockups completos desktop, tablet e mobile;
 3. pranchas de revisão raster para facilitar visualização;
 4. inventário de crops e posicionamento dos ativos;

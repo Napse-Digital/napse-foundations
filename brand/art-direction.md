@@ -14,11 +14,11 @@ O design não pode parecer um template SaaS genérico nem um conjunto de seçõe
 
 ## 2. Nexo causal dos ativos
 
-Os três elementos centrais não são independentes:
+Os elementos centrais devem trabalhar como um único sistema visual:
 
 - **Lockup oficial:** identifica e assina a experiência.
-- **Personagem 3D fornecido:** representa a presença tecnológica da Napse e dá singularidade ao hero.
-- **Ondas esmeralda:** formam o ambiente de inteligência/energia no qual a marca e o personagem existem.
+- **Topologia operacional 2D:** representa processos, contexto, agentes e sistemas com relações compreensíveis. A arte humanoide 3D anterior está arquivada e não deve aparecer na homepage.
+- **Ondas esmeralda:** formam o ambiente visual contínuo no qual marca, tipografia e diagramas existem.
 
 A tipografia editorial e os diagramas de engenharia conectam essa atmosfera visual às capacidades reais da empresa. Nenhum elemento deve aparecer como adesivo, card de decoração ou imagem aleatória.
 
@@ -57,7 +57,7 @@ A atmosfera deve existir atrás de header, hero, conteúdo, integrações, FAQ, 
 - Não esticar o asset original para cobrir a página inteira.
 - Não introduzir cards com background próprio como substituto de continuidade.
 
-O PNG original continua preservado como referência de cor, curvas e luz. A extensão vertical deve ser arte nova, em SVG procedural ou um campo global de Three.js/GLSL, com fallback estático equivalente.
+O PNG original continua preservado como referência de cor, curvas e luz. A extensão vertical deve ser arte nova em SVG/CSS, com continuidade global e fallback estático. Não usar Three.js, GLSL, WebGL ou 3D.
 
 ## 5. Hero
 
@@ -67,23 +67,16 @@ O PNG original continua preservado como referência de cor, curvas e luz. A exte
 - Lockup oficial à esquerda.
 - Navegação reduzida e CTA primário no contexto de fundo escuro.
 - Copy à esquerda em uma coluna de leitura controlada.
-- Personagem grande à direita, reconhecível e sem distorção.
-- A luz/onda deve interagir com o recorte do personagem.
-- A região inferior do personagem e do fundo se mistura ao campo geral, sem borda horizontal.
-
-Preservar:
-- crânio translúcido;
-- cérebro verde luminoso;
-- face e peças mecânicas;
-- jaqueta branca;
-- identificação da marca na jaqueta.
+- Topologia operacional 2D ou composição editorial à direita, sem texto adicional desnecessário.
+- Linhas e nós devem representar relações reais, não decoração abstrata.
+- O campo ambiental continua atrás da ilustração, sem painel com fundo desconectado.
 
 ### Mobile
 
 - Header compacto e acessível.
-- Copy e CTA antes do personagem.
-- Personagem aparece abaixo do primeiro bloco de mensagem.
-- Manter cabeça/cérebro e identificação da jaqueta visíveis.
+- Copy e CTA antes da topologia 2D.
+- A topologia aparece abaixo do primeiro bloco de mensagem quando o layout mobile exigir empilhamento.
+- Reorganizar nós e conectores sem reduzir labels ou criar overflow.
 - Reenquadrar o fundo sem criar um retângulo de imagem isolado.
 - Continuar o mesmo campo visual no conteúdo abaixo.
 
@@ -141,7 +134,7 @@ Reprovar:
 - botões sem contraste com sua superfície;
 - cores redundantes;
 - tipografia comprimida;
-- personagem em escala irrelevante ou recorte que destrói sua identidade;
+- uso da arte humanoide 3D arquivada na homepage;
 - elementos abstratos sem relação com a oferta;
 - neon, partículas e efeitos genéricos sem função.
 

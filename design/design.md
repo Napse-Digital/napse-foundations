@@ -16,17 +16,19 @@ All subsequent mockups and handoffs must follow the Creative Engineering Spec. E
 
 Premium editorial technology: cinematic green atmosphere, organic wave geometry, exact typography, deliberate hierarchy and restrained interaction. The result should be sensual and intelligent without generic AI decoration or disconnected visual gimmicks.
 
-The logo, humanoid character and emerald waves must have a clear visual relationship:
+The official lockup, emerald wave field and semantic 2D diagrams must have a clear visual relationship:
 - the official lockup establishes the brand;
-- the supplied 3D character gives the hero its identity;
+- 2D operational topology or editorial whitespace gives the hero its visual identity;
 - the wave field creates one shared environment for the full page;
 - typography, diagrams and motion connect this environment to Napse's engineering offer.
+
+The former humanoid 3D character is archived and must not appear in the current homepage.
 
 ## 3. One continuous visual field
 
 The entire homepage shares one continuous global background from header through footer. Section wrappers are transparent by default. The field must never restart at section boundaries, expose blank strips, end at the hero, or reveal accidental white gaps.
 
-The source wave image is preserved as a visual source, not stretched, tiled or reused as independent section backgrounds. Its language must be extended into a continuous SVG composition. A single global Three.js/GLSL scene is optional only when SVG/CSS cannot deliver the desired quality; a static equivalent is mandatory.
+The source wave image is preserved as a visual source, not stretched, tiled or reused as independent section backgrounds. Its language must be extended into a continuous SVG composition. Use a single global SVG/CSS field. Three.js, GLSL, WebGL and 3D are not approved for the current homepage.
 
 See [Background Continuity System](./background-continuity-system.md) for the full regeneration pipeline.
 
@@ -81,9 +83,9 @@ Dark panels and light surfaces are selective accents, not replacements for the c
 
 ## 8. Hero asset rules
 
-The supplied character is a raster asset, not an editable 3D model. It must remain the hero protagonist. Preserve its skull, luminous brain, face, white jacket and Napse mark. Never distort its aspect ratio or reconstruct it with a generic illustration.
+The current hero must use editorial composition and/or a semantic 2D SVG topology. Do not use the former humanoid 3D character, generic AI mascots, 3D objects or WebGL scenes. Do not invent relationships that the page copy does not support.
 
-Use the original horizontal lockup without rebuilding the wordmark or substituting the provisional mark. Wave imagery must blend with the character and the global field.
+Use the original horizontal lockup without rebuilding the wordmark or substituting the provisional mark. Wave imagery must blend with the hero composition and the global field.
 
 ## 9. Buttons and interaction states
 
@@ -99,11 +101,11 @@ All interactive elements must define default, hover, focus-visible, active, disa
 
 ## 10. Responsive design
 
-Design for 1440 × 900, 1024 × 768, 768 × 1024 and 390 × 844. Tablet is its own composition, not a squeezed desktop. Hero, character, grid, diagrams and background must each reframe intentionally. Full details are in [Responsive Guidelines](./responsive-guidelines.md).
+Design for 1440 × 900, 1024 × 768, 768 × 1024 and 390 × 844. Tablet is its own composition, not a squeezed desktop. Hero, 2D topology, grid, diagrams and background must each reframe intentionally. Full details are in [Responsive Guidelines](./responsive-guidelines.md).
 
 ## 11. Motion
 
-Use motion for continuity, depth and feedback, not decoration. A single global atmospheric layer may animate subtly. Prefer SVG/CSS; use one shared Three.js scene only when necessary. Keep a static fallback, respect reduced motion and release GPU resources. See [Motion Guidelines](./motion-guidelines.md).
+Use motion for continuity, depth and feedback, not decoration. A single global atmospheric layer may animate subtly. Use SVG/CSS only for the current homepage. Keep a static fallback and respect reduced motion. See [Motion Guidelines](./motion-guidelines.md).
 
 ## 12. Accessibility and verification
 

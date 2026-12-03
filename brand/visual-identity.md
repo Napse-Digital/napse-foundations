@@ -1,7 +1,7 @@
 # Identidade visual — Napse
 
 > **Escopo:** fundamentos visuais para a presença digital institucional.  
-> **Base:** logotipos, background, personagem 3D, screenshots e Design Kit v1 fornecidos.
+> **Base:** logotipos, background, screenshots e Design Kit v1 fornecidos; a arte humanoide 3D anterior está arquivada e fora da aplicação atual.
 
 ## 1. Personalidade visual
 
@@ -92,24 +92,23 @@ O background de ondas fornecido é parte essencial da linguagem visual. Seus gra
 A iluminação deverá:
 - criar profundidade;
 - conduzir o olhar;
-- reforçar o personagem no hero;
+- reforçar a topologia operacional 2D ou a composição editorial no hero;
 - respeitar contraste e legibilidade.
 
 Evitar glow exagerado, partículas excessivas ou grafismos que concorram com a mensagem.
 
-## 7. Personagem 3D
+## 7. Arte humanoide 3D anterior — arquivada
 
-O personagem humanoide fornecido é um ativo central da identidade visual aplicada à homepage e deverá aparecer obrigatoriamente no hero.
+O personagem humanoide 3D fornecido permanece preservado no inventário histórico, mas **não é um ativo aprovado para a homepage atual**. Não deve ser utilizado no hero, em cards, diagramas ou novas peças digitais sem nova aprovação explícita.
 
-Elementos característicos:
-- crânio translúcido;
-- cérebro luminoso;
-- estrutura mecânica detalhada;
-- jaqueta técnica branca;
-- emblema Napse no peito e identificação na manga;
-- iluminação esmeralda e menta.
+A homepage atual deve privilegiar:
+- topologia operacional vetorial 2D;
+- diagramas SVG semanticamente corretos;
+- composição editorial e espaço negativo;
+- ondas esmeralda como atmosfera ambiental;
+- tipografia e superfícies como principais elementos de identidade.
 
-Preservar sua identidade visual e acabamento. Não substituir por uma ilustração genérica. A direção de arte definirá crop, escala e comportamento responsivo.
+Não reconstruir o personagem em 2D nem substituí-lo por outro humanoide genérico.
 
 ## 8. Ícones
 
@@ -124,8 +123,8 @@ Sistema linear inspirado em Lucide:
 
 1. Preservar os ativos fornecidos.
 2. Manter a paleta e os tokens do kit.
-3. Usar o personagem como destaque do hero.
-4. Preservar o campo global escuro e usar superfícies claras apenas de forma pontual, com função editorial e transição coerente.
+3. Usar topologia operacional 2D ou composição editorial como destaque do hero; não utilizar o personagem 3D arquivado.
+4. Aplicar a direção Soft Emerald Systems: superfícies sage/canvas suaves e âncoras Deep Forest, com transições longas e contínuas.
 5. Reservar iluminação e transparência para pontos de destaque.
 6. Garantir legibilidade e contraste.
 7. Evitar decoração sem função.
@@ -141,6 +140,6 @@ Sistema linear inspirado em Lucide:
 
 ## 11. Background e continuidade global
 
-A linguagem das ondas verdes fornecidas deve ser estendida a um único campo visual contínuo que atravesse a homepage inteira. O asset original permanece intacto e não deve ser esticado, repetido ou dividido em imagens independentes por seção. A arte derivada deverá conservar espectro cromático, direção de luz e curvas orgânicas, usando SVG de alta qualidade e, opcionalmente, uma camada global Three.js/GLSL com fallback estático.
+A linguagem das ondas verdes fornecidas deve ser estendida a um único campo visual contínuo que atravesse a homepage inteira. O asset original permanece intacto e não deve ser esticado, repetido ou dividido em imagens independentes por seção. A arte derivada deverá conservar espectro cromático, direção de luz e curvas orgânicas, usando SVG/CSS de alta qualidade, sem Three.js, GLSL, WebGL ou renderização 3D.
 
 Seções são camadas de conteúdo sobre o mesmo campo atmosférico. Não são permitidas faixas brancas, lacunas entre containers, reinícios de background, recortes horizontais abruptos ou superfícies claras redundantes. A referência normativa é [Creative Engineering Spec](../design/creative-engineering-spec.md).
