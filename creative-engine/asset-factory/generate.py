@@ -35,7 +35,7 @@ def palette_board() -> str:
 def organic_field() -> str:
     defs=f'''<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{C["deep"]}"/><stop offset=".55" stop-color="{C["emerald"]}"/><stop offset="1" stop-color="{C["deep"]}"/></linearGradient>
 <radialGradient id="glow"><stop stop-color="{C["mint"]}" stop-opacity=".42"/><stop offset="1" stop-color="{C["accent"]}" stop-opacity="0"/></radialGradient>
-<filter id="blur"><feGaussianBlur stdDeviation="42"/></filter></defs>'''
+<filter id="blur"><feGaussianBlur stdDeviation="42"/></filter>'''
     body=f'<rect width="1800" height="1100" fill="url(#bg)"/>'
     body+='<ellipse cx="1200" cy="350" rx="520" ry="330" fill="url(#glow)" filter="url(#blur)"/>'
     paths=[
@@ -52,7 +52,7 @@ def organic_field() -> str:
 
 def social_template() -> str:
     defs=f'''<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{C["deep"]}"/><stop offset="1" stop-color="{C["emerald"]}"/></linearGradient>
-<radialGradient id="r"><stop stop-color="{C["accent"]}" stop-opacity=".65"/><stop offset="1" stop-color="{C["deep"]}" stop-opacity="0"/></radialGradient></defs>'''
+<radialGradient id="r"><stop stop-color="{C["accent"]}" stop-opacity=".65"/><stop offset="1" stop-color="{C["deep"]}" stop-opacity="0"/></radialGradient>'''
     body='<rect width="1080" height="1350" fill="url(#g)"/>'
     body+='<ellipse cx="850" cy="520" rx="490" ry="470" fill="url(#r)"/>'
     body+=f'<path d="M-80 1050 C260 780 420 1250 760 920 S1050 680 1200 760" fill="none" stroke="{C["mint"]}" stroke-opacity=".28" stroke-width="3"/>'
