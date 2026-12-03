@@ -27,7 +27,6 @@ export function createOfflineSvg(family: AssetFamily, seed = Date.now()): Blob {
     for (let i = 0; i < 7; i += 1) {
       const y = 260 + i * 105 + random() * 50;
       const lift = 150 + random() * 360;
-      const drift = 680 + random() * 420;
       shapes.push(`<path d="M-120 ${y} C 180 ${y-lift}, 360 ${y+lift}, 650 ${y-80} S 1120 ${y-lift/2}, 1340 ${y-180}" fill="none" stroke="${i%2 ? palette.sage : palette.mint}" stroke-opacity="${0.16 + random()*0.2}" stroke-width="${2 + random()*4}"/>`);
     }
     shapes.push(`<circle cx="820" cy="510" r="210" fill="none" stroke="${palette.pale}" stroke-opacity=".16" stroke-width="2"/><circle cx="820" cy="510" r="285" fill="none" stroke="${palette.mint}" stroke-opacity=".1"/>`);
@@ -48,12 +47,12 @@ export function createOfflineSvg(family: AssetFamily, seed = Date.now()): Blob {
   } else if (family === "CAPABILITY") {
     for(let i=0;i<5;i++){
       const x=105+i*220;
-      shapes.push(`<rect x="${x}" y="${385+(i%2)*24}" width="165" height="240" rx="18" fill="${palette.emerald}" fill-opacity=".75" stroke="${i===2?palette.pale:palette.sage}" stroke-opacity="${i===2?.8:.42}" stroke-width="${i===2?3:2}"/><circle cx="${x+82}" cy="${475+(i%2)*24}" r="${25+i*2}" fill="none" stroke="${palette.mint}" stroke-opacity=".6" stroke-width="2"/><path d="M${x+36} ${555+(i%2)*24} H${x+130} M${x+36} ${580+(i%2)*24} H${x+105}" stroke="${palette.sage}" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>`);
+      shapes.push(`<rect x="${x}" y="${385+(i%2)*24}" width="165" height="240" rx="18" fill="${palette.emerald}" fill-opacity=".75" stroke="${i===2?palette.pale:palette.sage}" stroke-opacity="${i === 2 ? 0.8 : 0.42}" stroke-width="${i===2?3:2}"/><circle cx="${x+82}" cy="${475+(i%2)*24}" r="${25+i*2}" fill="none" stroke="${palette.mint}" stroke-opacity=".6" stroke-width="2"/><path d="M${x+36} ${555+(i%2)*24} H${x+130} M${x+36} ${580+(i%2)*24} H${x+105}" stroke="${palette.sage}" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>`);
       if(i<4) shapes.push(`<path d="M${x+165} ${505+(i%2)*24} H${x+220}" stroke="${palette.pale}" stroke-opacity=".7" stroke-width="3"/><circle cx="${x+192}" cy="${505+(i%2)*24}" r="5" fill="${palette.mint}"/>`);
     }
   } else if (family === "EVIDENCE") {
     shapes.push(`<circle cx="600" cy="600" r="330" fill="none" stroke="${palette.sage}" stroke-opacity=".3" stroke-width="2"/><circle cx="600" cy="600" r="260" fill="none" stroke="${palette.mint}" stroke-opacity=".5" stroke-width="2"/><circle cx="600" cy="600" r="165" fill="${palette.emerald}" fill-opacity=".55" stroke="${palette.pale}" stroke-opacity=".6" stroke-width="3"/><circle cx="600" cy="600" r="72" fill="url(#glow)"/>`);
-    for(let i=0;i<72;i++){const a=i*Math.PI/36,inner=i%6===0?340:352,outer=374;const x1=600+Math.cos(a)*inner,y1=600+Math.sin(a)*inner,x2=600+Math.cos(a)*outer,y2=600+Math.sin(a)*outer;shapes.push(`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${palette.mint}" stroke-opacity="${i%6===0?.75:.25}" stroke-width="${i%6===0?3:1.5}"/>`);}
+    for(let i=0;i<72;i++){const a=i*Math.PI/36,inner=i%6===0?340:352,outer=374;const x1=600+Math.cos(a)*inner,y1=600+Math.sin(a)*inner,x2=600+Math.cos(a)*outer,y2=600+Math.sin(a)*outer;shapes.push(`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${palette.mint}" stroke-opacity="${i % 6 === 0 ? 0.75 : 0.25}" stroke-width="${i%6===0?3:1.5}"/>`);}
   } else if (family === "HUMAN") {
     shapes.push(`<path d="M180 780 C250 500 390 360 560 360 C720 360 780 520 920 470 C1030 430 1090 520 1020 630 C960 720 840 730 780 850 C720 980 560 1030 420 930 C320 860 250 880 180 780Z" fill="${palette.forest}" fill-opacity=".55" stroke="${palette.mint}" stroke-opacity=".48" stroke-width="3"/><path d="M300 720 C410 610 490 570 590 590 C700 612 730 700 840 650" fill="none" stroke="${palette.pale}" stroke-opacity=".72" stroke-width="5" stroke-linecap="round"/><circle cx="600" cy="600" r="115" fill="none" stroke="${palette.mint}" stroke-opacity=".35" stroke-width="2"/><circle cx="600" cy="600" r="160" fill="none" stroke="${palette.sage}" stroke-opacity=".2" stroke-width="2"/>`);
   } else if (family === "SIGNAL") {
