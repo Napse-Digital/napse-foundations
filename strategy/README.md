@@ -7,10 +7,11 @@ Este diretório traduz a tese de Managed Business Capabilities em decisões come
 1. [Bootstrap executivo](./managed-business-capabilities-bootstrap.md) — decisões e plano de ativação.
 2. [Segmentação e ICP](./market-segmentation-and-icp.md) — quem priorizar e quem desqualificar.
 3. [Capability Spec — Lead Conversion & Recovery](./capabilities/lead-conversion-and-recovery.md) — capacidade transversal, aplicação inicial em saúde, operação, métricas e validação.
-4. [Landscape competitivo](./competitive-landscape.md) — concorrentes, substitutos e espaços de diferenciação.
-5. [Economia unitária](./unit-economics.md) — custo, preço, margem e gates.
-6. [Distribuição e vendas](./distribution-playbook.md) — aquisição de clientes sem venda artesanal infinita.
-7. [Mapa de capacidades incompletas](./capability-readiness.md) — lacunas, prioridade, owner e critérios de saída.
+4. [Validação de compradores de saúde](./healthcare-buyer-validation.md) — roteiro e critérios para as cinco conversas iniciais.
+5. [Landscape competitivo](./competitive-landscape.md) — concorrentes, substitutos e espaços de diferenciação.
+6. [Economia unitária](./unit-economics.md) — custo, preço, margem e gates.
+7. [Distribuição e vendas](./distribution-playbook.md) — aquisição de clientes sem venda artesanal infinita.
+8. [Mapa de capacidades incompletas](./capability-readiness.md) — lacunas, prioridade, owner e critérios de saída.
 
 ## Princípios de uso
 
