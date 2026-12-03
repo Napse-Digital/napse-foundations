@@ -37,7 +37,9 @@ Criar regra de indicação: perfil aceito, registro no CRM, atribuição, eventu
 
 ### B. Outbound nomeado
 
-- Construir lista de 30–50 contas do ICP.
+- Primeiro lote: cinco conversas com compradores do mercado de saúde para validar processo, dor, urgência e disposição a pagar.
+- Registrar evidência por entrevista; não tratar interesse genérico como validação.
+- Depois do primeiro gate de evidência, ampliar para uma lista nomeada de 30–50 contas do ICP validado.
 - Identificar decisor e sinal observável de dor.
 - Enviar abordagem contextual com uma pergunta de processo, não uma oferta genérica de “IA”.
 - Usar 2–3 mensagens de follow-up com intervalo definido.
@@ -101,12 +103,14 @@ As quantidades abaixo são metas de atividade para aprendizagem, não previsões
 
 | Período | Atividade | Saída |
 |---|---|---|
-| Dias 1–2 | Escolher ICP, capacidade, mensagem e scorecard | Oferta v0.1 e lista de 30–50 contas |
-| Dias 3–5 | Entrevistas e conversas de problema | Evidências, linguagem do cliente e objeções |
-| Dias 6–8 | Outbound nomeado e indicações | Reuniões qualificadas |
-| Dias 9–10 | Propor discovery pago a contas qualificadas | Propostas e feedback de preço |
-| Dias 11–12 | Fechar e iniciar diagnóstico/piloto | Baseline e acesso controlado |
-| Dias 13–14 | Rever dados e ajustar oferta | Decisão de continuar, alterar ICP ou matar hipótese |
+| Dias 1–2 | Fechar capacidade transversal e preparar roteiro para saúde | Capability Brief e scorecard |
+| Dias 3–5 | Fazer cinco conversas iniciais com compradores de saúde | Episódios, volumes, custos, sistemas, urgência e disposição a pagar |
+| Dias 6–8 | Rever evidência e selecionar subsegmento/processo | Decisão de continuar ou ajustar hipótese |
+| Dias 9–10 | Propor discovery pago apenas a compradores qualificados | Propostas e feedback de preço |
+| Dias 11–12 | Se houver compromisso, iniciar discovery/piloto com acesso controlado | Baseline e plano de entrega |
+| Dias 13–14 | Rever dados e decidir | Continuar, estreitar, alterar ou abandonar hipótese |
+
+A lista de 30–50 contas é uma etapa de ampliação após a validação inicial, não pré-requisito para as cinco primeiras conversas.
 
 ## 6. Métricas
 
