@@ -26,6 +26,19 @@ const families: { id: AssetFamily; title: string; detail: string; guidance: stri
   { id: "BUILD", title: "Build log", detail: "Processo e bastidores", guidance: "documentary still life, studio materials, real process artifacts" },
 ];
 
+const quickStarts: { title: string; family: AssetFamily; subject: string }[] = [
+  { title: "Agentes dentro de sistemas", family: "SYSTEM", subject: "A modular network of specialized agents coordinating tools, context and operational systems as one coherent architecture." },
+  { title: "Contexto e memória", family: "SYSTEM", subject: "Layered information structures converging into a coherent, persistent context field for reliable operations." },
+  { title: "Integração entre plataformas", family: "ENGINEERING", subject: "Distinct enterprise software systems connected through precise, reliable pathways and shared operational interfaces." },
+  { title: "Workflow verificável", family: "CAPABILITY", subject: "A clear sequence of operational modules with inputs, outputs, feedback and human approval checkpoints." },
+  { title: "Supervisão humana", family: "HUMAN", subject: "A calm human gesture overseeing an intelligent operational system, emphasizing responsibility and control." },
+  { title: "Avaliação em produção", family: "EVIDENCE", subject: "A precise engineered structure passing through calibrated measurement frames and quality gates." },
+  { title: "Capacidade reutilizável", family: "ENGINEERING", subject: "One reusable software capability expanding into a coherent modular system on a precise grid." },
+  { title: "Inteligência em movimento", family: "FIELD", subject: "Monumental flowing organic forms expressing intelligence in motion, built with precision and restraint." },
+  { title: "Construir sem teatro", family: "BUILD", subject: "A documentary still life of a real engineering workbench with notebook, diagrams and understated technical materials." },
+  { title: "Mais capacidade operacional", family: "SIGNAL", subject: "Layered architectural forms opening into a larger organized space, expressing expanded operational capacity." },
+];
+
 const formats: { id: Format; title: string; ratio: string; width: number; height: number; note: string }[] = [
   { id: "portrait", title: "Instagram portrait", ratio: "4:5", width: 1080, height: 1350, note: "1080 × 1350" },
   { id: "square", title: "Quadrado", ratio: "1:1", width: 1080, height: 1080, note: "1080 × 1080" },
@@ -69,6 +82,8 @@ export default function StudioPage() {
   const [assets, setAssets] = useState<AssetRecord[]>([]);
   const [assetUrls, setAssetUrls] = useState<Record<string, string>>({});
   const [generating, setGenerating] = useState(false);
+  const [batchSize, setBatchSize] = useState<1 | 3>(1);
+  const [generationProgress, setGenerationProgress] = useState(0);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [search, setSearch] = useState("");
@@ -94,36 +109,44 @@ export default function StudioPage() {
   const handleGenerate = useCallback(async () => {
     if (!subject.trim()) { setError("Descreva a ideia visual antes de gerar."); return; }
     if (!authenticated || !password) { setError("Informe a senha de acesso do Studio."); return; }
-    setGenerating(true); setError(""); setNotice("");
+    setGenerating(true); setGenerationProgress(0); setError(""); setNotice("");
+    let completed = 0;
     try {
-      const response = await fetch("/api/generate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "x-studio-password": password },
-        body: JSON.stringify({ prompt: promptPreview, seed: seed.trim() ? Number(seed) : undefined }),
-      });
-      if (!response.ok) {
-        const payload = await response.json().catch(() => ({}));
-        throw new Error(payload.error || `Falha na geração (HTTP ${response.status}).`);
+      for (let index = 0; index < batchSize; index += 1) {
+        setGenerationProgress(index + 1);
+        const seedValue = seed.trim() ? Number(seed) + index : undefined;
+        const response = await fetch("/api/generate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "x-studio-password": password },
+          body: JSON.stringify({ prompt: promptPreview, seed: seedValue }),
+        });
+        if (!response.ok) {
+          const payload = await response.json().catch(() => ({}));
+          throw new Error(payload.error || `Falha na geração (HTTP ${response.status}).`);
+        }
+        const blob = await response.blob();
+        const asset: AssetRecord = {
+          id: makeId(),
+          title: batchSize > 1 ? `${subject.trim().slice(0, 58)} · ${index + 1}` : subject.trim().slice(0, 72),
+          prompt: promptPreview,
+          family,
+          createdAt: new Date().toISOString(),
+          blob,
+        };
+        await saveAsset(asset);
+        setAssets((current) => [asset, ...current]);
+        setSelectedAsset(asset);
+        completed += 1;
       }
-      const blob = await response.blob();
-      const asset: AssetRecord = {
-        id: makeId(),
-        title: subject.trim().slice(0, 72),
-        prompt: promptPreview,
-        family,
-        createdAt: new Date().toISOString(),
-        blob,
-      };
-      await saveAsset(asset);
-      setAssets((current) => [asset, ...current]);
-      setSelectedAsset(asset);
-      setNotice("Imagem gerada e salva nesta biblioteca local.");
+      setNotice(completed === 1 ? "Imagem gerada e salva nesta biblioteca local." : `${completed} variações geradas e salvas na biblioteca local.`);
     } catch (caught) {
-      setError(caught instanceof Error ? caught.message : "Erro inesperado na geração.");
+      const detail = caught instanceof Error ? caught.message : "Erro inesperado na geração.";
+      setError(completed > 0 ? `${completed} imagem(ns) foram salvas antes da falha. ${detail}` : detail);
     } finally {
       setGenerating(false);
+      setGenerationProgress(0);
     }
-  }, [authenticated, family, password, promptPreview, seed, subject]);
+  }, [authenticated, batchSize, family, password, promptPreview, seed, subject]);
 
   const handleDelete = async (asset: AssetRecord) => {
     await removeAsset(asset.id);
@@ -228,6 +251,12 @@ export default function StudioPage() {
                     <label className="field-label" htmlFor="visual-brief">What should the image communicate? <span>{subject.length}/500</span></label>
                     <textarea id="visual-brief" maxLength={500} value={subject} onChange={(event) => setSubject(event.target.value)} placeholder="Ex.: Um sistema modular conectando diferentes ferramentas em uma operação coesa..." rows={5} />
                     <div className="field-hint"><CircleHelp size={13} /> Descreva a ideia, não a estética. A direção visual é aplicada automaticamente.</div>
+                    <div className="quick-starts">
+                      <div className="quick-start-head"><span className="field-label">Start from a content idea</span><span>FIRST-WEEK SERIES</span></div>
+                      <div className="quick-start-grid">
+                        {quickStarts.map((item) => <button key={item.title} onClick={() => { setFamily(item.family); setSubject(item.subject); }} className="quick-start">{item.title}<ArrowRight size={12} /></button>)}
+                      </div>
+                    </div>
                     <label className="field-label">Output composition <span>MODEL OUTPUT: 1:1</span></label>
                     <div className="format-grid">
                       {formats.map((item) => <button key={item.id} className={format === item.id ? "format-option chosen" : "format-option"} onClick={() => setFormat(item.id)}><span className={`ratio-icon ratio-${item.id}`} /><span><strong>{item.ratio}</strong><small>{item.title}</small></span></button>)}
@@ -238,8 +267,12 @@ export default function StudioPage() {
                       <input id="seed" className="text-input" inputMode="numeric" value={seed} onChange={(event) => setSeed(event.target.value.replace(/\D/g, "").slice(0, 10))} placeholder="Random" />
                     </details>
                     <div className="prompt-preview"><div><span className="eyebrow">PROMPT ASSEMBLY</span><span className="prompt-status"><Check size={12} /> BRAND CONTEXT INJECTED</span></div><p>{promptPreview}</p></div>
-                    <button className="generate-button" onClick={handleGenerate} disabled={generating || !subject.trim()}>{generating ? <><RefreshCw className="spin" size={17} /> Generating image...</> : <><Sparkles size={17} /> Generate image <span>↗</span></>}</button>
-                    <div className="generation-foot"><span><Zap size={13} /> FLUX.1 schnell · 4 steps</span><span>1 image / request</span></div>
+                    <div className="batch-control">
+                      <span className="field-label">Variations per run <span>UP TO 3 REQUESTS</span></span>
+                      <div><button className={batchSize === 1 ? "batch-choice active" : "batch-choice"} onClick={() => setBatchSize(1)}>1 image</button><button className={batchSize === 3 ? "batch-choice active" : "batch-choice"} onClick={() => setBatchSize(3)}>3 variations</button></div>
+                    </div>
+                    <button className="generate-button" onClick={handleGenerate} disabled={generating || !subject.trim()}>{generating ? <><RefreshCw className="spin" size={17} /> Generating {generationProgress}/{batchSize}...</> : <><Sparkles size={17} /> Generate {batchSize === 1 ? "image" : "3 variations"} <span>↗</span></>}</button>
+                    <div className="generation-foot"><span><Zap size={13} /> FLUX.1 schnell · 4 steps</span><span>{batchSize} image request(s) · free quota applies</span></div>
                   </section>
 
                   <section className="preview-column">
