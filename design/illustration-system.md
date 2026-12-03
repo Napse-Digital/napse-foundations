@@ -6,14 +6,14 @@ Criar uma linguagem de ilustração técnica própria para a Napse. O diagrama d
 
 ## 2. Asset library
 
-The editable SVG source assets are stored in [assets/design-engineering](../assets/design-engineering/README.md):
+Os arquivos-fonte SVG editáveis estão em [assets/design-engineering](../assets/design-engineering/README.md):
 - hero-operational-topology.svg
 - operational-flow.svg
 - agent-architecture.svg
 - engineering-journey.svg
 - responsibility-boundary.svg
 
-Foundations is the source of truth. Implementation repositories copy these assets and may adapt layout/size, but must preserve the semantic geometry and Napse palette.
+Foundations é a fonte de verdade. Repositórios de implementação copiam esses ativos e podem adaptar layout/escala, mas devem preservar a geometria semântica e a paleta Napse.
 
 ## 3. Gramática visual
 

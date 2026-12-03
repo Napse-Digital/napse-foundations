@@ -5,7 +5,7 @@
 - Current visual direction: [Visual Language v2](visual-language-v2.md)
 - Component contracts: [Component Library](component-library.md)
 - Motion behavior: [Motion System](motion-system.md)
-- Diagrams and illustration: [Illustration System](illustration-system.md)
+- Diagrams and illustration: [Illustration System](illustration-system.md) and [SVG Asset Library](../assets/design-engineering/README.md)
 - Frontend architecture: [Implementation Architecture](implementation-architecture.md)
 - QA: [Visual QA Checklist](visual-qa-checklist.md), [Contrast Audit](contrast-audit.md), [Responsive Guidelines](responsive-guidelines.md)
 
