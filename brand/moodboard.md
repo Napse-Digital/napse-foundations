@@ -11,16 +11,11 @@ O repertório combina estruturas biomórficas, superfícies translúcidas, luz e
 
 ## 2. Elementos centrais do moodboard
 
-### A. Personagem 3D
+### A. Arte humanoide 3D anterior — arquivo histórico
 
-Ativo obrigatório no hero:
-- crânio transparente;
-- cérebro luminoso em tons de menta e esmeralda;
-- anatomia mecânica;
-- jaqueta técnica branca;
-- emblema Napse.
+O personagem fornecido permanece preservado como registro do processo, mas está fora da homepage atual. Não utilizar no hero ou em novas peças sem nova aprovação explícita.
 
-O personagem representa a presença tecnológica da marca e deve ser o ponto visual mais forte do hero.
+O ponto visual do hero passa a ser a tipografia editorial e uma topologia operacional vetorial 2D, quando a ilustração ajudar a explicar o conceito.
 
 ### B. Ondas luminosas
 
@@ -30,7 +25,7 @@ Background de ondas verdes:
 - linhas fluidas e biomórficas;
 - padrões hexagonais e pontos discretos.
 
-Aplicação principal no hero. Usos secundários em seções escuras devem ser pontuais.
+Aplicação como campo ambiental contínuo, com transições longas entre superfícies sage/canvas e âncoras Deep Forest.
 
 ### C. Logotipo
 
@@ -45,7 +40,7 @@ Usar a versão fornecida, não o SVG de reconstrução provisória do Design Kit
 
 A imagem de hero e a captura vertical da página servem para estudar:
 - distribuição de conteúdo;
-- escala do personagem;
+- escala da topologia 2D;
 - contraste entre fundos escuros e claros;
 - cards e painéis;
 - ritmo de leitura;
@@ -74,11 +69,11 @@ Preservar o sistema do Design Kit v1:
 
 ## 5. Linguagem de composição
 
-- hero cinematográfico em duas colunas no desktop;
-- personagem em destaque à direita;
+- hero editorial em duas colunas no desktop;
+- topologia operacional 2D à direita ou espaço negativo;
 - título e CTAs com leitura prioritária à esquerda;
-- áreas claras após o hero;
-- painéis escuros para temas técnicos;
+- superfícies sage/canvas suaves com protagonismo, sem branco puro como fundo padrão;
+- âncoras Deep Forest para contraste e temas técnicos;
 - diagramas de sistemas com linhas finas;
 - cards com bordas discretas e raios consistentes;
 - grafismos luminosos reservados a poucos pontos.

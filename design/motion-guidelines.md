@@ -28,28 +28,15 @@ If the continuous background is animated:
 - avoid bright flashes, high-frequency noise and obvious pulsing;
 - preserve content contrast at every scroll position.
 
-A static SVG/CSS version is mandatory. The page must remain complete if WebGL is unavailable or motion is reduced.
+SVG/CSS is the approved implementation. The page must remain complete if JavaScript fails or motion is reduced.
 
-## 4. Three.js / GLSL selection
+## 4. SVG/CSS only
 
-Use Three.js or GLSL only when procedural continuity or real depth materially improves the result beyond the static SVG/CSS solution.
+The current homepage uses SVG/CSS for background, illustration and motion. Three.js, GLSL, WebGL, React Three Fiber, canvas 3D and ornamental 3D are not approved. Use Motion for React for viewport and scroll choreography, and preserve a complete static fallback.
 
-If selected:
-- one renderer and one shared scene for the page atmosphere;
-- one minimal plane and a controlled shader field;
-- no unrelated particle systems or random decorative geometry;
-- canvas is decorative and has pointer-events disabled;
-- do not render text or meaningful content into canvas;
-- cap DPR on mobile;
-- pause when hidden or offscreen;
-- release GPU resources, listeners and observers;
-- provide the static fallback before enabling the animated layer.
+## 5. Hero and topology
 
-Do not add React Three Fiber unless the real implementation stack is React and the integration justifies it.
-
-## 5. Hero and character
-
-The supplied character is raster. Do not pretend it is a live 3D model. Keep it static by default. A single subtle entrance or very restrained parallax can be considered if it does not interfere with text, CTA, identity or performance.
+The former humanoid 3D artwork is archived and must not appear in the homepage. Use a semantic 2D SVG topology or editorial whitespace. The illustration may enter with opacity/translate and may draw a small number of meaningful paths; no 3D parallax, tilt, rotation or ornamental effects.
 
 ## 6. Interface interactions
 

@@ -15,12 +15,12 @@ Treat the page atmosphere as a continuous stack with four conceptual layers:
 
 | Layer | Function | Behavior |
 |---|---|---|
-| A. Base field | Deep Forest foundation | Full-page, no section reset |
-| B. Ambient color volume | Dark Emerald / Forest / Sage gradients | Smooth, overlapping transitions |
+| A. Base field | Soft Sage / Canvas and Deep Forest anchors | Full-page, no section reset |
+| B. Ambient color volume | Sage / Canvas / Dark Emerald / Forest gradients | Smooth, overlapping transitions |
 | C. Luminous wave geometry | Organic green wave contours inspired by the supplied asset | Continuous curves and controlled glow |
 | D. Fine detail | Very subtle grain, dot field or geometric trace | Low contrast, never competes with copy |
 
-The supplied character and brand mark are foreground assets, not part of the background stack.
+The official lockup and semantic 2D diagrams are foreground assets, not part of the background stack. The former humanoid 3D artwork is archived and excluded from the homepage.
 
 ## 3. Preserve the source image
 
@@ -42,7 +42,7 @@ The original file is the visual reference. The continuous extension is a new der
 ### 4.1. Preferred static artwork
 
 Create one SVG artwork with a tall, continuous composition for the static mockup and fallback:
-- Deep Forest base;
+- Soft Sage/Canvas and Deep Forest anchor zones;
 - large soft radial gradients;
 - 3–5 long Bézier wave paths that span multiple section boundaries;
 - gradient strokes and carefully layered low-opacity fills;
@@ -52,21 +52,11 @@ Create one SVG artwork with a tall, continuous composition for the static mockup
 
 The long curves should cross section boundaries and continue beyond the artboard edges. Never end all wave paths at the same horizontal line.
 
-### 4.2. Optional procedural scene
+### 4.2. Motion layer
 
-When implementation can justify the dependency and runtime cost, use one shared Three.js scene with a GLSL shader:
-- one renderer, one scene, one camera and a minimal plane;
-- one coherent shader field;
-- normalized page/viewport coordinates so the wave state continues as the user scrolls;
-- a low-amplitude flow field influenced by the source image's curves;
-- slight parallax only where it supports depth;
-- subtle color breathing, not obvious pulsing;
-- no particles unless they explain a data or connection relationship;
-- no repeated WebGL canvas in each section.
+The current homepage uses SVG/CSS only. Do not add Three.js, GLSL, WebGL, React Three Fiber or 3D scenes. Motion may modulate opacity and transform at low amplitude, but must not change the geometry or restart at section boundaries.
 
-React Three Fiber is conditional on the actual implementation stack. If the page is not React-based, use the minimum integration surface that the stack supports. Never add React solely to host a background effect.
-
-### 4.3. Non-WebGL fallback
+### 4.3. Static fallback
 
 The static SVG and CSS fallback must:
 - use the same color range and curve language;
@@ -76,7 +66,7 @@ The static SVG and CSS fallback must:
 - not block pointer or keyboard interaction;
 - preserve sufficient contrast behind text and buttons.
 
-A failed WebGL context must never create a black rectangle or remove the background.
+The background must remain complete if JavaScript or the Motion runtime fails.
 
 ## 5. Section transitions
 
@@ -104,7 +94,7 @@ The same wave or light source should be able to flow behind multiple content blo
 
 - Place text over quieter parts of the field.
 - Place brighter waves away from long paragraphs and small labels.
-- The hero character should visually interact with the wave field; its lower silhouette should fade into the same atmosphere instead of stopping at a hard rectangle.
+- The hero's 2D operational topology should sit within the same ambient field; its panel must fade into the atmosphere instead of stopping at a hard rectangle.
 - Diagrams should borrow the same line weight, mint highlights and emerald range.
 - Card surfaces should not replace the global field. Use them only when grouping is necessary.
 - Avoid using one glow behind every card; reserve luminance for the hero, key transition and final CTA.
@@ -131,11 +121,11 @@ Pass conditions:
 - wave paths remain coherent from top to bottom;
 - content contrast remains readable;
 - mobile framing does not look like a compressed desktop scene;
-- a WebGL failure still leaves a complete static visual.
+- JavaScript/Motion failure still leaves a complete static visual.
 
 A background that only looks continuous in the hero screenshot has not passed.
 ## 9. Current SVG studies
 
 Three self-contained SVG studies are now stored under [interfaces/background](../interfaces/background/README.md): desktop 1600 × 1000, tablet 768 × 1024 and mobile 390 × 844. They use no external image references and no repeated bitmap tiles. These are **ambient field studies v0.1**, not final approved artwork. The source PNG is preserved and the vector studies interpret its lighting, contour and color language.
 
-Approval is blocked until the field is composed with the supplied character and the real copy, then reviewed through complete page renders at 1440, 1024, 768 and 390 px. The studies must not be treated as final merely because their SVGs render.
+Approval is blocked until the field is composed with the 2D operational topology and the real copy, then reviewed through complete page renders at 1440, 1024, 768 and 390 px. The studies must not be treated as final merely because their SVGs render.

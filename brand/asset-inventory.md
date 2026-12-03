@@ -22,13 +22,13 @@ Ainda não foi recebido um arquivo vetorial oficial do lockup completo. Os PNGs 
 
 ## 3. Ativos visuais principais
 
-### 3.1. Personagem 3D — ativo obrigatório do hero
+### 3.1. Personagem 3D — ativo histórico arquivado
 
 | Arquivo no repositório | Formato / dimensões | Tamanho atual | Descrição | Utilização |
 |---|---|---:|---|---|
-| [image(6).png](../assets/image%286%29.png) | PNG, 1024 × 1536, RGBA | 3,278,903 bytes | Personagem humanoide com crânio translúcido, cérebro luminoso esmeralda/menta, estrutura mecânica e jaqueta técnica branca com marca Napse. | **Deve ser utilizado como elemento visual principal do hero da homepage.** |
+| [image(6).png](../assets/image%286%29.png) | PNG, 1024 × 1536, RGBA | 3,278,903 bytes | Personagem humanoide com crânio translúcido, cérebro luminoso esmeralda/menta, estrutura mecânica e jaqueta técnica branca com marca Napse. | **Preservar como ativo histórico; não utilizar na homepage atual.** |
 
-O personagem não é uma sugestão opcional nem um placeholder. É o elemento visual protagonista definido para o hero. Seu recorte, escala, posicionamento e tratamento responsivo deverão ser definidos nos mockups, preservando sua aparência.
+Este arquivo permanece no inventário para rastreabilidade e preservação. A direção atual não utiliza personagem 3D; o hero deve usar topologia operacional 2D ou composição editorial.
 
 ### 3.2. Background de ondas
 
@@ -68,13 +68,13 @@ Os arquivos textuais do ZIP foram extraídos e preservados em [design-kit/v1-sou
 - **Tipografia:** preservar Manrope para títulos e Inter para corpo/interface.
 - **Espaçamento, raios, sombras e motion:** manter como base do sistema de design.
 - **CSS, tokens e Tailwind:** preservar os arquivos-fonte originais e manter documentação de trabalho em `design/`.
-- **Personagem 3D:** preservar e utilizar no hero.
+- **Personagem 3D:** preservar no arquivo histórico; não utilizar na homepage atual.
 - **SVG `napse-mark.svg`:** reconstrução provisória; arquivar como referência do kit, mas não usar como logotipo oficial da Napse.
 
 ## 6. Hierarquia de fontes visuais
 
 1. Logotipo e elementos de marca fornecidos pelo responsável do projeto.
-2. Personagem 3D e background de ondas fornecidos: ativos que devem compor a direção visual da homepage.
+2. Background de ondas fornecido: referência de cor e atmosfera; personagem 3D: ativo arquivado, fora da aplicação atual.
 3. Design Kit v1: referência de tokens e componentes a preservar.
 4. Screenshots e prompt original: referências de composição e conteúdo a reprocessar.
 
@@ -83,8 +83,8 @@ Os arquivos textuais do ZIP foram extraídos e preservados em [design-kit/v1-sou
 - Não distorcer o lockup.
 - Não substituir a logo fornecida pelo SVG provisório.
 - Não alterar os valores de cor do kit sem decisão explícita.
-- Não substituir o personagem por um robô genérico.
-- Não omitir o personagem do hero.
+- Não utilizar o personagem 3D arquivado na homepage.
+- Utilizar topologia 2D semanticamente correta ou espaço editorial; não substituir por mascote genérico.
 - Não usar métricas, logos de clientes, depoimentos ou avaliações fictícias presentes nas referências.
 - Não apresentar integrações como conectadas sem confirmação.
 - Preservar os originais e produzir cópias otimizadas para uso digital.
