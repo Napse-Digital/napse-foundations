@@ -40,6 +40,10 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 | [interfaces/wireframes](./interfaces/wireframes/) | Wireframes estruturais desktop e mobile em SVG. |
 | [interfaces/mockups](./interfaces/mockups/) | Mockups de alta fidelidade desktop e mobile em SVG. |
 
+## Creative Engine
+
+- [NAPSE Creative Engine](./creative-engine/README.md) — direção visual operacional, design system, produção social e gerador offline de ativos SVG.
+
 ## Materiais-fonte
 
 - [Inventário de ativos](./brand/asset-inventory.md) — logotipo, personagem, background e screenshots recebidos.
