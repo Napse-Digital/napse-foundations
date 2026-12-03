@@ -40,6 +40,10 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 | [interfaces/wireframes](./interfaces/wireframes/) | Wireframes estruturais desktop e mobile em SVG. |
 | [interfaces/mockups](./interfaces/mockups/) | Mockups de alta fidelidade desktop e mobile em SVG. |
 
+## Engenharia e governança
+
+- [Política de versionamento trunk-only](./docs/engineering/TRUNK-ONLY-VERSION-CONTROL.md) — padrão obrigatório de commits diretos no trunk, validação local, CI, releases e segurança.
+
 ## Creative Engine
 
 - [NAPSE Creative Engine](./creative-engine/README.md) — direção visual operacional, design system, produção social e gerador offline de ativos SVG.
