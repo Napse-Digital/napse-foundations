@@ -21,7 +21,7 @@ button{border:0;border-radius:9px;padding:11px 14px;font-weight:700;cursor:point
 .preview-panel{display:flex;flex-direction:column;gap:14px;min-width:0}.preview-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .preview-head strong{font:700 13px Manrope,Arial}.preview-head span{font-size:11px;color:var(--body)}
 .stage{background:#dce5e0;border-radius:16px;padding:20px;display:flex;justify-content:center;align-items:center;min-height:520px;overflow:auto}
-#preview{display:block;width:min(100%,660px);height:auto;max-height:78vh;box-shadow:0 20px 55px #08171540;background:var(--deep)}
+#preview{display:block;width:min(100%,660px);height:auto;box-shadow:0 20px 55px #08171540;background:var(--deep)}#preview svg{display:block;width:100%;height:auto;max-height:78vh}
 .palette{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.swatch{height:28px;border-radius:6px;border:2px solid transparent;cursor:pointer}.swatch.active{outline:2px solid var(--ink);outline-offset:2px}
 .note{font-size:11px;line-height:1.5;color:var(--body);padding:12px;background:#f1f6f3;border-radius:9px;margin-top:14px}
 @media(max-width:900px){main{grid-template-columns:1fr;padding:14px}.stage{min-height:360px}header{padding:18px}}
@@ -82,7 +82,7 @@ const rule='<line x1="'+margin+'" y1="'+(h*.135)+'" x2="'+(w-margin)+'" y2="'+(h
 const signatureSvg='<text x="'+margin+'" y="'+(h*.93)+'" fill="'+p.accent+'" font-family="Inter,Arial" font-size="'+(w*.013)+'" letter-spacing="4">'+esc(signature.toUpperCase())+'</text>';
 const indexSvg='<text x="'+(w-margin)+'" y="'+(h*.93)+'" text-anchor="end" fill="'+p.fg+'" opacity=".55" font-family="Inter,Arial" font-size="'+(w*.012)+'">CREATIVE SYSTEM / '+String(seed).padStart(4,'0')+'</text>';
 const glow='<defs><radialGradient id="glow"><stop offset="0" stop-color="'+p.mid+'" stop-opacity=".85"/><stop offset="1" stop-color="'+p.bg+'" stop-opacity="0"/></radialGradient></defs><ellipse cx="'+(w*.77)+'" cy="'+(h*.28)+'" rx="'+(w*.42)+'" ry="'+(h*.38)+'" fill="url(#glow)"/>';
-lastSvg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'">'+glow+'<rect width="100%" height="100%" fill="'+p.bg+'"/>'+motif+topMark+rule+titleSvg+bodySvg+signatureSvg+indexSvg+'</svg>';
+lastSvg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'"><rect width="100%" height="100%" fill="'+p.bg+'"/>'+glow+motif+topMark+rule+titleSvg+bodySvg+signatureSvg+indexSvg+'</svg>';
 $('preview').innerHTML=lastSvg;
 }
 function download(name,blob){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
