@@ -101,16 +101,17 @@ O relatório Promethean estima margem líquida após impostos média de 13% para
 
 ### 2.4 Distribuição: como vender sem uma operação comercial intensiva e personalizada?
 
-**Recomendação:** founder-led sales e account-based selling por um período inicial, apoiados por indicação e parceiros. Não escalar tráfego pago antes de haver ICP, oferta, prova e conversão validados.
+**Decisão de desenho:** a aquisição da Napse deve ser Digital-First, Self-Service e Async-First. O modelo não deve depender de reuniões conduzidas pelo fundador nem de uma equipe comercial presumida.
 
-- Construir uma lista nomeada de 30–50 contas que atendam ao ICP.
-- Priorizar warm introductions, rede local/regional e decisores com sinais de dor observáveis.
-- Conduzir entrevistas de problema, não demonstrações genéricas de IA.
-- Converter oportunidades qualificadas em diagnóstico pago com escopo fechado.
-- Buscar 2–3 pilotos pagos de uma única capacidade, não dez projetos diferentes.
-- Produzir conteúdo de autoridade com teardown de processos, mapas de vazamento, métricas e demonstração do método — nunca com claims não comprovados.
-- Ativar parceiros de CRM/ERP, contabilidade consultiva, consultorias setoriais, agências de demanda, software houses e associações empresariais por indicação com regra de atribuição e conflito clara.
-- Usar mídia paga para amplificar uma oferta validada e capturar demanda existente; não como substituto de entendimento de mercado.
+- Jornada padrão: conteúdo/indicação/outbound contextual → página de capacidade → solicitação digital → intake progressivo → qualificação → discovery assíncrono → diagnóstico → proposta digital → aprovação.
+- Manter caminho self-service e caminho assistido por e-mail/mensagens/documentos. O comprador escolhe quando possível.
+- Reunião é opcional e excepcional: solicitada pelo comprador, necessária para resolver lacuna crítica ou justificada por risco/valor. Não é gate nem KPI.
+- O desenho inicial deve funcionar com o fundador solo e ferramentas simples. Não pressupor equipe, parceiros, agentes ou automações já implementados.
+- Começar manualmente; automatizar apenas tarefas repetíveis depois de evidência de volume e estabilidade.
+- Validar cinco casos de compradores de saúde por canais assíncronos, documentos ou conversas opcionais. A meta é evidência comercial, não cinco reuniões.
+- Usar conteúdo de autoridade e outbound contextual para levar a um CTA digital; não escalar mídia paga antes de validar ICP, oferta e conversão.
+- Não prometer que o processo é autônomo antes de existir implementação e evidência.
+
 
 ## 3. Primeira capacidade: Lead Conversion & Recovery
 
@@ -182,8 +183,9 @@ O NAF SDK é infraestrutura interna para agentes e workflows; não é a oferta c
 - Se não houver histórico confiável, instrumentar baseline antes de prometer melhoria.
 
 ### Bloco 3 — validação comercial
-- Conduzir cinco conversas com compradores de saúde.
+- Obter cinco casos de validação com compradores de saúde por questionário/troca escrita, análise documental autorizada ou conversa síncrona opcional.
 - Registrar processo atual, episódios de falha, volume, custo, sistemas, alternativas, urgência e disposição a pagar.
+- Testar se o comprador consegue avançar sem reunião; registrar fricção e exceções sem tornar a reunião requisito.
 - Solicitar evidência operacional apenas com autorização.
 - Buscar compromisso concreto: acesso ao processo/dados, proposta, diagnóstico pago ou piloto pago.
 - Decidir continuar, estreitar, alterar ou abandonar a hipótese.
@@ -195,9 +197,10 @@ O NAF SDK é infraestrutura interna para agentes e workflows; não é a oferta c
 - Não desenvolver plataforma ou software novo antes de confirmar comprador, problema e condições de compra.
 
 ### Bloco 5 — distribuição
-- Preparar lista nomeada de compradores de saúde e cadência contextual.
+- Preparar página de capacidade, CTA e intake progressivo; manter o fluxo operável manualmente.
+- Preparar lista nomeada de compradores de saúde e cadência contextual que leve ao fluxo digital.
 - Usar conteúdo técnico para demonstrar método e evidência; prospecção ativa para validar demanda.
-- Registrar objeções, preço, ciclo, dependências e motivos de não compra.
+- Registrar conversão por etapa, abandono, completude do intake, tempo até proposta, objeções, preço, dependências e motivos de não compra.
 - Após validação inicial, replicar a mesma capacidade em outros setores com configurações específicas.
 
 ## 8. Critério de conclusão do bootstrap
@@ -215,3 +218,9 @@ O bootstrap não estará concluído porque existem prompts, skills ou um site pu
 - Um backlog priorizado por impacto, esforço, risco e dependência.
 
 **Status final da tese:** modelo plausível e categoria econômica existente; diferenciação da Napse, ICP vencedor, margem e canal de distribuição ainda não comprovados.
+
+## 9. Aquisição async-first e sincronização documental
+
+A jornada comercial é Digital-First, Self-Service e Async-First. Reuniões não são obrigatórias; são opcionais e excepcionais. O desenho deve funcionar com o fundador solo e operação manual assistida antes de automatização. Ver [Distribuição e vendas](./distribution-playbook.md), [Validação de compradores](./healthcare-buyer-validation.md) e [Plano de continuidade](./continuation-plan.md).
+
+Todo conteúdo autoral criado ou alterado em repositórios Napse deve ter cópia integral no Vault `gabriel-slchaves/vault-knowledge`, em `1 PROJETOS/Napse`. Ver [Política de sincronização com o Vault](./vault-sync-policy.md).
