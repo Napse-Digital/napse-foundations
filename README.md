@@ -10,6 +10,8 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 
 ## Documentos principais
 
+| [Creative Engine](./creative-engine/README.md) | Sistema de direção visual, engenharia criativa e produção de ativos sem dependência de APIs pagas. |
+
 | Arquivo | Responsabilidade |
 |---|---|
 | [briefing.md](./briefing.md) | Contexto, objetivos, posicionamento, público, oferta e diretrizes gerais. |

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Napse Creative Studio</title>
+<style>
+:root{--deep:#081715;--emerald:#1E443A;--forest:#305B4F;--sage:#6D9E8F;--mint:#9BC7B8;--pale:#B2D6C9;--accent:#348C6F;--canvas:#F0F4F2;--ink:#10201C;--body:#53615C;--line:#DCE7E2}
+*{box-sizing:border-box}body{margin:0;background:#e9efec;color:var(--ink);font:14px Inter,Arial,sans-serif}
+header{background:var(--deep);color:white;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #29433b}
+.brand{font:800 19px Manrope,Arial,sans-serif;letter-spacing:-.7px}.brand span{color:var(--pale)}header small{color:#9bc7b8;letter-spacing:2px;font-size:10px}
+main{max-width:1440px;margin:auto;padding:24px;display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 10px 30px #10201c0b}
+h1{font:800 22px Manrope,Arial;margin:0 0 6px;letter-spacing:-.7px}h2{font:700 12px Manrope,Arial;text-transform:uppercase;letter-spacing:1.3px;color:var(--forest);margin:22px 0 12px}
+p.sub{margin:0;color:var(--body);line-height:1.5;font-size:12px}
+label{display:block;font-size:11px;font-weight:700;color:#53615c;margin:12px 0 6px}
+input,textarea,select{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 11px;font:13px Inter,Arial;color:var(--ink);background:#fbfdfc}
+textarea{min-height:76px;resize:vertical;line-height:1.45}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{border:0;border-radius:9px;padding:11px 14px;font-weight:700;cursor:pointer;font-size:12px}
+.primary{background:var(--deep);color:white}.secondary{background:var(--pale);color:var(--ink)}.ghost{background:#edf3f0;color:var(--forest)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.preview-panel{display:flex;flex-direction:column;gap:14px;min-width:0}.preview-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.preview-head strong{font:700 13px Manrope,Arial}.preview-head span{font-size:11px;color:var(--body)}
+.stage{background:#dce5e0;border-radius:16px;padding:20px;display:flex;justify-content:center;align-items:center;min-height:520px;overflow:auto}
+#preview{display:block;width:min(100%,660px);height:auto;max-height:78vh;box-shadow:0 20px 55px #08171540;background:var(--deep)}
+.palette{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.swatch{height:28px;border-radius:6px;border:2px solid transparent;cursor:pointer}.swatch.active{outline:2px solid var(--ink);outline-offset:2px}
+.note{font-size:11px;line-height:1.5;color:var(--body);padding:12px;background:#f1f6f3;border-radius:9px;margin-top:14px}
+@media(max-width:900px){main{grid-template-columns:1fr;padding:14px}.stage{min-height:360px}header{padding:18px}}
+</style></head>
+<body>
+<header><div class="brand">napse<span>.</span></div><small>CREATIVE ENGINE / STUDIO 001</small></header>
+<main>
+<section class="panel">
+<h1>Creative Studio</h1><p class="sub">Composição visual determinística. Sem API, sem cartão, sem dependência externa.</p>
+<h2>Formato e composição</h2>
+<label for="format">Formato de saída</label><select id="format">
+<option value="square">Instagram · 1:1</option><option value="portrait">Instagram · 4:5</option><option value="story">Story / Reel · 9:16</option><option value="landscape">Landscape · 16:9</option><option value="linkedin">LinkedIn · 1.91:1</option></select>
+<label for="layout">Linguagem visual</label><select id="layout"><option value="editorial">Editorial / Swiss grid</option><option value="manifesto">Manifesto / Typography</option><option value="system">System / Engineering map</option></select>
+<h2>Mensagem</h2>
+<label for="eyebrow">Eyebrow</label><input id="eyebrow" value="NAPSE / FIELD NOTES">
+<label for="title">Headline</label><textarea id="title">Inteligência em movimento. Construída com precisão.</textarea>
+<label for="bodycopy">Texto de apoio</label><textarea id="bodycopy">Engenharia de IA para transformar processos em capacidades operacionais.</textarea>
+<label for="signature">Assinatura</label><input id="signature" value="NAPSE DIGITAL SOLUTIONS">
+<h2>Paleta</h2><div class="palette" id="palette"></div>
+<div class="row"><div><label for="density">Intensidade gráfica</label><input id="density" type="range" min="1" max="5" value="3"></div><div><label for="seed">Variação</label><input id="seed" type="number" min="1" max="9999" value="127"></div></div>
+<div class="actions"><button class="primary" id="generate">Gerar composição</button><button class="ghost" id="random">Nova variação</button></div>
+<div class="actions"><button class="secondary" id="svg">Exportar SVG</button><button class="secondary" id="png">Exportar PNG</button></div>
+<div class="note"><b>Modo zero-spend:</b> esta ferramenta cria composições vetoriais. Imagens generativas e provedores externos serão módulos opcionais, nunca necessários para usar o estúdio.</div>
+</section>
+<section class="preview-panel"><div class="preview-head"><strong>LIVE ARTBOARD</strong><span id="dimensions">1080 × 1080 · SVG</span></div>
+<div class="stage"><div id="preview"></div></div>
+<div class="panel"><b style="font:700 12px Manrope">Princípio de produção</b><p class="sub" style="margin-top:6px">A IA pode criar matéria visual. A Napse controla direção, tipografia, composição, marca, claims e exportação. Texto e logotipo não devem ser delegados ao gerador de imagem.</p></div>
+</section></main>
+<script>
+(function(){
+const palettes=[{name:'Deep',bg:'#081715',fg:'#FFFFFF',accent:'#B2D6C9',mid:'#1E443A'},{name:'Emerald',bg:'#1E443A',fg:'#FFFFFF',accent:'#B2D6C9',mid:'#305B4F'},{name:'Light',bg:'#F0F4F2',fg:'#10201C',accent:'#348C6F',mid:'#DCE7E2'},{name:'Forest',bg:'#305B4F',fg:'#FFFFFF',accent:'#9BC7B8',mid:'#1E443A'},{name:'Ink',bg:'#10201C',fg:'#F0F4F2',accent:'#9BC7B8',mid:'#305B4F'},{name:'Sage',bg:'#6D9E8F',fg:'#081715',accent:'#F0F4F2',mid:'#305B4F'},{name:'Mint',bg:'#B2D6C9',fg:'#10201C',accent:'#305B4F',mid:'#9BC7B8'}];
+const sizes={square:[1080,1080],portrait:[1080,1350],story:[1080,1920],landscape:[1920,1080],linkedin:[1200,627]};
+let palette=0,lastSvg='';const $=id=>document.getElementById(id);
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function wrapText(text,maxChars){const words=String(text).split(/\s+/);const lines=[];let line='';words.forEach(w=>{if((line+' '+w).trim().length>maxChars&&line){lines.push(line);line=w}else line=(line+' '+w).trim()});if(line)lines.push(line);return lines}
+function render(){
+const format=$('format').value,layout=$('layout').value,[w,h]=sizes[format],p=palettes[palette],seed=Math.max(1,Number($('seed').value)||1),density=Number($('density').value);
+$('dimensions').textContent=w+' × '+h+' · SVG';
+const margin=Math.round(w*.085),title=$('title').value.trim(),body=$('bodycopy').value.trim(),eyebrow=$('eyebrow').value.trim(),signature=$('signature').value.trim();
+const titleSize=Math.round(Math.min(w,h)*(layout==='manifesto' ? .105 : .078)),bodySize=Math.round(w*.023),lineGap=titleSize*1.12;
+const maxChars=Math.max(14,Math.round((w-margin*2)/(titleSize*.54)));
+const titleLines=wrapText(title,maxChars),bodyLines=wrapText(body,Math.round((w-margin*2)/(bodySize*.55)));
+const titleY=Math.round(h*(layout==='manifesto' ? .39 : .34));
+const titleSvg=titleLines.map((line,i)=>'<text x="'+margin+'" y="'+(titleY+i*lineGap)+'" fill="'+p.fg+'" font-family="Manrope,Arial,sans-serif" font-size="'+titleSize+'" font-weight="800" letter-spacing="-'+(titleSize*.045)+'">'+esc(line)+'</text>').join('');
+const bodyY=titleY+titleLines.length*lineGap+bodySize*1.2;
+const bodySvg=bodyLines.slice(0,4).map((line,i)=>'<text x="'+margin+'" y="'+(bodyY+i*bodySize*1.55)+'" fill="'+p.accent+'" font-family="Inter,Arial,sans-serif" font-size="'+bodySize+'" font-weight="400">'+esc(line)+'</text>').join('');
+let motif='';const rand=(()=>{let x=seed;return()=>{x=(x*1664525+1013904223)>>>0;return x/4294967296}})();
+if(layout==='system'){
+const nodes=Math.max(3,density+2),startY=h*.69,step=(w-margin*2)/(nodes-1);
+for(let i=0;i<nodes;i++){const x=margin+i*step,y=startY+(i%2?Math.min(h*.045,48):0),r=Math.max(8,w*.008);motif+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+p.accent+'" opacity=".95"/>';if(i<nodes-1)motif+='<path d="M '+(x+r)+' '+y+' L '+(x+step-r)+' '+(startY+((i+1)%2?Math.min(h*.045,48):0))+'" stroke="'+p.accent+'" stroke-width="'+Math.max(2,w*.002)+'" opacity=".55"/>'}
+motif+='<text x="'+margin+'" y="'+(startY+h*.11)+'" fill="'+p.fg+'" font-family="Inter,Arial" font-size="'+(w*.016)+'" letter-spacing="4">INPUT / CONTEXT / RULES / ACTION / REVIEW</text>';
+}else{
+for(let i=0;i<density+2;i++){const x=margin+rand()*(w-margin*2),y=h*.66+rand()*(h*.22),r=w*(.025+rand()*.055);motif+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="none" stroke="'+p.accent+'" stroke-width="'+Math.max(2,w*.002)+'" opacity="'+(.12+rand()*.18)+'"/>'}
+const pathY=h*.76;motif+='<path d="M '+margin+' '+pathY+' C '+(w*.34)+' '+(pathY-h*.15)+', '+(w*.62)+' '+(pathY+h*.13)+', '+(w-margin)+' '+(pathY-h*.08)+'" fill="none" stroke="'+p.accent+'" stroke-width="'+Math.max(3,w*.003)+'" opacity=".5"/>';
+}
+const topMark='<text x="'+margin+'" y="'+(h*.105)+'" fill="'+p.accent+'" font-family="Inter,Arial" font-size="'+(w*.014)+'" font-weight="600" letter-spacing="5">'+esc(eyebrow.toUpperCase())+'</text>';
+const rule='<line x1="'+margin+'" y1="'+(h*.135)+'" x2="'+(w-margin)+'" y2="'+(h*.135)+'" stroke="'+p.accent+'" stroke-opacity=".4" stroke-width="2"/>';
+const signatureSvg='<text x="'+margin+'" y="'+(h*.93)+'" fill="'+p.accent+'" font-family="Inter,Arial" font-size="'+(w*.013)+'" letter-spacing="4">'+esc(signature.toUpperCase())+'</text>';
+const indexSvg='<text x="'+(w-margin)+'" y="'+(h*.93)+'" text-anchor="end" fill="'+p.fg+'" opacity=".55" font-family="Inter,Arial" font-size="'+(w*.012)+'">CREATIVE SYSTEM / '+String(seed).padStart(4,'0')+'</text>';
+const glow='<defs><radialGradient id="glow"><stop offset="0" stop-color="'+p.mid+'" stop-opacity=".85"/><stop offset="1" stop-color="'+p.bg+'" stop-opacity="0"/></radialGradient></defs><ellipse cx="'+(w*.77)+'" cy="'+(h*.28)+'" rx="'+(w*.42)+'" ry="'+(h*.38)+'" fill="url(#glow)"/>';
+lastSvg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'">'+glow+'<rect width="100%" height="100%" fill="'+p.bg+'"/>'+motif+topMark+rule+titleSvg+bodySvg+signatureSvg+indexSvg+'</svg>';
+$('preview').innerHTML=lastSvg;
+}
+function download(name,blob){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
+function safeName(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,36)||'napse-creative'}
+function fileBase(){return 'napse-'+safeName($('title').value)+'-'+$('format').value+'-'+$('seed').value}
+$('palette').innerHTML=palettes.map((p,i)=>'<button class="swatch '+(i===0?'active':'')+'" title="'+p.name+'" aria-label="'+p.name+'" style="background:'+p.bg+'" data-index="'+i+'"></button>').join('');
+$('palette').addEventListener('click',e=>{const b=e.target.closest('[data-index]');if(!b)return;palette=Number(b.dataset.index);document.querySelectorAll('.swatch').forEach(x=>x.classList.toggle('active',x===b));render()});
+['format','layout','eyebrow','title','bodycopy','signature','density','seed'].forEach(id=>$(id).addEventListener('input',render));
+$('generate').addEventListener('click',render);$('random').addEventListener('click',()=>{$('seed').value=Math.floor(Math.random()*9998)+1;render()});
+$('svg').addEventListener('click',()=>{render();download(fileBase()+'.svg',new Blob([lastSvg],{type:'image/svg+xml;charset=utf-8'}))});
+$('png').addEventListener('click',()=>{render();const [w,h]=sizes[$('format').value],img=new Image(),url=URL.createObjectURL(new Blob([lastSvg],{type:'image/svg+xml'}));img.onload=()=>{const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(img,0,0,w,h);c.toBlob(blob=>{download(fileBase()+'.png',blob);URL.revokeObjectURL(url)},'image/png')};img.src=url});
+render();
+})();
+</script></body></html>

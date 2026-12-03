@@ -1,0 +1,32 @@
+{
+  "name": "Napse Creative Engine",
+  "version": "1.0.0",
+  "source": "../design/design-tokens.json",
+  "color": {
+    "deepForest": "#081715",
+    "darkEmerald": "#1E443A",
+    "forest": "#305B4F",
+    "mutedGreen": "#556A65",
+    "sage": "#6D9E8F",
+    "mint": "#9BC7B8",
+    "paleMint": "#B2D6C9",
+    "accent": "#348C6F",
+    "canvas": "#F0F4F2",
+    "white": "#FFFFFF",
+    "ink": "#10201C",
+    "body": "#53615C",
+    "muted": "#7C8984",
+    "line": "#DCE7E2"
+  },
+  "typography": {"display":"Manrope, sans-serif","body":"Inter, sans-serif"},
+  "spacing": {"unit":4,"scale":[4,8,12,16,20,24,32,40,48,64,80,96]},
+  "radius": {"sm":8,"md":12,"lg":18,"xl":24,"pill":999},
+  "formats": {
+    "instagram-square":{"width":1080,"height":1080},
+    "instagram-portrait":{"width":1080,"height":1350},
+    "instagram-story":{"width":1080,"height":1920},
+    "landscape":{"width":1920,"height":1080},
+    "linkedin":{"width":1200,"height":627}
+  },
+  "policy": {"defaultMode":"zero_spend","externalProvidersEnabled":false,"clientSideApiKeys":false,"requireAssetProvenance":true,"requireHumanApproval":true}
+}
