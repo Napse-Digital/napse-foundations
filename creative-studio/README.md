@@ -1,5 +1,7 @@
 # Napse Creative Studio
 
+**Runtime:** Next.js 16.4.6 · React 19.3.1 · Node.js 24.x.
+
 A private, local-first creative workspace for Napse. The application is intentionally separate from the brand foundations and reads the same approved palette and art direction as its source of truth.
 
 ## MVP capabilities
@@ -43,9 +45,9 @@ The application refuses generation if any required safety gate or credential is 
 
 ## Deploy to Vercel
 
-Create a Vercel Git project for this repository with root directory `creative-studio`. Add the five environment variables above in Project Settings → Environment Variables. Keep the project private/protected until the access password is configured and verified. A public URL with a password gate is not a substitute for Vercel access protection.
+The Vercel project `napse-creative-studio` has a successful preview deployment and SSO protection. Its current source was uploaded as an API snapshot because the Vercel GitHub integration does not currently expose the `Napse-Digital/napse-foundations` repository. This means pushes do not yet trigger automatic deployments. To enable Git-based deployments, grant the Vercel GitHub integration access to that repository and configure the project root directory as `creative-studio`.
 
-The Vercel project must use the Hobby team; no paid Vercel feature is required by the app code. Confirm current platform limits before production use.
+Add the five environment variables above in Project Settings → Environment Variables. Image generation remains disabled until the Cloudflare credentials, workspace password and explicit Workers Free opt-in are configured. Do not share API tokens in Git or commit them to this repository. The project uses the Hobby team; no paid Vercel feature is required by the app code.
 
 ## Security and limits
 
