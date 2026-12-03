@@ -4,7 +4,18 @@
 
 Criar uma linguagem de ilustração técnica própria para a Napse. O diagrama deve explicar processos, responsabilidades e arquitetura; nunca funcionar como decoração abstrata.
 
-## 2. Gramática visual
+## 2. Asset library
+
+The editable SVG source assets are stored in [assets/design-engineering](../assets/design-engineering/README.md):
+- hero-operational-topology.svg
+- operational-flow.svg
+- agent-architecture.svg
+- engineering-journey.svg
+- responsibility-boundary.svg
+
+Foundations is the source of truth. Implementation repositories copy these assets and may adapt layout/size, but must preserve the semantic geometry and Napse palette.
+
+## 3. Gramática visual
 
 - formato principal: SVG 2D;
 - strokes lineares com espessura consistente;
@@ -15,7 +26,7 @@ Criar uma linguagem de ilustração técnica própria para a Napse. O diagrama d
 - cor tem papel semântico: processo, contexto, agente, ferramenta, validação;
 - fundos e painéis usam os tokens de superfície da Visual Language v2.
 
-## 3. Vocabulário semântico
+## 4. Vocabulário semântico
 
 | Entidade | Representação | Não representar como |
 |---|---|---|
@@ -30,7 +41,7 @@ Criar uma linguagem de ilustração técnica própria para a Napse. O diagrama d
 | Humano | ponto explícito de validação | avatar fictício |
 | Reutilização | componente extraído de solução validada | fábrica automática imaginária |
 
-## 4. Diagramas oficiais da biblioteca
+## 5. Diagramas oficiais da biblioteca
 
 ### D01 — Operational Flow
 Entrada → contexto → regras/decisão → ação → exceção/avaliação humana.
@@ -48,7 +59,7 @@ Napse: engenharia, integração, testes, implantação e manutenção/evolução
 ### D05 — Reuse Lifecycle
 Projeto específico → padrões observados → avaliação de repetibilidade → componente documentado/testado → uso futuro quando aplicável.
 
-## 5. Restrições
+## 6. Restrições
 
 - Não usar 3D ornamental, órbitas genéricas, partículas aleatórias ou glows como conteúdo.
 - Não colocar o símbolo Napse no centro de todos os diagramas.
@@ -57,7 +68,7 @@ Projeto específico → padrões observados → avaliação de repetibilidade �
 - A arte humanoide 3D anterior fica arquivada e não é usada na homepage atual.
 - Não inserir texto novo dentro da imagem que duplique ou contradiga a copy.
 
-## 6. Responsividade
+## 7. Responsividade
 
 - desktop: fluxo horizontal quando a leitura causal for clara;
 - tablet: reduzir distância e número de colunas, preservando labels;
@@ -65,7 +76,7 @@ Projeto específico → padrões observados → avaliação de repetibilidade �
 - não reduzir fonte de diagrama abaixo de 12px;
 - SVG deve preservar viewBox e permitir reflow de container sem distorção.
 
-## 7. QA semântico
+## 8. QA semântico
 
 Para cada diagrama, registrar:
 1. conceito representado;
