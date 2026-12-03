@@ -60,3 +60,9 @@ A identidade aprovada permanece em ../brand/visual-identity.md, ../brand/art-dir
 - [ ] Integrar armazenamento/versionamento de assets.
 - [ ] Adicionar adaptador server-side com limite de gasto.
 - [ ] Criar avaliação visual automatizada e checklist humano.
+
+
+## Primeiro pacote editorial
+
+- [Launch Week — seis peças editoriais](./outputs/launch-week/README.md)
+- [Estúdio de composição](./studio/index.html)
