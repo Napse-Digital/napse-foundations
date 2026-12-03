@@ -19,10 +19,10 @@ Do not display two primary buttons in the same conversion block. A link is not p
 |---|---|---|---|---|
 | Global dark field / Deep Forest | Pale Mint #B2D6C9 | Ink #10201C | Pale Mint #B2D6C9 | Pale Mint at 50–60% |
 | Dark Emerald panel | Pale Mint #B2D6C9 | Ink #10201C | Pale Mint #B2D6C9 | Pale Mint at 50–60% |
-| Canvas panel | Deep Forest #081715 | White #FFFFFF | Deep Forest #081715 | Forest #305B4F |
-| White surface | Deep Forest #081715 | White #FFFFFF | Deep Forest #081715 | Forest #305B4F |
+| Sage / Canvas surface | Deep Forest #081715 | White #FFFFFF | Deep Forest #081715 | Forest #305B4F |
+| White surface (rare) | Deep Forest #081715 | White #FFFFFF | Deep Forest #081715 | Forest #305B4F |
 
-A primary button must not use the same color as the surface behind it. White buttons on White/Canvas and Mint buttons on Pale Mint are prohibited.
+A primary button must not use the same color as the surface behind it. Sage/Canvas is the preferred light surface; pure white is rare. White buttons on White/Canvas and Mint buttons on Pale Mint are prohibited.
 
 ## 3. State colors
 

@@ -93,10 +93,10 @@ Do not stack section padding, wrapper margins and inner component spacing blindl
 - One global continuous artwork, not one background per section.
 - Do not tile or stretch the source wave PNG.
 - Use vector or procedural wave extension and reframe per breakpoint.
-- Place low-luminance portions behind text and brighter portions behind the character or open areas.
-- Preserve the original character and logo aspect ratio.
+- Place low-luminance portions behind text and brighter portions behind the 2D topology or open areas.
+- Preserve the official logo aspect ratio; the former 3D character is archived and not used.
 - Derive crops intentionally; do not destroy the source assets.
-- Ensure static SVG/CSS fallback if WebGL is unavailable.
+- Keep SVG/CSS content complete if JavaScript/Motion is unavailable; do not use WebGL.
 
 ## 8. Navigation and focus
 

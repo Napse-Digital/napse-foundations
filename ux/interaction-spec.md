@@ -99,29 +99,25 @@ Caso seja decidido posteriormente:
 - não coletar informações que não sejam necessárias;
 - medir eventos sem capturar conteúdo sensível desnecessário.
 
-## 8. Background global e camada procedural
+## 8. Background, superfícies e motion
 
-- O background é uma única camada global sob header, conteúdo e footer.
-- Wrappers de section são transparentes por padrão.
-- A camada deve ter `pointer-events: none` e nunca interceptar foco ou interação.
-- Se for renderizada em canvas/WebGL, o canvas é decorativo e não contém conteúdo textual ou funcional.
-- A cena não deve reiniciar a cada section.
-- Deve existir fallback SVG/CSS estático equivalente.
-- O erro de WebGL não pode gerar retângulo preto, perda de fundo ou conteúdo oculto.
+- O background ambiental é uma camada global sob header, conteúdo e footer.
+- Seções podem introduzir planos editoriais sage/canvas, desde que os fades se sobreponham e não reiniciem o campo.
+- A camada ambiental tem `pointer-events: none` e nunca intercepta foco ou interação.
+- SVG/CSS é a implementação aprovada; não usar canvas, WebGL, Three.js, GLSL ou 3D na homepage atual.
+- O conteúdo permanece visível se React/Motion falhar.
 - O movimento respeita `prefers-reduced-motion`, economia de dados e dispositivos com baixa capacidade.
-- Nunca usar Three.js apenas para desenhar texto ou formas que CSS/SVG resolvem melhor.
 
-## 9. Personagem e movimento
+## 9. Hero 2D e movimento
 
-O personagem fornecido é um asset raster e deve aparecer no hero como elemento principal. Não afirmar que é um modelo 3D interativo ou que possui movimento próprio.
+A arte humanoide 3D anterior está arquivada e não deve aparecer na homepage. O hero usa topologia operacional vetorial 2D ou composição editorial com espaço negativo.
 
 Caso exista motion:
 - uma única entrada visual controlada;
-- parallax mínimo e opcional;
-- não deslocar o personagem sobre o texto ou CTAs;
-- não cortar cérebro, crânio, rosto, jaqueta ou marca;
+- desenho de paths somente quando explicar uma relação;
+- sem tilt, rotação ou parallax 3D;
 - manter fallback estático;
-- remover parallax e loops quando o usuário preferir movimento reduzido.
+- remover loops e deslocamentos quando o usuário preferir movimento reduzido.
 
 ## 10. Estados dos componentes
 

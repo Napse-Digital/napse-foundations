@@ -25,12 +25,13 @@ For each width, retain:
 
 - [ ] One global background field remains behind the full document.
 - [ ] No section resets its background-position or replaces the global image/gradient.
-- [ ] No horizontal seams, blank gaps, white strips, exposed wrapper edges or accidental color blocks.
+- [ ] No horizontal seams, blank gaps, pure-white strips, exposed wrapper edges or accidental color blocks.
+- [ ] Sage/canvas surfaces use consistent semantic tokens and long fades.
 - [ ] Wave geometry continues through section boundaries.
 - [ ] The wave image is not stretched or tiled to fill the long page.
-- [ ] A static fallback exists if WebGL is unavailable.
+- [ ] SVG/CSS and content remain complete if JavaScript/Motion fails.
 - [ ] Background luminance does not make text/CTA unreadable at any viewport.
-- [ ] The character's lower edge blends into the same atmosphere rather than ending in a visible box.
+- [ ] The 2D hero topology blends into the same atmosphere rather than ending in a disconnected box.
 
 ## 3. Container and grid integrity
 
@@ -44,8 +45,8 @@ For each width, retain:
 ## 4. Brand asset integrity
 
 - [ ] Official horizontal lockup is used without reconstruction.
-- [ ] Character asset is not replaced or distorted.
-- [ ] Skull, brain, jacket and brand mark remain identifiable.
+- [ ] The former humanoid 3D asset is not loaded or displayed.
+- [ ] Hero uses the shared 2D topology SVG or deliberate editorial whitespace.
 - [ ] The original wave asset is preserved; derived art is stored separately.
 - [ ] Crops have been checked on all target viewports.
 - [ ] No missing image, invalid URL, broken SVG reference or empty render.
@@ -55,7 +56,7 @@ For each width, retain:
 - [ ] Manrope is used for headings.
 - [ ] Inter is used for body and UI.
 - [ ] Type sizes and line-height follow the defined scale.
-- [ ] Long headings have deliberate line breaks and never collide with the character/art.
+- [ ] Same-level headings share a consistent scale and never collide with the 2D topology/art.
 - [ ] Body text is not shrunk below the specified mobile size to fit a card.
 - [ ] Button variants follow the surface-to-button matrix.
 - [ ] There are no redundant button/background color pairs.
@@ -71,15 +72,14 @@ For each width, retain:
 - [ ] Focus-visible is unmistakable.
 - [ ] Touch targets are at least 44 × 44 px.
 - [ ] Reduced-motion has an equivalent static experience.
-- [ ] Canvas is decorative and is not the only source of meaningful information.
+- [ ] No WebGL/3D canvas is required; diagrams have semantic HTML/SVG alternatives.
 
 ## 7. Performance and robustness
 
 - [ ] Layout space is reserved for images and fonts.
-- [ ] Main character asset is prioritized as required for the hero.
+- [ ] The 2D hero SVG is optimized and dimensions are reserved.
 - [ ] Decorative assets below the fold are loaded lazily where appropriate.
-- [ ] WebGL can fail without blanking the background or content.
-- [ ] GPU resources and listeners are cleaned up.
+- [ ] JavaScript/Motion can fail without hiding content or blanking the background.
 - [ ] Browser console and network requests show no errors.
 - [ ] LCP, INP and CLS are measured only when a runnable implementation exists.
 

@@ -39,7 +39,7 @@ Use on the global Deep Forest field or Dark Emerald panels.
 - Hover: Dark Emerald #1E443A.
 - Active: Forest #305B4F.
 
-Use on Canvas or White surfaces. A white button on White/Canvas is prohibited.
+Use on Sage/Canvas surfaces. White is a secondary surface, not the default; a white button on White/Canvas is prohibited.
 
 ### Secondary on dark
 
