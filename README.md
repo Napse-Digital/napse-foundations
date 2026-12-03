@@ -1,12 +1,19 @@
 # Napse Foundations
 
-Repositório de fundamentos, decisões, referências e artefatos de marca, conteúdo, SEO, UX e design da presença digital institucional da **Napse Digital Solutions**.
+Vault de fundamentos, decisões, referências e artefatos da **Napse Digital Solutions**. O repositório reúne duas frentes relacionadas, mas distintas: fundamentos da presença institucional e estratégia/engenharia operacional da empresa.
 
-O objetivo é manter materiais de referência e especificações criativas organizados, coerentes e rastreáveis — do posicionamento à direção de arte, dos textos aos componentes visuais.
+O objetivo é manter decisões, especificações e evidências organizadas, coerentes e rastreáveis — do posicionamento à direção de arte e da tese comercial à operação de capacidades empresariais.
 
 ## Objetivo
 
 Construir uma identidade digital consistente para a Napse, com uma homepage que comunique sua atuação em engenharia de IA, agentes inteligentes, automação e integração de sistemas para ampliar a capacidade operacional de empresas.
+
+## Áreas do vault
+
+| Área | Responsabilidade | Índice |
+|---|---|---|
+| Estratégia operacional | Modelo de negócio, mercado, capacidades, validação comercial, distribuição, economia e prontidão operacional | [strategy/README.md](./strategy/README.md) |
+| Marca e presença institucional | Briefing, posicionamento público, conteúdo, SEO, identidade, UX e design | Documentos abaixo |
 
 ## Documentos principais
 
@@ -74,6 +81,9 @@ napse-foundations/
 ├── design/
 ├── design-kit/
 ├── references/
+├── strategy/                 # estratégia comercial e operacional
+│   ├── capabilities/
+│   └── README.md
 ├── interfaces/
 │   ├── wireframes/
 │   └── mockups/
@@ -83,6 +93,7 @@ napse-foundations/
 ## Estado do trabalho
 
 - [x] Briefing, posicionamento e modelo de oferta.
+- [x] Índice do vault ampliado para incluir estratégia operacional e capacidades empresariais.
 - [x] Estratégia inicial de SEO e mapa semântico por seção.
 - [x] Arquitetura de conteúdo e copy v2 proposta para revisão.
 - [x] Metadados, voz/tom e registro de claims.
@@ -105,6 +116,13 @@ napse-foundations/
 - [ ] Fechar revisão editorial da copy v2, metadados/SEO e claims.
 - [ ] Auditoria WCAG e visual no background efetivamente renderizado.
 - [ ] Aprovação final dos ativos e handoff antes de iniciar a implementação em landing-page.
+
+## Fonte de verdade e manutenção
+
+- Decisões estratégicas e operacionais vivem em strategy/; não duplicar esses documentos em notas paralelas.
+- O índice de estratégia define a ordem de leitura e aponta para os documentos canônicos.
+- O plano de continuidade define a sequência executiva; a Issue #2 acompanha o estado das tarefas.
+- O briefing institucional e o registro de claims continuam sendo a referência para comunicação pública. Não atualizar homepage ou promessas públicas apenas porque a tese interna foi documentada.
 
 ## Manutenção
 
