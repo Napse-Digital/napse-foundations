@@ -1,0 +1,78 @@
+{
+  "version": "0.1",
+  "provider": "cloudflare-workers-ai",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "steps": 4,
+  "images": [
+    {
+      "id": "01-field-manifesto",
+      "family": "FIELD",
+      "filename": "01-field-manifesto.png",
+      "message": "Inteligência em movimento, construída com precisão.",
+      "prompt": "Premium abstract brand image for an advanced AI engineering studio: deep forest green and emerald atmosphere, one monumental flowing translucent organic form suspended in a dark architectural void, subtle mint light passing through layered glass-like surfaces, precise sculptural geometry, cinematic soft volumetric lighting, elegant negative space on the left for later typography, sophisticated editorial art direction, restrained detail, realistic 3D render, no text, no letters, no logo, no watermark, no robot, no brain, no circuit board."
+    },
+    {
+      "id": "02-system-architecture",
+      "family": "SYSTEM",
+      "filename": "02-system-architecture.png",
+      "message": "Agentes não operam sozinhos. Operam dentro de sistemas.",
+      "prompt": "High-end conceptual visualization of an intelligent software system: a clear network of modular translucent emerald glass nodes connected by fine precise lines, one central orchestration layer coordinating tools, data streams and operational modules, dark deep forest background, mint highlights, balanced technical composition, premium industrial design visualization, strong hierarchy, no labels, no text, no letters, no logo, no watermark."
+    },
+    {
+      "id": "03-context-memory",
+      "family": "SYSTEM",
+      "filename": "03-context-memory.png",
+      "message": "Sem contexto, automação só acelera a confusão.",
+      "prompt": "Abstract visualization of context and memory in an intelligent system: layered translucent emerald glass sheets, structured information fragments represented as elegant geometric fields converging into a coherent central structure, dark forest environment, pale mint light, sophisticated technical editorial aesthetic, realistic 3D render, generous negative space, no text, no letters, no logo, no watermark, no brain."
+    },
+    {
+      "id": "04-integration",
+      "family": "ENGINEERING",
+      "filename": "04-integration.png",
+      "message": "Integração é engenharia de relações entre sistemas.",
+      "prompt": "Premium engineering visualization of multiple enterprise software systems becoming interoperable: distinct dark emerald architectural blocks connected through precise luminous mint pathways, clean spatial logic, visible inputs and outputs as abstract ports but no readable interface, deep forest background, restrained volumetric light, elegant technical blueprint meets cinematic 3D, no text, no logos, no watermark."
+    },
+    {
+      "id": "05-workflow",
+      "family": "CAPABILITY",
+      "filename": "05-workflow.png",
+      "message": "Uma demanda precisa virar um fluxo verificável.",
+      "prompt": "Elegant abstract workflow visualization: a sequence of five sculptural emerald modules connected by a continuous thin mint line, clear left-to-right progression, subtle branching and feedback loop, dark forest studio, high-end product visualization, clean composition with space for typography, precise soft lighting, no text, no letters, no logo, no watermark."
+    },
+    {
+      "id": "06-human-supervision",
+      "family": "HUMAN",
+      "filename": "06-human-supervision.png",
+      "message": "Autonomia exige limites, supervisão e responsabilidade.",
+      "prompt": "Sophisticated conceptual scene representing human oversight of AI operations: a human hand calmly interacting with a single translucent emerald interface plane, subtle abstract system signals and controlled light, no humanoid robot, no futuristic dashboard, deep forest environment, realistic editorial photography blended with premium 3D design, restrained and human, no text, no letters, no logo, no watermark."
+    },
+    {
+      "id": "07-evaluation",
+      "family": "EVIDENCE",
+      "filename": "07-evaluation.png",
+      "message": "Automação sem avaliação é só uma hipótese em produção.",
+      "prompt": "Minimal premium visualization of engineering evaluation: a precise emerald glass structure passing through a sequence of three calibrated measurement frames, subtle mint indicators and fine technical grid, dark forest background, crisp geometry, restrained visual language, high-end industrial design render, clear focal point, no charts with numbers, no text, no letters, no logo, no watermark."
+    },
+    {
+      "id": "08-reuse",
+      "family": "ENGINEERING",
+      "filename": "08-reusable-capability.png",
+      "message": "Projeto bom deixa capacidade reutilizável.",
+      "prompt": "Conceptual 3D visualization of reusable software capability: one carefully engineered emerald module replicated into a coherent modular system, original core module emphasized, repeated modules align on a precise grid, dark forest architectural space, mint accents, sophisticated technical editorial style, realistic render, no text, no letters, no logo, no watermark."
+    },
+    {
+      "id": "09-operation",
+      "family": "FIELD",
+      "filename": "09-operational-capacity.png",
+      "message": "O objetivo não é ter mais ferramentas. É ampliar capacidade.",
+      "prompt": "Premium abstract image representing expanded operational capacity: layered emerald architectural forms opening into a larger organized space, continuous flowing pathways, subtle mint illumination, strong sense of scale and calm control, dark forest atmosphere, sculptural and cinematic, editorial brand campaign, no people, no text, no letters, no logo, no watermark."
+    },
+    {
+      "id": "10-build-in-public",
+      "family": "BUILD",
+      "filename": "10-build-in-public.png",
+      "message": "Construir, testar, medir, corrigir. Sem teatro.",
+      "prompt": "Editorial still life for a software engineering build log: carefully arranged technical notebook, minimal dark hardware components, a translucent emerald glass object and a precise architectural diagram sheet with abstract non-readable marks, soft natural studio light mixed with mint reflection, premium contemporary design studio, documentary realism, no readable text, no logos, no watermark."
+    }
+  ]
+}
