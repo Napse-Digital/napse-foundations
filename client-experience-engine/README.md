@@ -25,7 +25,7 @@ A identidade Napse, suas regras, tokens e padrões de qualidade são mantidos no
 Cada cliente recebe uma direção própria, construída a partir de seu contexto, posicionamento, público, objetivos, ativos e restrições. A direção do cliente não deve ser uma cópia automática da identidade Napse nem um template genérico.
 
 ### Napse Creative Engine
-O módulo `../creative-engine` existente atende à identidade e à produção criativa da própria Napse — sistema de marca, conteúdo/editorial, peças e estúdio de ativos. Ele pode fornecer métodos e ferramentas reutilizáveis, mas não substitui esta capacidade de intake, briefing, especificação e entrega de experiências digitais para clientes.
+O módulo Creative Engine, proposto separadamente no [PR #3](https://github.com/Napse-Digital/napse-foundations/pull/3), atende à identidade e à produção criativa da própria Napse — sistema de marca, conteúdo/editorial, peças e estúdio de ativos. Ele pode fornecer métodos e ferramentas reutilizáveis, mas não substitui esta capacidade de intake, briefing, especificação e entrega de experiências digitais para clientes. Como o PR #3 ainda não foi incorporado à `main`, esta referência registra a fronteira conceitual sem pressupor que o diretório já esteja disponível na branch principal.
 
 ### Componentes e produto
 A capacidade deve reutilizar e alimentar a biblioteca técnica e visual da Napse. Reutilização não significa impor o mesmo resultado visual: componentes devem aceitar configuração, variantes, tokens e regras específicas do cliente.
