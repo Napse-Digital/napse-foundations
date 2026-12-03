@@ -21,33 +21,36 @@ A Napse deve vender o efeito operacional, não o mecanismo tecnológico.
 
 ## 2. Respostas às quatro questões em aberto
 
-### 2.1 Segmentação: quem tem necessidade e capacidade de pagar?
+### 2.1 Segmentação: onde entrar sem limitar o mercado futuro?
 
-**Recomendação:** iniciar pelo mid-market de serviços B2B com receita recorrente ou contratos consultivos validados, processo comercial ativo, histórico de dados e alguma complexidade operacional. Não segmentar por “qualquer PME”.
+**Decisão estratégica:** a Napse é generalista por design. Pode atender saúde, alimentação, corretoras, advocacias, seguradoras, concessionárias, hotelaria, serviços financeiros, bens de consumo, varejo, informática e outros setores, desde que exista uma capacidade repetível, valor econômico, dados/acessos viáveis e condições de operação sustentável.
 
-O mercado brasileiro de pequenos negócios é amplo: o Sebrae reportou 24,1 milhões de pequenos negócios e que 96% das empresas brasileiras pertencem a esse grupo no relatório de gestão de 2025. Contudo, entre os 3,93 milhões de pequenos negócios abertos de janeiro a agosto de 2026, 77,3% eram MEI, 18,7% microempresas e 4% empresas de pequeno porte. Isso demonstra por que TAM amplo não equivale a mercado comprável para um serviço gerenciado de maior intensidade. Fontes: [Relatório de Gestão Sebrae 2025](https://api-lai.sebrae.com.br/ArquivosPortalLai/Nacional/Presta%C3%A7%C3%A3o%20de%20Contas/20260323_Rel_GestaoSebraeNacional_2025_v13.pdf) e [aberturas de pequenos negócios em 2026](https://agenciasebrae.com.br/dados/quase-4-milhoes-de-pequenos-negocios-ja-foram-abertos-em-2026/).
+Isso não significa vender para todos indiscriminadamente nem aceitar customização ilimitada. A segmentação comercial prioriza um mercado de entrada por vez para reduzir custo de aprendizagem e acelerar validação; a arquitetura da empresa permanece transversal por capacidades.
 
-O setor de serviços representa mais da metade dos pequenos negócios ativos no Brasil, conforme levantamento Sebrae de 2026. Isso é contexto de mercado, não uma indicação de que todo negócio de serviços seja um ICP viável: [Sebrae — pequenos negócios ativos](https://agenciasebrae.com.br/dados/brasil-tem-recorde-de-cnpj-ativos-de-pequenos-negocios/).
+**Primeiro mercado de entrada: saúde.** O objetivo é validar uma aplicação de Lead Conversion & Recovery em operações de saúde, sem restringir a Napse ao setor. O subsegmento de saúde ainda deve ser escolhido por entrevistas com compradores, prontidão de processo/dados, urgência e economia da entrega.
 
-**ICP inicial proposto para validação:**
-- Empresa B2B de serviços, software, tecnologia, consultoria especializada ou serviço profissional.
-- Receita anual recorrente ou contratos consultivos já validados.
-- Operação com equipe comercial/operacional, preferencialmente 5–50 pessoas somadas nas funções relevantes.
-- CRM, ERP, help desk, agenda ou planilhas já usados — ainda que mal governados.
-- Volume recorrente de leads, oportunidades, entregas, renovações ou solicitações.
-- Founder/CEO ou diretor com poder de decisão disponível.
-- Dor observável e quantificável: demora de resposta, perdas no pipeline, baixa conversão, handoffs ruins, retrabalho, churn ou baixa utilização de capacidade.
+**Modelo de segmentação:**
+- Mercado/vertical: onde está o comprador e quais regras/contextos importam.
+- Capacidade: qual resultado operacional repetível a Napse assume.
+- Processo: como a capacidade se manifesta naquele setor.
+- Configuração: sistemas, canais, regras, permissões, volume e exceções do cliente.
+- Componentes reutilizáveis: captura, roteamento, cadências, execução, eventos, auditoria, métricas e tratamento de exceções.
 
-O faturamento de R$ 5 milhões/ano aparece como critério público de entrada da Navier para serviços RevOps a médias empresas. A Traction X declara foco em empresas B2B com equipes comerciais de 5–100 pessoas, CRM implantado e ao menos seis meses de histórico de vendas. Esses parâmetros são referências observadas de concorrentes, não limites universais ou regras obrigatórias da Napse. Fontes: [Navier no HubSpot Marketplace](https://ecosystem.hubspot.com/pt/marketplace/explore/solutions-partners?eco_PROFILE_CATALOG_SERVICES=78&eco_PROFILE_INDUSTRIES=BUSINESS_SERVICES_GENERAL&eco_page=2) e [Traction X](https://tractionx.com.br/servicos/growth-revops).
+**Critérios de qualificação aplicáveis a qualquer setor:**
+- Dor recorrente e economicamente relevante.
+- Volume suficiente para observar e mensurar o processo.
+- Processo com repetição e estados identificáveis.
+- Dados e sistemas acessíveis com autorização.
+- Decisor e owner operacional disponíveis.
+- Capacidade de compra compatível com implantação e operação gerenciada.
+- Exceções, risco regulatório e dependências que possam ser controlados.
+- Potencial de reutilizar a capacidade sem recriar tudo a cada cliente.
 
-**Segmentos para teste, em ordem:**
-1. Serviços B2B e empresas de conhecimento com pipeline recorrente — melhor adequação inicial ao modelo de Revenue/Delivery Operations.
-2. Grupos de clínicas e operações de saúde com múltiplos profissionais/unidades — candidato vertical para uma capacidade delimitada de lead-to-appointment, confirmação, recuperação e retenção; exige controles reforçados de LGPD e segurança.
-3. Comércio, alimentação e serviços locais — mercado adjacente, mas testar somente processos com volume e valor econômico suficientes; evitar automações de baixo ticket com suporte artesanal.
+**Mercados que permanecem endereçáveis:** saúde (primeiro), alimentação e cafeterias, serviços profissionais e advocacia, corretoras e seguros, concessionárias e automotivo, hotelaria, serviços financeiros, bens de consumo, varejo, lojas de informática e cadeiras gamer, entre outros. Esta lista não é uma lista de ICPs validados; são mercados potenciais nos quais testar a mesma lógica de capacidades.
 
-**MedCortex:** pode ser um ativo de domínio e um candidato a laboratório vertical, mas não deve ser tratado como produto pronto para produção. O README e a documentação do repositório registram módulos congelados e uma auditoria histórica de 25/07/2026 com bloqueadores de produção, incluindo deploy reproduzível, isolamento multi-tenant, hardening de autenticação e CI/CD. Revalidar contra o PRD e o estado atual antes de qualquer promessa comercial. O escopo inicial em clínicas deve ser administrativo; não realizar diagnóstico ou decisão clínica.
+**Anti-ICP transversal:** cliente sem dor ou volume observável; sem owner; sem acesso legítimo a dados; sem condições mínimas de integração/operação; sem orçamento; exigência de autonomia irrestrita; customização integral sem preço correspondente; ou risco regulatório/segurança não mitigável.
 
-**Desqualificar:** MEI sem volume/caixa compatível; negócio sem decisor patrocinador; processo sem recorrência; cliente sem disponibilidade de dados; expectativa de “bot mágico”; ausência de baseline; recusa em mudar o processo; risco regulatório/segurança não controlado; demanda que exige software inteiro sob medida sem orçamento correspondente.
+A capacidade de atender vários setores é uma decisão de desenho da empresa. A ordem de entrada comercial é uma decisão de foco de validação — não uma renúncia aos demais mercados.
 
 ### 2.2 Concorrência direta: quem já combina diagnóstico, implementação e operação?
 
@@ -109,18 +112,19 @@ O relatório Promethean estima margem líquida após impostos média de 13% para
 - Ativar parceiros de CRM/ERP, contabilidade consultiva, consultorias setoriais, agências de demanda, software houses e associações empresariais por indicação com regra de atribuição e conflito clara.
 - Usar mídia paga para amplificar uma oferta validada e capturar demanda existente; não como substituto de entendimento de mercado.
 
-## 3. Primeiro produto de serviço: não vender seis estágios
+## 3. Primeira capacidade: Lead Conversion & Recovery
 
-A Napse precisa escolher uma capacidade estreita com alta frequência, indicador mensurável, dados acessíveis e baixo risco de exceção.
+**Hipótese prioritária:** Lead Conversion & Recovery é a primeira capacidade transversal da Napse. Saúde é o primeiro mercado de entrada para validá-la.
 
-Candidatos iniciais:
-- Lead Conversion & Recovery para serviços B2B.
-- Lead-to-Appointment / Appointment Recovery para clínicas, sem funções clínicas.
-- Delivery Operations para processos administrativos repetitivos com SLA claro.
+A capacidade recebe oportunidades, garante tratamento operacional conforme regras acordadas, executa contatos e follow-ups autorizados, monitora atrasos, recupera oportunidades elegíveis e mantém evidência auditável do processo.
 
-**Hipótese prioritária para validação:** Lead Conversion & Recovery em empresas de serviços B2B com pipeline recorrente. Essa hipótese aproveita o papel comercial e a capacidade de engenharia, sem exigir que a Napse assuma todo o motor de receita desde o primeiro contrato.
+Na saúde, a aplicação inicial pode cobrir solicitações administrativas, contato, conversão em agendamento, confirmação e recuperação de oportunidades/horários. O subsegmento e o ponto de maior perda ainda precisam ser descobertos com compradores. O escopo não inclui diagnóstico, orientação clínica ou decisão médica.
 
-Não declarar a hipótese vencedora sem entrevistas, baseline e pelo menos um diagnóstico pago. Se os primeiros sinais comerciais vierem de clínicas, comparar a economia, risco e prontidão de MedCortex antes de mudar o ICP principal.
+A mesma capacidade pode ser configurada para outros setores — por exemplo, atendimento de leads de uma corretora, escritório de advocacia, concessionária, hotel ou varejista — alterando regras, integrações, canais, estados e controles específicos, sem presumir que os processos são idênticos.
+
+**Não declarar a hipótese validada sem evidência comercial.** O primeiro lote de validação é de cinco compradores de saúde. Entrevistas devem revelar episódio real de falha, volume, custo, sistemas, urgência, decisor, disposição a pagar e condições para um piloto. Não desenvolver software novo antes de confirmar problema, comprador e condições de compra.
+
+O Capability Spec v0.1 está em `strategy/capabilities/lead-conversion-and-recovery.md`; seu estado é DESIGNED, não VALIDATED.
 
 ## 4. Contrato de uma capacidade
 
@@ -163,37 +167,38 @@ Decisão obrigatória de liderança: definir qual responsabilidade a Napse efeti
 
 O NAF SDK é infraestrutura interna para agentes e workflows; não é a oferta comercial nem deve bloquear a primeira venda. A Napse Digital Desktop documenta módulos ainda sem integração real. O MedCortex tem riscos de produção registrados em auditoria de julho de 2026. Não anunciar esses ativos como plataforma de produção pronta.
 
-## 7. Plano de bootstrap — 04/12/2026
+## 7. Plano de bootstrap — validação antes de construir
 
 ### Bloco 1 — decisão de negócio
-- Aprovar um ICP inicial e anti-ICP.
-- Aprovar uma capacidade piloto e o que está fora do escopo.
-- Definir a divisão de responsabilidade Napse/cliente.
-- Registrar decisão, owner e data de revisão.
+- Confirmar Lead Conversion & Recovery como capacidade transversal inicial.
+- Confirmar saúde como primeiro mercado de entrada, sem exclusividade setorial.
+- Escolher o subsegmento e o processo de saúde com maior evidência de dor/viabilidade após discovery.
+- Definir a fronteira de responsabilidade Napse/cliente e o que será executado diretamente.
 
-### Bloco 2 — instrumentação comercial
-- Configurar CRM/pipeline simples como fonte da verdade.
-- Definir estágio, owner, próximo passo, valor estimado, origem e motivo de perda.
-- Criar lista inicial de contas e contatos.
-- Definir rotina diária de prospecção e follow-up.
+### Bloco 2 — instrumentação e mensuração
+- Definir unidade de oportunidade, eventos, estados, fonte da verdade e conciliação.
+- Definir KPI controlável pela Napse e indicadores de conversão/resultado influenciados.
+- Verificar qualidade e disponibilidade de dados para baseline.
+- Se não houver histórico confiável, instrumentar baseline antes de prometer melhoria.
 
-### Bloco 3 — oferta e economia
-- Escrever Capability Spec v0.1.
-- Modelar horas, fornecedores, ferramentas, implantação e operação.
-- Definir preço mínimo por fórmula; não publicar preço até conhecer a capacidade.
-- Criar proposta, SOW, critérios de aceite e change request.
+### Bloco 3 — validação comercial
+- Conduzir cinco conversas com compradores de saúde.
+- Registrar processo atual, episódios de falha, volume, custo, sistemas, alternativas, urgência e disposição a pagar.
+- Solicitar evidência operacional apenas com autorização.
+- Buscar compromisso concreto: acesso ao processo/dados, proposta, diagnóstico pago ou piloto pago.
+- Decidir continuar, estreitar, alterar ou abandonar a hipótese.
 
-### Bloco 4 — entrega e prova
-- Desenhar onboarding, baseline, execução, supervisão, incidentes e relatório.
-- Definir conjunto mínimo de testes e critérios de rollback.
-- Definir dashboard com KPI primário, leading indicators e custo humano.
-- Preparar modelo de case sem dados pessoais e sem claim até haver evidência.
+### Bloco 4 — entrega e economia
+- Só após sinais de compra, detalhar implementação, QA, SLA, exceções, segurança e contingência para o processo observado.
+- Calcular custo-hora carregado, custos de terceiros, esforço de implantação e operação.
+- Definir preço mínimo, limites de volume, SOW e critérios de aceite.
+- Não desenvolver plataforma ou software novo antes de confirmar comprador, problema e condições de compra.
 
 ### Bloco 5 — distribuição
-- Qualificar 30–50 contas nomeadas.
-- Fazer 10–15 conversas de descoberta de problema.
-- Buscar 2 diagnósticos pagos ou pilotos pagos como meta de validação, não previsão.
-- Registrar objeções, preço, ciclo, dependências e motivo de não compra.
+- Preparar lista nomeada de compradores de saúde e cadência contextual.
+- Usar conteúdo técnico para demonstrar método e evidência; prospecção ativa para validar demanda.
+- Registrar objeções, preço, ciclo, dependências e motivos de não compra.
+- Após validação inicial, replicar a mesma capacidade em outros setores com configurações específicas.
 
 ## 8. Critério de conclusão do bootstrap
 
