@@ -140,7 +140,7 @@ Preservar Manrope para títulos e Inter para corpo/interface. A tipografia deve 
 | UI / labels | 13–15 px | 13–14 px | 12–14 px | Inter 500/600 |
 | Eyebrow | 11–12 px | 11–12 px | 11–12 px | caixa alta apenas em labels curtas |
 
-Usar escala fluida com limites claros, quebras de linha deliberadas e comprimento confortável. Não reduzir texto de corpo para caber em um card. Evitar títulos que quebram em uma palavra solitária ou que invadem a área do personagem.
+Usar escala fluida com limites claros, quebras de linha deliberadas e comprimento confortável. Não reduzir texto de corpo para caber em um card. Evitar títulos que quebram em uma palavra solitária ou que invadem a área da topologia 2D.
 
 ## 7. Cor: tokens por função, não por decoração
 

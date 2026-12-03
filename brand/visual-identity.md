@@ -14,7 +14,7 @@ Sua linguagem visual é construída a partir de:
 - formas orgânicas e biomórficas;
 - ondas luminosas e padrões geométricos discretos;
 - tipografia contemporânea;
-- elementos 3D com acabamento premium.
+- profundidade material por camadas, luz suave e superfícies vetoriais 2D.
 
 A direção deve transmitir tecnologia avançada e precisão sem recorrer a clichês genéricos de inteligência artificial.
 

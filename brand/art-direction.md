@@ -40,7 +40,7 @@ Preservar sem alteração os tokens oficiais do Design Kit v1:
 - Muted #7C8984;
 - Line #DCE7E2.
 
-A direção padrão da próxima homepage é predominantemente escura, usando Deep Forest como base contínua. Os tons claros entram como acentos, ações, texto ou superfícies controladas. Não alternar faixas completas de branco/canvas e dark emerald sem necessidade narrativa.
+A direção atual Soft Emerald Systems usa superfícies sage/canvas suaves com protagonismo e Deep Forest como âncora de contraste. A transição entre zonas claras e escuras deve ser longa e contínua, sem alternância em faixas duras.
 
 Não introduzir roxo, violeta, rosa, azul elétrico ou cores de outra marca.
 
@@ -120,9 +120,7 @@ Diagramas são conceituais e devem ser identificados como tal. Não fingir statu
 
 ## 10. Motion e tecnologia criativa
 
-Ondas podem ter micro-movimento lento, contínuo e de baixa amplitude. Three.js e GLSL são recursos possíveis para um único campo procedural compartilhado, nunca um pretexto para colocar canvas em toda section.
-
-SVG/CSS é preferível quando oferece a mesma qualidade. WebGL exige fallback estático, redução para mobile, recursos limpos e suporte a prefers-reduced-motion.
+Ondas podem ter micro-movimento lento, contínuo e de baixa amplitude via CSS/SVG. Three.js, GLSL, WebGL e canvas 3D não são aprovados para a homepage atual. SVG/CSS é a implementação obrigatória, com fallback estático e suporte a prefers-reduced-motion.
 
 ## 11. Rejeições visuais
 

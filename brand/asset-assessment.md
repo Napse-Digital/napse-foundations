@@ -45,7 +45,7 @@ O PNG transparente é a opção de referência para header e footer escuros. Os 
 2. Em mobile, conteúdo e CTAs aparecem antes da topologia, que é reposicionada abaixo.
 3. Header e footer utilizam o lockup horizontal fornecido.
 4. Seções explicativas usam superfícies sage/canvas suaves e âncoras Deep Forest; evitar branco puro como superfície padrão.
-5. Painel escuro de evolução reutiliza a paleta, mas não precisa repetir o personagem.
+5. Painel de evolução reutiliza a paleta; não deve utilizar o personagem 3D arquivado.
 6. Diagramas usam categorias genéricas (CRM, ERP, Mensageria e Dados), explicitamente conceituais.
 7. Screenshots permanecem fora da arte final; servem somente como referência.
 

@@ -60,7 +60,7 @@ The current homepage uses SVG/CSS only. Do not add Three.js, GLSL, WebGL, React 
 
 The static SVG and CSS fallback must:
 - use the same color range and curve language;
-- remain visible if WebGL is unavailable;
+- remain visible if JavaScript or Motion is unavailable;
 - have no visual seams at the target viewport heights;
 - avoid layout dependencies;
 - not block pointer or keyboard interaction;
