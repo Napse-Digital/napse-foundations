@@ -4,13 +4,13 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   Aperture, ArrowRight, Check, ChevronDown,
   CircleHelp, Clock3, Download, ExternalLink, FolderOpen,
-  Grid2X2, ImagePlus, Layers3, LockKeyhole, Plus,
-  RefreshCw, Search, Settings2, ShieldCheck, Sparkles, Trash2, WandSparkles,
-  X, Zap,
+  Grid2X2, ImagePlus, Layers3, Plus, RefreshCw, Search, Settings2,
+  ShieldCheck, Shapes, Sparkles, Trash2, WandSparkles, X, Zap,
 } from "lucide-react";
 import {
   AssetFamily, AssetRecord, listAssets, removeAsset, saveAsset,
 } from "@/lib/library";
+import { createOfflineSvg } from "@/lib/offline-generator";
 
 type Tab = "generate" | "library" | "brand";
 type Format = "portrait" | "square" | "landscape" | "story";
@@ -78,10 +78,10 @@ export default function StudioPage() {
   const [subject, setSubject] = useState("");
   const [seed, setSeed] = useState("");
   const [password, setPassword] = useState("");
-  const [authenticated, setAuthenticated] = useState(false);
   const [assets, setAssets] = useState<AssetRecord[]>([]);
   const [assetUrls, setAssetUrls] = useState<Record<string, string>>({});
   const [generating, setGenerating] = useState(false);
+  const [generationMode, setGenerationMode] = useState<"offline" | "remote" | null>(null);
   const [batchSize, setBatchSize] = useState<1 | 3>(1);
   const [generationProgress, setGenerationProgress] = useState(0);
   const [error, setError] = useState("");
@@ -90,8 +90,6 @@ export default function StudioPage() {
   const [selectedAsset, setSelectedAsset] = useState<AssetRecord | null>(null);
 
   useEffect(() => {
-    const saved = sessionStorage.getItem("napse-studio-password");
-    if (saved) { setPassword(saved); setAuthenticated(true); }
     listAssets().then(setAssets).catch(() => setError("A biblioteca local não pôde ser carregada neste navegador."));
   }, []);
 
@@ -108,8 +106,8 @@ export default function StudioPage() {
 
   const handleGenerate = useCallback(async () => {
     if (!subject.trim()) { setError("Descreva a ideia visual antes de gerar."); return; }
-    if (!authenticated || !password) { setError("Informe a senha de acesso do Studio."); return; }
-    setGenerating(true); setGenerationProgress(0); setError(""); setNotice("");
+    if (!password.trim()) { setError("Informe a senha configurada em STUDIO_ACCESS_PASSWORD para usar a geração FLUX."); return; }
+    setGenerating(true); setGenerationMode("remote"); setGenerationProgress(0); setError(""); setNotice("");
     let completed = 0;
     try {
       for (let index = 0; index < batchSize; index += 1) {
@@ -144,9 +142,42 @@ export default function StudioPage() {
       setError(completed > 0 ? `${completed} imagem(ns) foram salvas antes da falha. ${detail}` : detail);
     } finally {
       setGenerating(false);
+      setGenerationMode(null);
       setGenerationProgress(0);
     }
-  }, [authenticated, batchSize, family, password, promptPreview, seed, subject]);
+  }, [batchSize, family, password, promptPreview, seed, subject]);
+
+  const handleGenerateOffline = useCallback(async () => {
+    if (!subject.trim()) { setError("Descreva a ideia visual antes de gerar."); return; }
+    setGenerating(true); setGenerationMode("offline"); setGenerationProgress(0); setError(""); setNotice("");
+    let completed = 0;
+    try {
+      for (let index = 0; index < batchSize; index += 1) {
+        setGenerationProgress(index + 1);
+        const seedValue = seed.trim() ? Number(seed) + index : Date.now() + index * 7919;
+        const blob = createOfflineSvg(family, seedValue);
+        const asset: AssetRecord = {
+          id: makeId(),
+          title: batchSize > 1 ? `${subject.trim().slice(0, 58)} · SVG ${index + 1}` : `${subject.trim().slice(0, 64)} · SVG`,
+          prompt: `Offline procedural SVG · ${family} · ${subject.trim()}`,
+          family,
+          createdAt: new Date().toISOString(),
+          blob,
+        };
+        await saveAsset(asset);
+        setAssets((current) => [asset, ...current]);
+        setSelectedAsset(asset);
+        completed += 1;
+      }
+      setNotice(completed === 1 ? "Composição vetorial gerada offline e salva localmente." : `${completed} composições vetoriais geradas offline e salvas.`);
+    } catch (caught) {
+      setError(caught instanceof Error ? caught.message : "Falha ao gerar composição vetorial.");
+    } finally {
+      setGenerating(false);
+      setGenerationMode(null);
+      setGenerationProgress(0);
+    }
+  }, [batchSize, family, seed, subject]);
 
   const handleDelete = async (asset: AssetRecord) => {
     await removeAsset(asset.id);
@@ -184,8 +215,6 @@ export default function StudioPage() {
     image.src = url;
   };
 
-  const accessGate = !authenticated;
-
   return (
     <main className="studio-shell">
       <aside className="sidebar">
@@ -218,20 +247,7 @@ export default function StudioPage() {
         </header>
 
         <div className="page-content">
-          {accessGate ? (
-            <section className="access-panel">
-              <div className="access-icon"><LockKeyhole size={22} /></div>
-              <span className="eyebrow">PRIVATE WORKSPACE</span>
-              <h1>Creative work,<br /><em>engineered.</em></h1>
-              <p>Este workspace é protegido por senha. A credencial é validada no servidor e não é armazenada permanentemente no navegador.</p>
-              <form onSubmit={(event) => { event.preventDefault(); sessionStorage.setItem("napse-studio-password", password); setAuthenticated(true); }}>
-                <label htmlFor="studio-password">Senha de acesso</label>
-                <div className="password-input"><input id="studio-password" type="password" autoComplete="current-password" value={password} onChange={(event) => setPassword(event.target.value)} placeholder="Insira a senha configurada no servidor" /><button type="submit" disabled={!password.trim()}>Entrar <ArrowRight size={15} /></button></div>
-              </form>
-              <small>Se você ainda não configurou o ambiente, consulte o README do projeto.</small>
-            </section>
-          ) : (
-            <>
+          <>
               <div className="page-heading">
                 <div><span className="eyebrow">NAPSE / CREATIVE ENGINE</span><h1>{tab === "generate" ? "Image generation" : tab === "library" ? "Your asset library" : "Brand system"}</h1><p>{tab === "generate" ? "Transforme uma direção visual em matéria-prima para a marca." : tab === "library" ? "Ativos gerados, armazenados localmente neste navegador." : "As regras que mantêm cada peça reconhecivelmente Napse."}</p></div>
                 <div className="heading-meta"><span><span className="status-dot" /> {assets.length} ASSETS SAVED</span><span>LOCAL-FIRST WORKSPACE</span></div>
@@ -265,14 +281,21 @@ export default function StudioPage() {
                       <summary><Settings2 size={14} /> Advanced settings <ChevronDown size={14} /></summary>
                       <label className="field-label" htmlFor="seed">Seed <span>OPTIONAL · REPRODUCIBILITY</span></label>
                       <input id="seed" className="text-input" inputMode="numeric" value={seed} onChange={(event) => setSeed(event.target.value.replace(/\D/g, "").slice(0, 10))} placeholder="Random" />
+                      <label className="field-label" htmlFor="cloud-password">Cloud generation password <span>REMOTE ONLY</span></label>
+                      <input id="cloud-password" className="text-input" type="password" autoComplete="off" value={password} onChange={(event) => setPassword(event.target.value)} placeholder="STUDIO_ACCESS_PASSWORD" />
+                      <p className="advanced-hint">Usada apenas na chamada remota. Não é enviada ao modelo nem salva na biblioteca.</p>
                     </details>
                     <div className="prompt-preview"><div><span className="eyebrow">PROMPT ASSEMBLY</span><span className="prompt-status"><Check size={12} /> BRAND CONTEXT INJECTED</span></div><p>{promptPreview}</p></div>
                     <div className="batch-control">
                       <span className="field-label">Variations per run <span>UP TO 3 REQUESTS</span></span>
                       <div><button className={batchSize === 1 ? "batch-choice active" : "batch-choice"} onClick={() => setBatchSize(1)}>1 image</button><button className={batchSize === 3 ? "batch-choice active" : "batch-choice"} onClick={() => setBatchSize(3)}>3 variations</button></div>
                     </div>
-                    <button className="generate-button" onClick={handleGenerate} disabled={generating || !subject.trim()}>{generating ? <><RefreshCw className="spin" size={17} /> Generating {generationProgress}/{batchSize}...</> : <><Sparkles size={17} /> Generate {batchSize === 1 ? "image" : "3 variations"} <span>↗</span></>}</button>
-                    <div className="generation-foot"><span><Zap size={13} /> FLUX.1 schnell · 4 steps</span><span>{batchSize} image request(s) · free quota applies</span></div>
+                    <div className="generate-actions">
+                      <button className="generate-button" onClick={handleGenerateOffline} disabled={generating || !subject.trim()}>{generating && generationMode === "offline" ? <><RefreshCw className="spin" size={17} /> Rendering {generationProgress}/{batchSize}...</> : <><Shapes size={17} /> Generate offline vector <span>↗</span></>}</button>
+                      <button className="remote-button" onClick={handleGenerate} disabled={generating || !subject.trim()}>{generating && generationMode === "remote" ? <><RefreshCw className="spin" size={16} /> Generating {generationProgress}/{batchSize}...</> : <><Sparkles size={16} /> Generate with FLUX.1 schnell</>}</button>
+                    </div>
+                    <div className="generation-foot"><span><Zap size={13} /> Offline SVG = no API / no cost</span><span>FLUX = {batchSize} remote request(s)</span></div>
+                    <p className="offline-note">O modo offline cria composições vetoriais abstratas a partir da família visual. Para imagens semânticas baseadas no briefing, use FLUX após configurar as credenciais.</p>
                   </section>
 
                   <section className="preview-column">
@@ -306,8 +329,8 @@ export default function StudioPage() {
                   <a className="foundation-link" href="https://github.com/Napse-Digital/napse-foundations/blob/main/creative-engine/design-system.md" target="_blank" rel="noreferrer">Open complete design system <ExternalLink size={14} /></a>
                 </section>
               )}
-            </>
-          )}
+          </>
+
         </div>
         <footer className="app-footer"><span>NAPSE CREATIVE STUDIO <span className="footer-divider">/</span> INTERNAL TOOLING</span><span>DESIGNED FOR CONTROLLED CREATIVE OUTPUT</span></footer>
       </section>
