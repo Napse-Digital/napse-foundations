@@ -113,3 +113,17 @@ napse-foundations/
 - Atualizar o README quando novos documentos forem adicionados.
 - Preservar materiais originais e registrar a origem de suas derivações.
 - Não marcar uma etapa como concluída apenas porque existe um arquivo; o conteúdo precisa estar revisado e coerente.
+
+
+## Design Engineering — Visual Language v2
+
+A direção de evolução visual e a biblioteca reutilizável estão documentadas em:
+- [Visual Language v2 — Soft Emerald Systems](design/visual-language-v2.md)
+- [Motion System](design/motion-system.md)
+- [Illustration & Diagram System](design/illustration-system.md)
+- [Component Library](design/component-library.md)
+- [Implementation Architecture](design/implementation-architecture.md)
+- [Design Engineering Research](references/design-engineering-research.md)
+- [Design Library Index](design/README.md)
+
+A v2 atualiza a aplicação das superfícies e do motion conforme o feedback mais recente, preservando os tokens-base oficiais e mantendo a copy editorial bloqueada.
