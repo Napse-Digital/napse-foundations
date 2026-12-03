@@ -69,3 +69,17 @@ The migration is complete only when:
 - Vault mirrors are verified against canonical GitHub files;
 - the GitHub Project #1 reflects the actual remaining work;
 - no unverified export, merge, or deletion is represented as complete.
+
+
+## Additional reconciliation completed after the initial audit
+
+- The Foundations README now indexes Client Experience Engineering and includes the module in its repository tree.
+- Vault `1 PROJETOS/Napse/Napse.md` now links the Client Experience Engineering capability.
+- Vault `_LYT - Linking Your Thinking/MOCs/MOC - Negócios.md` now includes a dedicated Napse capabilities section and a link to this migration status.
+- Foundations PR #4 was closed as superseded after all five changed paths were reconciled directly on `main`; it was not merged.
+- Vault PR #3 remains open/draft. Its four document files are now on `main`, and its Napse/MOC navigation was selectively applied. The branch's broader Napse note changes were not wholesale copied because the current `main` version must be preserved and the remaining differences require review.
+
+### Direct-trunk commit evidence
+
+- Foundations: delivery pipeline `b2a3a312b903fea5c806505e71b365e9cb322173`; quality gates `28fe9b91fc58a38f290dd829768e864070aeca3d`; README index/tree updates `354d6537215526f2f789dff32e6179e615edc18b`, `4eb5a81e538d6bf5abc38e20c1b663d1bfb7a3b2`, `23d84556b7efdb1bddc0f45dd0fb8c0db7ac5a77`.
+- Vault: delivery pipeline mirror `0762f76f64954d54caefb778e6a025cfe4edf9f1`; quality gates mirror `045876a26e3d00acaf3cc8c9942a7d87fffb88dc`; Napse note `e38cd7b16046930979392ac4c729fb65779d5d78`; MOC `c37cf0cf36ea47f58ccce57f1228529394cc8376`; migration status mirror `2a548c1f41fe123f6e0cd5619d914de1dcd970d2`.
