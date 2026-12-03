@@ -1,0 +1,12 @@
+/* Napse semantic surfaces v2 — derived only from Design Kit v1 primitives. */
+:root {
+  --napse-surface-sage-soft: color-mix(in srgb, var(--canvas) 92%, var(--sage));
+  --napse-surface-sage-raised: color-mix(in srgb, var(--canvas) 84%, var(--mint));
+  --napse-surface-mint-wash: color-mix(in srgb, var(--canvas) 78%, var(--pale-mint));
+  --napse-surface-forest-soft: color-mix(in srgb, var(--dark-emerald) 84%, var(--sage));
+  --napse-surface-forest-deep: color-mix(in srgb, var(--deep-forest) 84%, var(--dark-emerald));
+  --napse-border-sage: color-mix(in srgb, var(--forest) 18%, transparent);
+  --napse-shadow-sage: 0 18px 48px rgba(8, 23, 21, .10);
+  --napse-heading-section: clamp(34px, 3.35vw, 49px);
+  --napse-body-reading: 16px;
+}
