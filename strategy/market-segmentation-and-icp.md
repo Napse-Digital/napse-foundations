@@ -1,43 +1,31 @@
 # Segmentação e ICP — Napse
 
-**Status:** hipótese de trabalho para validação comercial.  
+**Status:** estratégia de mercado generalista; mercado inicial definido, ICP de entrada ainda em validação.  
 **Última revisão:** 03/12/2026.
 
-## 1. O erro a evitar
+## 1. Princípio estratégico
 
-“PME” não é um segmento comercial suficientemente específico. O universo brasileiro de pequenos negócios é enorme, mas inclui muitos MEIs e microempresas sem orçamento, volume ou maturidade para contratar uma capacidade gerenciada recorrente.
+A Napse é **generalista por design**. O mercado endereçável não é limitado a uma indústria: saúde, cafeterias e alimentação, corretoras, advocacias, seguradoras, concessionárias, redes de hotel, serviços financeiros, bens de consumo, varejo, informática, lojas de cadeiras gamer e outros setores podem contratar capacidades da Napse.
 
-O Sebrae apontou 24,1 milhões de pequenos negócios no país no relatório de gestão 2025. Em janeiro–agosto de 2026, 77,3% dos novos pequenos negócios eram MEI, 18,7% microempresas e 4% EPP. A Napse deve segmentar por capacidade de compra e maturidade operacional, não pelo tamanho do TAM.  
-Fontes: [Relatório Sebrae 2025](https://api-lai.sebrae.com.br/ArquivosPortalLai/Nacional/Presta%C3%A7%C3%A3o%20de%20Contas/20260323_Rel_GestaoSebraeNacional_2025_v13.pdf) · [Sebrae 2026](https://agenciasebrae.com.br/dados/quase-4-milhoes-de-pequenos-negocios-ja-foram-abertos-em-2026/).
+A generalização ocorre no nível da empresa e do portfólio de capacidades; a especialização ocorre na definição e operação de cada capacidade e na configuração por setor/cliente. Não significa aceitar qualquer demanda ou reconstruir a solução do zero.
 
-## 2. ICP primário proposto
+**Saúde é o primeiro mercado de entrada.** Isso define a ordem de validação comercial, não exclusividade nem limite de expansão.
 
-**Empresas B2B de serviços com receita recorrente ou contratos consultivos validados.**
+## 2. Arquitetura de mercado
 
-Sinais:
-- 5–50 pessoas nas funções comerciais e de entrega.
-- CRM ou sistema equivalente, ainda que subutilizado.
-- Histórico minimamente confiável de vendas e operação.
-- Pipeline ativo e volume mensal suficiente para observar vazamentos.
-- Custo econômico visível em demora, perda de lead, retrabalho, churn ou handoff.
-- Gestor ou founder patrocinador, com autoridade para alterar processo.
-- Orçamento compatível com diagnóstico e mensalidade de serviço gerenciado.
+| Camada | Definição | Exemplo |
+|---|---|---|
+| Mercado/vertical | Contexto do comprador, regras e sistemas | Saúde, seguros, hotelaria, varejo |
+| Capacidade empresarial | Resultado operacional repetível vendido pela Napse | Lead Conversion & Recovery |
+| Processo | Fluxo específico em que a capacidade opera | Lead-to-appointment em saúde |
+| Configuração | Regras, canais, integrações, dados, permissões e exceções | Agenda, CRM, WhatsApp, horários, equipe |
+| Componentes reutilizáveis | Mecanismos que acumulam eficiência entre clientes | Captura, roteamento, cadências, eventos, auditoria, mensuração |
 
-A Traction X descreve seu ICP como empresas B2B com times comerciais de 5–100 pessoas, CRM e pelo menos seis meses de histórico de vendas. A Navier declara atuar com médias empresas B2B a partir de R$ 5 milhões de faturamento anual. Use como sinais de maturidade competitiva, não como filtros rígidos copiados.  
-Fontes: [Traction X](https://tractionx.com.br/servicos/growth-revops) · [Navier no HubSpot](https://ecosystem.hubspot.com/pt/marketplace/explore/solutions-partners?eco_PROFILE_CATALOG_SERVICES=78&eco_PROFILE_INDUSTRIES=BUSINESS_SERVICES_GENERAL&eco_page=2).
+A Napse não deve confundir capacidade transversal com workflow universal. Os processos e obrigações de cada setor precisam ser mapeados e configurados.
 
-## 3. Segmentos para comparar
+## 3. Critérios de ICP aplicáveis a qualquer setor
 
-| Segmento | Potencial de valor | Prontidão típica | Risco de entrega | Prioridade |
-|---|---|---|---|---|
-| Serviços B2B, consultorias, tecnologia e serviços profissionais | Pipeline, conversão, onboarding, renovação e expansão podem ser medidos | CRM e histórico comercial costumam ser pré-requisitos do segmento RevOps | Ciclo comercial e atribuição podem ser complexos | 1 |
-| Grupos de clínicas e centros de saúde | Agendamento, confirmação, recuperação de contatos e retenção são fluxos observáveis | Varia muito; processos e sistemas nem sempre integrados | Dados de saúde são sensíveis; integrações e segurança elevam o custo | 2 |
-| Restaurantes, cafeterias e varejo | Atendimento, pedido, recompra, fila e recuperação | Alta heterogeneidade e menor estrutura de dados | Sensibilidade a preço, sazonalidade e suporte operacional | 3 |
-| MEI e microempresas sem equipe | Dor existe, mas orçamento e volume podem ser baixos | Baixa | Alto custo de atendimento relativo ao ticket | Excluir inicialmente |
-
-## 4. Scorecard de qualificação
-
-Pontuar cada critério de 0 a 2. Só avançar para diagnóstico pago quando o prospect atingir 10/14 ou mais e não houver red flag.
+Pontuar cada critério de 0 a 2. O score é um instrumento inicial de qualificação, não uma regra validada; calibrar após as primeiras conversas.
 
 | Critério | 0 | 1 | 2 |
 |---|---|---|---|
@@ -45,46 +33,82 @@ Pontuar cada critério de 0 a 2. Só avançar para diagnóstico pago quando o pr
 | Frequência | Esporádica | Semanal | Diária ou alto volume |
 | Dados | Inexistentes/inacessíveis | Parciais | Acessíveis e utilizáveis |
 | Patrocinador | Sem decisor | Influenciador | Decisor ativo |
-| Capacidade de compra | Não demonstrada | Incerta | Compatível com ticket de serviço gerenciado |
+| Capacidade de compra | Não demonstrada | Incerta | Compatível com serviço gerenciado |
 | Processo repetível | Caso único | Parcialmente repetível | Fluxo estável e repetido |
 | Dependências | Sem cooperação | Acesso parcial | Sistemas, time e regras acessíveis |
 
-**Red flags não compensáveis:** ausência de autorização para dados; expectativa de aconselhamento clínico por IA; exigência de autonomia sem supervisão; ausência de owner do lado do cliente; impossibilidade de estabelecer baseline; risco de segurança sem mitigação.
+**Red flags não compensáveis:** ausência de autorização para dados; impossibilidade de estabelecer baseline; ausência de owner do lado do cliente; exigência de autonomia sem supervisão; risco regulatório/segurança sem mitigação; customização sem orçamento; expectativa de resultado que depende integralmente de decisões fora do controle da Napse.
 
-## 5. Buyer committee e gatilhos
+## 4. Mercado inicial: saúde
 
-- Founder/CEO: crescimento dependente do fundador, equipe sem previsibilidade, gargalo de execução.
-- Diretor comercial/CRO: pipeline pouco confiável, leads sem follow-up, baixa conversão e forecast fraco.
-- COO/gestor de operações: retrabalho, filas, atraso, SLA quebrado, dependência de planilhas.
-- Responsável de atendimento/CS: abandono, demora na resposta, falta de visibilidade de casos e renovação.
+O primeiro ciclo comercial deve abordar compradores de organizações de saúde para validar a capacidade **Lead Conversion & Recovery** em processos administrativos de aquisição/atendimento e agendamento.
 
-Gatilhos de compra: expansão de equipe, novo canal de aquisição, CRM recém-implantado, troca de sistema, aumento do volume, queda de conversão, churn, perda de clientes, sobrecarga do founder ou necessidade de crescer sem contratar uma equipe inteira.
+Hipótese de processo a investigar:
+- solicitação ou lead recebido;
+- identificação e validação administrativa;
+- contato e follow-up;
+- agendamento;
+- confirmação;
+- cancelamento/reagendamento;
+- recuperação de contato ou horário;
+- desfecho conciliado com o sistema da organização.
 
-## 6. Primeiro recorte de capacidade
+Não escolher antecipadamente clínicas independentes, grupos, odontologia, centros diagnósticos ou hospitais como subsegmento vencedor. A seleção deve sair das cinco conversas iniciais e considerar volume, dor, valor econômico, decisor, dados, sistemas, risco e disposição a pagar.
 
-Hipótese inicial: **Lead Conversion & Recovery** para empresa de serviços B2B.
+**Limite:** primeiro escopo é administrativo/comercial. Não incluir diagnóstico, triagem clínica, orientação médica ou decisão assistencial. Dados de saúde exigem análise específica de finalidade, papéis, base legal, acesso, minimização, retenção, suboperadores e segurança antes de qualquer piloto com dados reais.
 
-Unidade de resultado: leads qualificados atendidos dentro do SLA, avanço entre etapas do pipeline, oportunidades recuperadas e conversão. Atribuição deve considerar qualidade do lead, capacidade de atendimento do cliente, preço e oferta.
+## 5. Outros mercados endereçáveis
 
-Alternativa vertical: **Lead-to-Appointment / Appointment Recovery** em grupos de clínicas. O MedCortex pode ser um ativo de conhecimento, mas não presumir que está pronto para produção. Começar por processo administrativo; dados de saúde exigem finalidade, necessidade, controles de acesso, segurança, retenção e base legal adequadas.
+A expansão pode alcançar:
+- Alimentação, cafeterias e restaurantes.
+- Corretoras, seguradoras e serviços financeiros.
+- Advocacia e serviços profissionais.
+- Concessionárias e serviços automotivos.
+- Redes de hotel e hospitalidade.
+- Bens de consumo e varejo.
+- Informática e lojas especializadas, incluindo cadeiras gamer.
+- Outros negócios com processos repetíveis e valor mensurável.
 
-## 7. Plano de validação
+Esses são mercados potenciais, não ICPs validados. A priorização futura deve usar o mesmo scorecard e evidência de compra.
 
-Em 10 dias úteis:
-1. Selecionar 30 contas primárias e 15 contas de um segmento alternativo.
-2. Conduzir 10–15 entrevistas orientadas a episódios reais, volumes, custos e consequências.
-3. Solicitar evidência operacional mínima quando houver permissão: amostra de pipeline, SLA, volume e perdas.
-4. Oferecer diagnóstico pago apenas a quem cumprir critérios de qualificação.
-5. Comparar willingness-to-pay, acesso a dados, tempo de implantação, dependência humana e urgência.
-6. Aprovar ICP apenas após sinais de compra; não por afinidade com a tecnologia.
+## 6. Buyer committee e gatilhos
 
-## 8. Decisão a registrar
+Possíveis compradores/owners variam por setor:
+- CEO/founder: crescimento dependente do fundador, falta de previsibilidade, custo de expansão.
+- COO/diretor de operações: retrabalho, fila, atraso, SLA quebrado, capacidade ociosa.
+- Diretor comercial/receita: leads sem follow-up, baixa conversão, pipeline sem visibilidade.
+- Gestor de atendimento/agendamento: abandono, demora, faltas, cancelamentos e pendências.
+- Líder de unidade/rede: inconsistência entre unidades e ausência de indicadores comparáveis.
 
-- ICP vencedor:
-- Segmento alternativo:
-- Gatilho de compra:
-- KPI de entrada:
-- Anti-ICP:
-- Evidência de disposição a pagar:
-- Owner:
-- Data para revisão:
+Gatilhos: aumento de volume, abertura de unidade, nova campanha/canal, CRM/ERP implantado, troca de sistema, crescimento sem contratação proporcional, queda de conversão, backlog, churn, faltas ou perda recorrente de oportunidades.
+
+## 7. Plano de validação comercial imediato
+
+**Lote inicial: cinco compradores de saúde.**
+
+Cada entrevista deve registrar:
+1. Cargo, autoridade e papel na compra.
+2. Episódio real recente em que uma oportunidade ficou sem tratamento ou foi perdida.
+3. Volume e frequência.
+4. Processo e ferramentas atuais.
+5. Impacto operacional/econômico e método de cálculo.
+6. Solução atual e custo de mantê-la.
+7. Urgência e evento que dispara a compra.
+8. Disposição a pagar e modelo de contratação.
+9. Acesso a dados, sistemas e owner para piloto.
+10. Próximo passo concreto.
+
+Evidência forte: compromisso com diagnóstico pago/piloto pago, pedido de proposta, acesso autorizado a processo/dados ou contratação. Elogio e interesse genérico não validam demanda.
+
+Após cinco conversas, decidir: continuar, estreitar subsegmento, alterar o processo-alvo, ajustar escopo/preço ou abandonar a hipótese. Não desenvolver software novo antes dessa validação.
+
+## 8. Maturidade da expansão
+
+- **CONCEPTUAL:** mercado/capacidade descritos.
+- **DESIGNED:** processo, escopo, KPI, baseline, responsabilidades e operação especificados.
+- **VALIDATED:** compradores e condições reais de compra confirmados.
+- **IMPLEMENTED:** implantação aceita.
+- **OPERATIONAL:** execução, SLA, qualidade, exceções e custo medidos.
+- **REPLICABLE:** implementações comparáveis demonstram reuso e redução de custo/tempo marginal.
+
+A Napse pode manter vários mercados no horizonte sem declarar todos validados ou operacionais.
