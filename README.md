@@ -87,6 +87,7 @@ napse-foundations/
 ├── brand/
 ├── content/
 ├── design/
+├── client-experience-engine/
 ├── design-kit/
 ├── references/
 ├── interfaces/
