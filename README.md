@@ -42,7 +42,11 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 
 ## Creative Engine
 
-- [NAPSE Creative Engine](./creative-engine/README.md) — direção visual operacional, design system, produção social e gerador offline de ativos SVG.
+- [NAPSE Creative Engine](./creative-engine/README.md) — direção visual operacional da própria Napse, design system, produção social e gerador offline de ativos SVG.
+
+## Client Experience Engineering
+
+- [Client Experience Engineering](./client-experience-engine/README.md) — capacidade do Napse Core para transformar materiais e contexto de clientes em briefing, direção específica, sites, landing pages, sistemas e outras experiências digitais.
 
 ## Materiais-fonte
 
@@ -76,6 +80,7 @@ napse-foundations/
 ├── brand/
 ├── content/
 ├── design/
+├── client-experience-engine/
 ├── design-kit/
 ├── references/
 ├── interfaces/
