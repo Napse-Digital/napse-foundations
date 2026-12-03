@@ -186,7 +186,7 @@ Não usar:
 - status de integração ativa que não exista;
 - logos de fornecedores sem autorização.
 
-O personagem 3D oficial fornecido é um ativo de marca distinto de 3D ornamental. Preservá-lo como asset estático no hero enquanto não houver decisão explícita para removê-lo; não simular que é um modelo interativo.
+A arte humanoide 3D anterior está arquivada e não deve aparecer na homepage atual. O hero usa topologia operacional vetorial 2D ou composição editorial com espaço negativo.
 
 ## 9. Movimento e comportamento
 

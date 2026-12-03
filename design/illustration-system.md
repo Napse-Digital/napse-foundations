@@ -54,7 +54,7 @@ Projeto específico → padrões observados → avaliação de repetibilidade �
 - Não colocar o símbolo Napse no centro de todos os diagramas.
 - Não sugerir conexões ativas, automações implantadas ou fornecedores parceiros sem prova.
 - Não usar o personagem oficial em diagramas técnicos.
-- O personagem oficial do hero é um ativo de marca separado e permanece estático.
+- A arte humanoide 3D anterior fica arquivada e não é usada na homepage atual.
 - Não inserir texto novo dentro da imagem que duplique ou contradiga a copy.
 
 ## 6. Responsividade
