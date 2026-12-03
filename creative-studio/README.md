@@ -6,7 +6,8 @@ A private, local-first creative workspace for Napse. The application is intentio
 
 ## MVP capabilities
 
-- Generate one image or a sequential batch of three variations with Cloudflare Workers AI / FLUX.1 schnell.
+- Generate procedural vector artwork offline with no API, or semantic images through Cloudflare Workers AI / FLUX.1 schnell.
+- Generate one image or a sequential batch of three variations.
 - Start from ten first-week content ideas or write a custom visual brief.
 - Apply Napse palette, family direction and anti-direction to every prompt.
 - Preview the assembled prompt before sending it.
@@ -19,10 +20,12 @@ A private, local-first creative workspace for Napse. The application is intentio
 
 - Next.js App Router, deployed as a Vercel project rooted at `creative-studio/`.
 - `app/api/generate/route.ts` is the only place holding the Cloudflare API token.
+- Offline generator creates original SVG compositions in the browser with no network call.
 - FLUX.1 schnell returns a base64 JPEG; the route decodes it and returns image bytes.
 - The browser library uses IndexedDB. Assets remain on the current browser/device.
 - No analytics, tracking pixels, cloud asset storage or auto-publishing.
 - No paid fallback, retry, or provider switching.
+- Offline vector generation is available without Cloudflare credentials; it creates abstract family-based compositions, not semantic text-to-image results.
 
 ## Local development
 
