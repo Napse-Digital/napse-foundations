@@ -13,6 +13,16 @@ Arquivos:
 
 Os SVGs são editáveis e podem ser abertos no navegador, Figma ou Inkscape. Para rasterizar, use um exportador SVG local de sua preferência.
 
+## Lote de dez imagens
+
+Após configurar as variáveis do Cloudflare abaixo, execute na raiz do repositório:
+
+\`\`\`powershell
+python creative-engine/asset-factory/generate_batch.py --limit 10
+\`\`\`
+
+Os prompts ficam em [prompt-library/first-week-prompts.json](../prompt-library/first-week-prompts.json). O lote executa uma imagem por vez e interrompe no primeiro erro.
+
 ## Geração raster opcional com Cloudflare
 
 `cloudflare_flux.py` chama FLUX.1 schnell por REST, sem SDK. Exige conta Cloudflare Workers Free, token e opt-in explícito. Veja as travas e limites em [Generation Providers](../generation-providers.md).
