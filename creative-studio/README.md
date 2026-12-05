@@ -2,64 +2,65 @@
 
 **Runtime:** Next.js 16.4.6 · React 19.3.1 · Node.js 24.x.
 
-A private, local-first creative workspace for Napse. The application is intentionally separate from the brand foundations and reads the same approved palette and art direction as its source of truth.
+A campaign-first, local-first creative operations workspace for Napse. It turns a campaign brief into a guided visual production, review and export workflow while applying the approved Napse visual foundations.
 
-## MVP capabilities
+## Workflow
 
-- Generate procedural vector artwork offline with no API, or semantic images through Cloudflare Workers AI / FLUX.1 schnell.
-- Generate one image or a sequential batch of three variations.
-- Start from ten first-week content ideas or write a custom visual brief.
-- Apply Napse palette, family direction and anti-direction to every prompt.
-- Preview the assembled prompt before sending it.
-- Store generated assets in browser IndexedDB (no database or storage subscription).
-- Export centered crops to 4:5, 1:1, 16:9 and 9:16 PNG.
-- Browse the official Napse palette and art-direction constraints.
-- Require a server-side workspace password and explicit free-plan opt-in before any remote call.
+1. **Campaign briefing** — objective, channel, audience, message, CTA and visual concept.
+2. **Visual direction** — choose one of eight reusable families: Field, System, Engineering, Capability, Evidence, Human, Signal or Build log.
+3. **Prompt assembly** — combines campaign context, family guidance, Napse palette, anti-direction and target export format.
+4. **Batch generation** — produce 1, 3 or 4 variations with a reproducible base seed, using offline SVG or optional FLUX.1 schnell.
+5. **Review** — approve, discard or reopen generated assets. Discarded assets remain in the local history until explicitly deleted.
+6. **Library and references** — store generated assets and manually imported image references in browser IndexedDB.
+7. **Export** — crop PNGs for Instagram feed/story, LinkedIn square/landscape and web hero/wide placements.
+8. **History** — inspect batches, provider mode, completion status, seed and local remote-request counts.
 
-## Architecture
+## Data and persistence
 
-- Next.js App Router, deployed as a Vercel project rooted at `creative-studio/`.
-- `app/api/generate/route.ts` is the only place holding the Cloudflare API token.
-- Offline generator creates original SVG compositions in the browser with no network call.
-- FLUX.1 schnell returns a base64 JPEG; the route decodes it and returns image bytes.
-- The browser library uses IndexedDB. Assets remain on the current browser/device.
-- No analytics, tracking pixels, cloud asset storage or auto-publishing.
-- No paid fallback, retry, or provider switching.
-- Offline vector generation is available without Cloudflare credentials; it creates abstract family-based compositions, not semantic text-to-image results.
+- Campaign briefs, generation logs, generated assets and reference images are stored in IndexedDB on the current browser/device.
+- The IndexedDB database upgrades from schema v1 to v2 without deleting the existing \`assets\` object store.
+- Imported references are stored in the library, but are not yet passed to FLUX as image-conditioning inputs. They are currently a human-curated reference shelf.
+- The history's remote-request counter measures calls initiated by this Studio in this browser. It is **not** the official Cloudflare account quota or billing meter; no provider quota endpoint is queried.
+- Local records do not sync between browsers or devices. Clearing browser data may remove them.
+- No automatic publishing, analytics, tracking or cloud asset storage is configured.
+
+## Generation providers
+
+### Offline SVG
+
+- Runs in the browser with no API, GPU, external service or generation credits.
+- Creates procedural abstract vector compositions based on the selected family and seed.
+- It does not interpret the written brief semantically and is not a substitute for text-to-image generation.
+
+### Cloudflare Workers AI / FLUX.1 schnell
+
+- Semantic text-to-image path, when credentials and the explicit free-plan guardrails are configured.
+- \`app/api/generate/route.ts\` is the only place holding the Cloudflare API token.
+- Requires \`CLOUDFLARE_ACCOUNT_ID\`, \`CLOUDFLARE_API_TOKEN\`, \`STUDIO_ACCESS_PASSWORD\`, \`NAPSE_ALLOW_REMOTE_IMAGE_GENERATION=true\` and \`NAPSE_CLOUDFLARE_PLAN=free\`.
+- The free-plan confirmation is an operator assertion, not a live billing verification. Confirm the account plan and current allocation in Cloudflare before enabling.
+- No paid fallback or automatic provider switching. A failed request is logged as failed/partial; completed assets remain available.
+- The source image is square; other export sizes are center crops/upscales and must be reviewed before publication.
 
 ## Local development
 
-```bash
+\`\`\`bash
 cd creative-studio
 cp .env.example .env.local
 npm install
 npm run dev
-```
+\`\`\`
 
-Set the variables in `.env.local` after confirming that the Cloudflare account is on Workers Free:
-
-- `CLOUDFLARE_ACCOUNT_ID`
-- `CLOUDFLARE_API_TOKEN`
-- `NAPSE_ALLOW_REMOTE_IMAGE_GENERATION=true`
-- `NAPSE_CLOUDFLARE_PLAN=free`
-- `STUDIO_ACCESS_PASSWORD` (long random password)
-
-The application refuses generation if any required safety gate or credential is missing. The password protects the generation endpoint; the UI itself is not a user-management system.
+Set the environment variables above only after confirming that the Cloudflare account is on Workers Free. Never commit \`.env.local\` or share API tokens in chat.
 
 ## Deploy to Vercel
 
-The Vercel project `napse-creative-studio` has a successful preview deployment and SSO protection. Its current source was uploaded as an API snapshot because the Vercel GitHub integration does not currently expose the `Napse-Digital/napse-foundations` repository. This means pushes do not yet trigger automatic deployments. To enable Git-based deployments, grant the Vercel GitHub integration access to that repository and configure the project root directory as `creative-studio`.
+The Vercel project \`napse-creative-studio\` has a successful preview deployment and SSO protection. Its GitHub repository integration has not been connected, so pushes to \`main\` do not automatically redeploy this project. To enable Git-based deployments, grant Vercel's GitHub integration access to \`Napse-Digital/napse-foundations\` and set the project root directory to \`creative-studio\`.
 
-Add the five environment variables above in Project Settings → Environment Variables. Image generation remains disabled until the Cloudflare credentials, workspace password and explicit Workers Free opt-in are configured. Do not share API tokens in Git or commit them to this repository. The project uses the Hobby team; no paid Vercel feature is required by the app code.
+The app does not require paid image generation to use the offline workflow. Configure the five remote-generation environment variables in Vercel only when you intentionally enable FLUX.
 
-## Security and limits
+## Quality gates
 
-- Never commit Cloudflare credentials or `.env.local`.
-- The application has a small in-memory rate limit (3 calls/minute per server instance); this is a best-effort guardrail, not a distributed quota system.
-- The Cloudflare plan confirmation is an operator assertion, not a live billing-plan verification. Check the Cloudflare dashboard before enabling.
-- Workers AI free allocation is limited and may change. Requests fail after the free quota is exhausted; no paid upgrade or billing fallback is attempted.
-- FLUX.1 schnell produces a square source image. Aspect-ratio exports are center crops/upscales; compose the subject centrally and inspect every export.
-- Generated content is a draft. Human review is required before publication.
+The GitHub Actions workflow \`.github/workflows/creative-studio-ci.yml\` runs TypeScript checking and a Next.js production build for the Studio.
 
 ## Source of truth
 

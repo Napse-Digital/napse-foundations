@@ -560,7 +560,7 @@ export default function StudioPage() {
                 <section className="v2-panel v2-queue-panel">
                   <div className="v2-mini-heading"><div><span className="v2-overline">REVIEW QUEUE</span><strong>Decisões dos ativos</strong></div><button type="button" onClick={() => setTab("library")}>Abrir biblioteca <ArrowRight size={13} /></button></div>
                   <div className="v2-review-stats"><div><strong>{reviewCount}</strong><span>Em revisão</span></div><div><strong>{approvedCount}</strong><span>Aprovados</span></div><div><strong>{discardedCount}</strong><span>Descartados</span></div></div>
-                  <div className="v2-reference-drop"><div><FileImage size={18} /><span><strong>Biblioteca de referências</strong><small>Adicione imagens de direção, textura ou composição.</small></span></div><label className="v2-upload-button"><Upload size={13} /> Adicionar<input type="file" accept="image/*" multiple onChange={addReferences} /></label></div>
+                  <div className="v2-reference-drop"><div><FileImage size={18} /><span><strong>Biblioteca de referências</strong><small>Referências ficam locais; não são enviadas ao FLUX como imagem-condicionamento nesta versão.</small></span></div><label className="v2-upload-button"><Upload size={13} /> Adicionar<input type="file" accept="image/*" multiple onChange={addReferences} /></label></div>
                 </section>
               </aside>
             </div>
