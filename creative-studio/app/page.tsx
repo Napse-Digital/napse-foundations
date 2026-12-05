@@ -1,96 +1,146 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, type ChangeEvent } from "react";
 import {
-  Aperture, ArrowRight, Check, ChevronDown,
-  CircleHelp, Clock3, Download, ExternalLink, FolderOpen,
-  Grid2X2, ImagePlus, Layers3, Plus, RefreshCw, Search, Settings2,
-  ShieldCheck, Shapes, Sparkles, Trash2, WandSparkles, X, Zap,
+  Aperture, ArrowDownToLine, ArrowRight, BadgeCheck, Check, CheckCircle2,
+  Clock3, Copy, Download, ExternalLink, FileImage, FolderOpen, History,
+  ImagePlus, Layers3, LayoutDashboard, ListFilter, Plus, RefreshCw, Search,
+  Shield, Shapes, Sparkles, Trash2, Upload, WandSparkles, X, Zap,
 } from "lucide-react";
 import {
-  AssetFamily, AssetRecord, listAssets, removeAsset, saveAsset,
+  AssetFamily, AssetRecord, AssetStatus, CampaignRecord, GenerationRecord,
+  listAssets, listCampaigns, listGenerations, removeAsset,
+  saveAsset, saveCampaign as persistCampaign, saveGeneration as persistGeneration,
+  updateAsset,
 } from "@/lib/library";
 import { createOfflineSvg } from "@/lib/offline-generator";
 
-type Tab = "generate" | "library" | "brand";
-type Format = "portrait" | "square" | "landscape" | "story";
+type Tab = "campaign" | "library" | "brand" | "history";
+type Mode = "offline" | "remote";
+type ExportPreset = {
+  id: string;
+  platform: string;
+  label: string;
+  ratio: string;
+  width: number;
+  height: number;
+};
 
-const families: { id: AssetFamily; title: string; detail: string; guidance: string }[] = [
-  { id: "FIELD", title: "Field", detail: "Manifestos e posicionamento", guidance: "sculptural organic forms, atmospheric emerald light, editorial negative space" },
-  { id: "SYSTEM", title: "System", detail: "Arquitetura e sistemas", guidance: "modular structures, connected nodes, clear spatial logic, technical precision" },
-  { id: "ENGINEERING", title: "Engineering", detail: "Método e construção", guidance: "precise grids, engineered geometry, blueprint sensibility, material discipline" },
-  { id: "CAPABILITY", title: "Capability", detail: "Capacidades operacionais", guidance: "clear input-output relationships, sequential modules, controlled motion" },
-  { id: "EVIDENCE", title: "Evidence", detail: "Resultados e validação", guidance: "measurable structures, calibrated frames, factual visual language" },
-  { id: "HUMAN", title: "Human", detail: "Supervisão e decisão", guidance: "human presence, deliberate gestures, calm interaction, responsible technology" },
-  { id: "SIGNAL", title: "Signal", detail: "Ideias de alto contraste", guidance: "one dominant focal point, strong contrast, bold editorial composition" },
-  { id: "BUILD", title: "Build log", detail: "Processo e bastidores", guidance: "documentary still life, studio materials, real process artifacts" },
+const families: { id: AssetFamily; title: string; detail: string; prompt: string; principle: string }[] = [
+  { id: "FIELD", title: "Field", detail: "Posicionamento e ideias", prompt: "sculptural organic forms, atmospheric emerald light, editorial negative space", principle: "Expressar uma ideia como um campo visual, sem ilustrar literalmente cada palavra." },
+  { id: "SYSTEM", title: "System", detail: "Arquitetura e sistemas", prompt: "modular structures, connected nodes, clear spatial logic, technical precision", principle: "Mostrar relações, dependências e organização entre partes." },
+  { id: "ENGINEERING", title: "Engineering", detail: "Método e construção", prompt: "precise grids, engineered geometry, blueprint sensibility, material discipline", principle: "Comunicar rigor, método e construção verificável." },
+  { id: "CAPABILITY", title: "Capability", detail: "Capacidade operacional", prompt: "clear input-output relationships, sequential modules, controlled motion", principle: "Transformar processos em capacidades tangíveis." },
+  { id: "EVIDENCE", title: "Evidence", detail: "Resultados e validação", prompt: "measurable structures, calibrated frames, factual visual language", principle: "Dar forma a evidências sem inventar dados ou resultados." },
+  { id: "HUMAN", title: "Human", detail: "Supervisão e decisão", prompt: "human presence, deliberate gestures, calm interaction, responsible technology", principle: "Manter decisão, responsabilidade e agência humana visíveis." },
+  { id: "SIGNAL", title: "Signal", detail: "Contraste e síntese", prompt: "one dominant focal point, strong contrast, bold editorial composition", principle: "Uma mensagem dominante, poucos elementos e contraste intencional." },
+  { id: "BUILD", title: "Build log", detail: "Processo e bastidores", prompt: "documentary still life, studio materials, real process artifacts", principle: "Mostrar trabalho real, materiais e processo sem teatralização." },
 ];
 
-const quickStarts: { title: string; family: AssetFamily; subject: string }[] = [
-  { title: "Agentes dentro de sistemas", family: "SYSTEM", subject: "A modular network of specialized agents coordinating tools, context and operational systems as one coherent architecture." },
-  { title: "Contexto e memória", family: "SYSTEM", subject: "Layered information structures converging into a coherent, persistent context field for reliable operations." },
-  { title: "Integração entre plataformas", family: "ENGINEERING", subject: "Distinct enterprise software systems connected through precise, reliable pathways and shared operational interfaces." },
-  { title: "Workflow verificável", family: "CAPABILITY", subject: "A clear sequence of operational modules with inputs, outputs, feedback and human approval checkpoints." },
-  { title: "Supervisão humana", family: "HUMAN", subject: "A calm human gesture overseeing an intelligent operational system, emphasizing responsibility and control." },
-  { title: "Avaliação em produção", family: "EVIDENCE", subject: "A precise engineered structure passing through calibrated measurement frames and quality gates." },
-  { title: "Capacidade reutilizável", family: "ENGINEERING", subject: "One reusable software capability expanding into a coherent modular system on a precise grid." },
-  { title: "Inteligência em movimento", family: "FIELD", subject: "Monumental flowing organic forms expressing intelligence in motion, built with precision and restraint." },
-  { title: "Construir sem teatro", family: "BUILD", subject: "A documentary still life of a real engineering workbench with notebook, diagrams and understated technical materials." },
-  { title: "Mais capacidade operacional", family: "SIGNAL", subject: "Layered architectural forms opening into a larger organized space, expressing expanded operational capacity." },
+const presets: ExportPreset[] = [
+  { id: "ig-feed", platform: "Instagram", label: "Feed portrait", ratio: "4:5", width: 1080, height: 1350 },
+  { id: "ig-square", platform: "Instagram", label: "Feed square", ratio: "1:1", width: 1080, height: 1080 },
+  { id: "ig-story", platform: "Instagram", label: "Story / Reel", ratio: "9:16", width: 1080, height: 1920 },
+  { id: "li-landscape", platform: "LinkedIn", label: "Post landscape", ratio: "1.91:1", width: 1200, height: 628 },
+  { id: "li-square", platform: "LinkedIn", label: "Post square", ratio: "1:1", width: 1200, height: 1200 },
+  { id: "web-hero", platform: "Web", label: "Hero", ratio: "16:9", width: 1920, height: 1080 },
+  { id: "web-wide", platform: "Web", label: "Wide visual", ratio: "3:2", width: 1500, height: 1000 },
 ];
 
-const formats: { id: Format; title: string; ratio: string; width: number; height: number; note: string }[] = [
-  { id: "portrait", title: "Instagram portrait", ratio: "4:5", width: 1080, height: 1350, note: "1080 × 1350" },
-  { id: "square", title: "Quadrado", ratio: "1:1", width: 1080, height: 1080, note: "1080 × 1080" },
-  { id: "landscape", title: "Landscape", ratio: "16:9", width: 1920, height: 1080, note: "1920 × 1080" },
-  { id: "story", title: "Story / Reel", ratio: "9:16", width: 1080, height: 1920, note: "1080 × 1920" },
+const palette = [
+  ["Deep forest", "#081715"], ["Dark emerald", "#1E443A"],
+  ["Forest", "#305B4F"], ["Muted green", "#556A65"],
+  ["Sage", "#6D9E8F"], ["Mint", "#9BC7B8"],
+  ["Pale mint", "#B2D6C9"], ["Accent", "#348C6F"],
 ];
 
-const brandPreamble = "Premium visual identity for Napse, an AI operations and systems engineering studio. Official palette only: deep forest #081715, dark emerald #1E443A, forest #305B4F, sage #6D9E8F, mint #9BC7B8, pale mint #B2D6C9, accent #348C6F. Sophisticated organic systems engineering, restrained volumetric light, precise composition, high-end editorial art direction. ";
-const negativePreamble = " No text, no letters, no typography, no logo, no watermark, no generic robot, no brain, no random circuit board, no purple, no violet, no pink, no electric blue.";
-
-function buildPrompt(subject: string, family: AssetFamily, format: Format): string {
-  const selected = families.find((item) => item.id === family)!;
-  const cropNote = format === "portrait"
-    ? "Compose the central subject with generous vertical breathing room; keep important forms away from the extreme left and right edges for a 4:5 center crop."
-    : format === "story"
-      ? "Compose a tall central focal structure with generous space above and below; keep important forms in the central vertical safe area for a 9:16 center crop."
-      : format === "landscape"
-        ? "Compose a wide horizontal scene with a clear focal point and generous lateral negative space for a 16:9 center crop."
-        : "Compose a balanced square image with a clear central focal point.";
-  return (brandPreamble + selected.guidance + ". " + cropNote + " " + subject.trim() + "." + negativePreamble).slice(0, 2048);
-}
+const brandPreamble = "Premium visual identity for Napse, an AI operations and systems engineering studio. Official palette only: deep forest #081715, dark emerald #1E443A, forest #305B4F, sage #6D9E8F, mint #9BC7B8, pale mint #B2D6C9, accent #348C6F. Sophisticated organic systems engineering, restrained volumetric light, precise composition, high-end editorial art direction.";
+const negativePreamble = "No text, no letters, no typography, no logo, no watermark, no generic robot, no brain, no random circuit board, no purple, no violet, no pink, no electric blue, no fabricated charts or metrics.";
 
 function makeId() {
   return typeof crypto !== "undefined" && "randomUUID" in crypto
     ? crypto.randomUUID()
-    : `asset-${Date.now()}-${Math.random().toString(36).slice(2)}`;
+    : "napse-" + Date.now() + "-" + Math.random().toString(36).slice(2);
 }
 
 function formatDate(value: string) {
-  return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(value));
+  return new Intl.DateTimeFormat("pt-BR", {
+    day: "2-digit", month: "short", year: "numeric",
+    hour: "2-digit", minute: "2-digit",
+  }).format(new Date(value));
+}
+
+function buildPrompt(input: {
+  campaignName: string;
+  objective: string;
+  channel: string;
+  audience: string;
+  message: string;
+  cta: string;
+  concept: string;
+}, family: AssetFamily, preset: ExportPreset) {
+  const direction = families.find((item) => item.id === family);
+  const crop = "Compose for " + preset.platform + " " + preset.ratio + " (" + preset.width + "x" + preset.height + "). Keep the dominant subject inside a safe central area and leave intentional negative space for separately typeset copy.";
+  return [
+    brandPreamble,
+    "Campaign: " + (input.campaignName || "Untitled Napse campaign") + ".",
+    "Campaign objective: " + (input.objective || "Build brand understanding") + ".",
+    "Publishing channel: " + input.channel + ".",
+    "Target audience: " + (input.audience || "Technology and business decision-makers") + ".",
+    "Key message: " + (input.message || input.concept || "Intelligent operational capacity, built with engineering discipline") + ".",
+    "Call to action context: " + (input.cta || "No CTA embedded in the image; reserve space for editorial layout") + ".",
+    "Visual family: " + family + ".",
+    direction?.prompt || "",
+    "Visual concept: " + (input.concept || input.message || "An editorial visual expression of intelligent operational capacity") + ".",
+    crop,
+    negativePreamble,
+  ].join(" ").slice(0, 2048);
+}
+
+function statusLabel(status?: AssetStatus) {
+  if (status === "approved") return "Aprovado";
+  if (status === "discarded") return "Descartado";
+  return "Em revisão";
 }
 
 export default function StudioPage() {
-  const [tab, setTab] = useState<Tab>("generate");
+  const [tab, setTab] = useState<Tab>("campaign");
+  const [campaignName, setCampaignName] = useState("Napse · Brand launch");
+  const [objective, setObjective] = useState("Construir autoridade");
+  const [channel, setChannel] = useState("Instagram + LinkedIn");
+  const [audience, setAudience] = useState("Lideranças e operadores de negócios que precisam transformar IA em capacidade operacional.");
+  const [message, setMessage] = useState("IA não é uma camada decorativa. É capacidade operacional construída com engenharia.");
+  const [cta, setCta] = useState("Conheça a Napse");
+  const [concept, setConcept] = useState("");
   const [family, setFamily] = useState<AssetFamily>("FIELD");
-  const [format, setFormat] = useState<Format>("portrait");
-  const [subject, setSubject] = useState("");
+  const [presetId, setPresetId] = useState("ig-feed");
+  const [batchSize, setBatchSize] = useState<1 | 3 | 4>(3);
   const [seed, setSeed] = useState("");
   const [password, setPassword] = useState("");
+  const [currentCampaignId, setCurrentCampaignId] = useState("");
+  const [campaigns, setCampaigns] = useState<CampaignRecord[]>([]);
   const [assets, setAssets] = useState<AssetRecord[]>([]);
+  const [runs, setRuns] = useState<GenerationRecord[]>([]);
   const [assetUrls, setAssetUrls] = useState<Record<string, string>>({});
+  const [selectedAssetId, setSelectedAssetId] = useState("");
+  const [exportPresetId, setExportPresetId] = useState("ig-feed");
+  const [search, setSearch] = useState("");
+  const [libraryFilter, setLibraryFilter] = useState("all");
   const [generating, setGenerating] = useState(false);
-  const [generationMode, setGenerationMode] = useState<"offline" | "remote" | null>(null);
-  const [batchSize, setBatchSize] = useState<1 | 3>(1);
+  const [generationMode, setGenerationMode] = useState<Mode | null>(null);
   const [generationProgress, setGenerationProgress] = useState(0);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
-  const [search, setSearch] = useState("");
-  const [selectedAsset, setSelectedAsset] = useState<AssetRecord | null>(null);
 
   useEffect(() => {
-    listAssets().then(setAssets).catch(() => setError("A biblioteca local não pôde ser carregada neste navegador."));
+    Promise.all([listAssets(), listCampaigns(), listGenerations()])
+      .then(([loadedAssets, loadedCampaigns, loadedRuns]) => {
+        setAssets(loadedAssets);
+        setCampaigns(loadedCampaigns);
+        setRuns(loadedRuns);
+        if (loadedAssets.length) setSelectedAssetId(loadedAssets[0].id);
+      })
+      .catch(() => setError("Não foi possível carregar os dados locais deste navegador."));
   }, []);
 
   useEffect(() => {
@@ -98,241 +148,455 @@ export default function StudioPage() {
     setAssetUrls(Object.fromEntries(entries));
     return () => entries.forEach(([, url]) => URL.revokeObjectURL(url));
   }, [assets]);
-  const promptPreview = useMemo(() => buildPrompt(subject || "An abstract visual expression of intelligent operational capacity", family, format), [subject, family, format]);
-  const filteredAssets = useMemo(() => assets.filter((asset) => {
-    const term = search.toLowerCase();
-    return asset.title.toLowerCase().includes(term) || asset.family.toLowerCase().includes(term) || asset.prompt.toLowerCase().includes(term);
-  }), [assets, search]);
 
-  const handleGenerate = useCallback(async () => {
-    if (!subject.trim()) { setError("Descreva a ideia visual antes de gerar."); return; }
-    if (!password.trim()) { setError("Informe a senha configurada em STUDIO_ACCESS_PASSWORD para usar a geração FLUX."); return; }
-    setGenerating(true); setGenerationMode("remote"); setGenerationProgress(0); setError(""); setNotice("");
+  const selectedPreset = useMemo(
+    () => presets.find((item) => item.id === presetId) || presets[0],
+    [presetId],
+  );
+  const exportPreset = useMemo(
+    () => presets.find((item) => item.id === exportPresetId) || presets[0],
+    [exportPresetId],
+  );
+  const selectedAsset = useMemo(
+    () => assets.find((asset) => asset.id === selectedAssetId) || assets[0] || null,
+    [assets, selectedAssetId],
+  );
+  const promptPreview = useMemo(() => buildPrompt({
+    campaignName, objective, channel, audience, message, cta, concept,
+  }, family, selectedPreset), [campaignName, objective, channel, audience, message, cta, concept, family, selectedPreset]);
+
+  const filteredAssets = useMemo(() => assets.filter((asset) => {
+    const term = search.trim().toLowerCase();
+    const matchesSearch = !term
+      || asset.title.toLowerCase().includes(term)
+      || asset.family.toLowerCase().includes(term)
+      || asset.prompt.toLowerCase().includes(term)
+      || (asset.campaignName || "").toLowerCase().includes(term);
+    const origin = asset.origin || "generated";
+    const status = asset.status || "review";
+    const matchesFilter = libraryFilter === "all"
+      || libraryFilter === origin
+      || libraryFilter === status;
+    return matchesSearch && matchesFilter;
+  }), [assets, search, libraryFilter]);
+
+  const remoteRequests = runs.reduce((total, run) => total + (run.remoteRequests || 0), 0);
+  const approvedCount = assets.filter((asset) => asset.status === "approved").length;
+  const reviewCount = assets.filter((asset) => !asset.status || asset.status === "review").length;
+  const discardedCount = assets.filter((asset) => asset.status === "discarded").length;
+  const referenceCount = assets.filter((asset) => asset.origin === "reference").length;
+
+  const saveCurrentCampaign = useCallback(async () => {
+    const id = currentCampaignId || makeId();
+    const record: CampaignRecord = {
+      id, name: campaignName.trim() || "Campanha sem título", objective, channel,
+      audience, message, cta, concept, family, presetId: selectedPreset.id,
+      updatedAt: new Date().toISOString(),
+    };
+    try {
+      await persistCampaign(record);
+      const updated = await listCampaigns();
+      setCampaigns(updated);
+      setCurrentCampaignId(id);
+      setNotice("Briefing salvo. Você pode reutilizá-lo em outra sessão.");
+      setError("");
+    } catch {
+      setError("Não foi possível salvar o briefing neste navegador.");
+    }
+  }, [currentCampaignId, campaignName, objective, channel, audience, message, cta, concept, family, selectedPreset]);
+
+  const loadCampaign = (id: string) => {
+    const record = campaigns.find((item) => item.id === id);
+    if (!record) return;
+    setCurrentCampaignId(record.id);
+    setCampaignName(record.name);
+    setObjective(record.objective);
+    setChannel(record.channel);
+    setAudience(record.audience);
+    setMessage(record.message);
+    setCta(record.cta);
+    setConcept(record.concept);
+    setFamily(record.family);
+    setPresetId(record.presetId);
+    setNotice("Briefing carregado.");
+  };
+
+  const runGeneration = useCallback(async (mode: Mode) => {
+    if (!concept.trim() && !message.trim()) {
+      setError("Escreva a mensagem ou o conceito visual da campanha antes de gerar.");
+      return;
+    }
+    if (mode === "remote" && !password.trim()) {
+      setError("Informe a senha de acesso configurada no ambiente para usar o FLUX.");
+      return;
+    }
+
+    const runId = makeId();
+    const startedAt = new Date().toISOString();
+    const baseSeed = seed.trim() ? Number(seed) : undefined;
     let completed = 0;
+    let remoteAttempts = 0;
+    let failure = "";
+    setGenerating(true);
+    setGenerationMode(mode);
+    setGenerationProgress(0);
+    setError("");
+    setNotice("");
+
     try {
       for (let index = 0; index < batchSize; index += 1) {
         setGenerationProgress(index + 1);
-        const seedValue = seed.trim() ? Number(seed) + index : undefined;
-        const response = await fetch("/api/generate", {
-          method: "POST",
-          headers: { "Content-Type": "application/json", "x-studio-password": password },
-          body: JSON.stringify({ prompt: promptPreview, seed: seedValue }),
-        });
-        if (!response.ok) {
-          const payload = await response.json().catch(() => ({}));
-          throw new Error(payload.error || `Falha na geração (HTTP ${response.status}).`);
+        const seedValue = baseSeed === undefined ? undefined : baseSeed + index;
+        let blob: Blob;
+
+        if (mode === "remote") {
+          remoteAttempts += 1;
+          const response = await fetch("/api/generate", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "x-studio-password": password },
+            body: JSON.stringify({ prompt: promptPreview, seed: seedValue }),
+          });
+          if (!response.ok) {
+            const payload = await response.json().catch(() => ({}));
+            throw new Error(payload.error || "Falha na geração remota (HTTP " + response.status + ").");
+          }
+          blob = await response.blob();
+        } else {
+          blob = createOfflineSvg(family, seedValue === undefined ? Date.now() + index * 7919 : seedValue);
         }
-        const blob = await response.blob();
+
         const asset: AssetRecord = {
           id: makeId(),
-          title: batchSize > 1 ? `${subject.trim().slice(0, 58)} · ${index + 1}` : subject.trim().slice(0, 72),
+          title: (campaignName.trim() || "Napse campaign").slice(0, 46) + " · " + String(index + 1).padStart(2, "0"),
           prompt: promptPreview,
           family,
           createdAt: new Date().toISOString(),
           blob,
+          campaignId: currentCampaignId || undefined,
+          campaignName: campaignName.trim() || "Campanha sem título",
+          seed: seedValue,
+          status: "review",
+          origin: "generated",
+          provider: mode === "remote" ? "cloudflare-flux" : "offline-svg",
+          exportPresetId: selectedPreset.id,
+          generationId: runId,
         };
         await saveAsset(asset);
         setAssets((current) => [asset, ...current]);
-        setSelectedAsset(asset);
+        setSelectedAssetId(asset.id);
         completed += 1;
       }
-      setNotice(completed === 1 ? "Imagem gerada e salva nesta biblioteca local." : `${completed} variações geradas e salvas na biblioteca local.`);
+      setNotice(completed + (completed === 1 ? " ativo enviado à fila de revisão." : " ativos enviados à fila de revisão."));
     } catch (caught) {
-      const detail = caught instanceof Error ? caught.message : "Erro inesperado na geração.";
-      setError(completed > 0 ? `${completed} imagem(ns) foram salvas antes da falha. ${detail}` : detail);
+      failure = caught instanceof Error ? caught.message : "Erro inesperado durante a geração.";
+      setError(completed > 0 ? completed + " ativo(s) foram salvos antes da falha. " + failure : failure);
     } finally {
+      const record: GenerationRecord = {
+        id: runId,
+        campaignName: campaignName.trim() || "Campanha sem título",
+        objective,
+        family,
+        provider: mode,
+        prompt: promptPreview,
+        startedAt,
+        finishedAt: new Date().toISOString(),
+        requested: batchSize,
+        completed,
+        remoteRequests: remoteAttempts,
+        status: completed === batchSize ? "success" : completed > 0 ? "partial" : "failed",
+        seed: baseSeed,
+        error: failure || undefined,
+      };
+      try {
+        await persistGeneration(record);
+        setRuns((current) => [record, ...current]);
+      } catch {
+        setError((current) => current || "A geração terminou, mas o histórico local não pôde ser salvo.");
+      }
       setGenerating(false);
       setGenerationMode(null);
       setGenerationProgress(0);
     }
-  }, [batchSize, family, password, promptPreview, seed, subject]);
+  }, [concept, message, password, seed, batchSize, family, promptPreview, campaignName, currentCampaignId, selectedPreset, objective]);
 
-  const handleGenerateOffline = useCallback(async () => {
-    if (!subject.trim()) { setError("Descreva a ideia visual antes de gerar."); return; }
-    setGenerating(true); setGenerationMode("offline"); setGenerationProgress(0); setError(""); setNotice("");
-    let completed = 0;
+  const setAssetStatus = async (asset: AssetRecord, status: AssetStatus) => {
+    const updated = { ...asset, status };
     try {
-      for (let index = 0; index < batchSize; index += 1) {
-        setGenerationProgress(index + 1);
-        const seedValue = seed.trim() ? Number(seed) + index : Date.now() + index * 7919;
-        const blob = createOfflineSvg(family, seedValue);
-        const asset: AssetRecord = {
-          id: makeId(),
-          title: batchSize > 1 ? `${subject.trim().slice(0, 58)} · SVG ${index + 1}` : `${subject.trim().slice(0, 64)} · SVG`,
-          prompt: `Offline procedural SVG · ${family} · ${subject.trim()}`,
-          family,
-          createdAt: new Date().toISOString(),
-          blob,
-        };
-        await saveAsset(asset);
-        setAssets((current) => [asset, ...current]);
-        setSelectedAsset(asset);
-        completed += 1;
-      }
-      setNotice(completed === 1 ? "Composição vetorial gerada offline e salva localmente." : `${completed} composições vetoriais geradas offline e salvas.`);
-    } catch (caught) {
-      setError(caught instanceof Error ? caught.message : "Falha ao gerar composição vetorial.");
-    } finally {
-      setGenerating(false);
-      setGenerationMode(null);
-      setGenerationProgress(0);
+      await updateAsset(updated);
+      setAssets((current) => current.map((item) => item.id === asset.id ? updated : item));
+      setNotice(status === "approved" ? "Ativo aprovado para uso." : status === "discarded" ? "Ativo descartado, mas mantido no histórico." : "Ativo voltou para revisão.");
+    } catch {
+      setError("Não foi possível atualizar o estado do ativo.");
     }
-  }, [batchSize, family, seed, subject]);
-
-  const handleDelete = async (asset: AssetRecord) => {
-    await removeAsset(asset.id);
-    setAssets((current) => current.filter((item) => item.id !== asset.id));
-    if (selectedAsset?.id === asset.id) setSelectedAsset(null);
   };
 
-  const handleDownload = async (asset: AssetRecord, target: Format) => {
-    const spec = formats.find((item) => item.id === target)!;
-    const url = URL.createObjectURL(asset.blob);
+  const deleteAsset = async (asset: AssetRecord) => {
+    try {
+      await removeAsset(asset.id);
+      setAssets((current) => current.filter((item) => item.id !== asset.id));
+      if (selectedAssetId === asset.id) setSelectedAssetId("");
+      setNotice("Ativo removido permanentemente da biblioteca local.");
+    } catch {
+      setError("Não foi possível remover o ativo.");
+    }
+  };
+
+  const addReferences = async (event: ChangeEvent<HTMLInputElement>) => {
+    const files = Array.from(event.target.files || []);
+    event.target.value = "";
+    const valid = files.filter((file) => file.type.startsWith("image/") && file.size <= 15 * 1024 * 1024);
+    if (!valid.length) {
+      setError("Selecione arquivos de imagem com até 15 MB cada.");
+      return;
+    }
+    try {
+      const created: AssetRecord[] = [];
+      for (const file of valid) {
+        const asset: AssetRecord = {
+          id: makeId(),
+          title: file.name.slice(0, 80),
+          prompt: "Referência visual adicionada manualmente · " + file.name,
+          family,
+          createdAt: new Date().toISOString(),
+          blob: file,
+          campaignName: campaignName.trim() || undefined,
+          status: "approved",
+          origin: "reference",
+          provider: "local-upload",
+        };
+        await saveAsset(asset);
+        created.push(asset);
+      }
+      setAssets((current) => [...created, ...current]);
+      setSelectedAssetId(created[0].id);
+      setTab("library");
+      setLibraryFilter("reference");
+      setNotice(created.length + (created.length === 1 ? " referência adicionada." : " referências adicionadas."));
+      setError("");
+    } catch {
+      setError("Não foi possível armazenar as referências. Verifique o espaço disponível no navegador.");
+    }
+  };
+
+  const exportAsset = async (asset: AssetRecord, preset: ExportPreset) => {
+    const sourceUrl = URL.createObjectURL(asset.blob);
     const image = new Image();
     image.onload = () => {
       const canvas = document.createElement("canvas");
-      canvas.width = spec.width; canvas.height = spec.height;
-      const ctx = canvas.getContext("2d");
-      if (!ctx) { URL.revokeObjectURL(url); return; }
-      const targetRatio = spec.width / spec.height;
+      canvas.width = preset.width;
+      canvas.height = preset.height;
+      const context = canvas.getContext("2d");
+      if (!context) {
+        URL.revokeObjectURL(sourceUrl);
+        setError("O navegador não conseguiu preparar o canvas de exportação.");
+        return;
+      }
+      const targetRatio = preset.width / preset.height;
       const sourceRatio = image.width / image.height;
       let sx = 0, sy = 0, sw = image.width, sh = image.height;
-      if (sourceRatio > targetRatio) { sw = image.height * targetRatio; sx = (image.width - sw) / 2; }
-      else { sh = image.width / targetRatio; sy = (image.height - sh) / 2; }
-      ctx.drawImage(image, sx, sy, sw, sh, 0, 0, spec.width, spec.height);
+      if (sourceRatio > targetRatio) {
+        sw = image.height * targetRatio;
+        sx = (image.width - sw) / 2;
+      } else {
+        sh = image.width / targetRatio;
+        sy = (image.height - sh) / 2;
+      }
+      context.drawImage(image, sx, sy, sw, sh, 0, 0, preset.width, preset.height);
       canvas.toBlob((output) => {
-        URL.revokeObjectURL(url);
-        if (!output) return;
-        const link = document.createElement("a");
+        URL.revokeObjectURL(sourceUrl);
+        if (!output) {
+          setError("O navegador não conseguiu criar o PNG.");
+          return;
+        }
         const outputUrl = URL.createObjectURL(output);
+        const link = document.createElement("a");
         link.href = outputUrl;
-        link.download = `napse-${asset.family.toLowerCase()}-${asset.id.slice(0, 8)}-${spec.ratio.replace(":", "x")}.png`;
+        link.download = "napse-" + preset.platform.toLowerCase().replace(/\s/g, "-") + "-" + asset.family.toLowerCase() + "-" + asset.id.slice(0, 8) + "-" + preset.ratio.replace(/[^0-9a-z]/gi, "x") + ".png";
         link.click();
-        URL.revokeObjectURL(outputUrl);
+        window.setTimeout(() => URL.revokeObjectURL(outputUrl), 1500);
       }, "image/png");
     };
-    image.onerror = () => { URL.revokeObjectURL(url); setError("Não foi possível preparar o arquivo para exportação."); };
-    image.src = url;
+    image.onerror = () => {
+      URL.revokeObjectURL(sourceUrl);
+      setError("Não foi possível abrir este arquivo para exportação.");
+    };
+    image.src = sourceUrl;
   };
 
+  const copyPrompt = async () => {
+    try {
+      await navigator.clipboard.writeText(promptPreview);
+      setNotice("Prompt completo copiado.");
+    } catch {
+      setError("O navegador bloqueou a cópia automática do prompt.");
+    }
+  };
+
+  const navItems: { id: Tab; label: string; count?: number }[] = [
+    { id: "campaign", label: "Campanhas" },
+    { id: "library", label: "Biblioteca", count: assets.length },
+    { id: "brand", label: "Direção visual" },
+    { id: "history", label: "Histórico", count: runs.length },
+  ];
+
   return (
-    <main className="studio-shell">
-      <aside className="sidebar">
-        <div className="brand-lockup">
-          <div className="brand-mark"><Aperture size={19} strokeWidth={1.7} /></div>
-          <div><span className="brand-name">NAPSE</span><span className="brand-sub">CREATIVE STUDIO</span></div>
+    <main className="studio-v2">
+      <aside className="v2-sidebar">
+        <div className="v2-brand">
+          <div className="v2-mark"><Aperture size={20} strokeWidth={1.6} /></div>
+          <div><strong>NAPSE</strong><span>CREATIVE OPERATIONS</span></div>
         </div>
-        <div className="sidebar-label">WORKSPACE</div>
-        <nav className="side-nav">
-          <button className={tab === "generate" ? "nav-item active" : "nav-item"} onClick={() => setTab("generate")}><WandSparkles size={17} /> Generate <span className="nav-count">01</span></button>
-          <button className={tab === "library" ? "nav-item active" : "nav-item"} onClick={() => setTab("library")}><Grid2X2 size={17} /> Asset library <span className="nav-count">{assets.length.toString().padStart(2, "0")}</span></button>
-          <button className={tab === "brand" ? "nav-item active" : "nav-item"} onClick={() => setTab("brand")}><Layers3 size={17} /> Brand system</button>
+        <div className="v2-sidebar-kicker">WORKSPACE</div>
+        <nav className="v2-nav">
+          {navItems.map((item) => (
+            <button key={item.id} className={tab === item.id ? "v2-nav-item active" : "v2-nav-item"} onClick={() => setTab(item.id)}>
+              {item.id === "campaign" ? <LayoutDashboard size={16} /> : item.id === "library" ? <ImagePlus size={16} /> : item.id === "brand" ? <Layers3 size={16} /> : <History size={16} />}
+              <span>{item.label}</span>{item.count !== undefined && <small>{String(item.count).padStart(2, "0")}</small>}
+            </button>
+          ))}
         </nav>
-        <div className="sidebar-bottom">
-          <div className="provider-card">
-            <div className="provider-head"><span className="status-dot" /> PROVIDER</div>
-            <strong>FLUX.1 schnell</strong>
-            <span>Cloudflare Workers AI</span>
-            <div className="provider-foot"><ShieldCheck size={13} /> Free-plan guardrails</div>
-          </div>
-          <a className="sidebar-link" href="https://github.com/Napse-Digital/napse-foundations/tree/main/creative-engine" target="_blank" rel="noreferrer"><ExternalLink size={14} /> Foundations repository</a>
-          <div className="sidebar-version">CREATIVE ENGINE <span>v0.2.0</span></div>
+        <div className="v2-sidebar-spacer" />
+        <div className="v2-quota-card">
+          <span className="v2-overline">USO REGISTRADO LOCALMENTE</span>
+          <strong>{remoteRequests}</strong>
+          <span>requisições remotas enviadas</span>
+          <p>Contador deste navegador. O saldo oficial da Cloudflare não é consultado por esta aplicação.</p>
         </div>
+        <div className="v2-provider"><span className="v2-provider-dot" /><div><strong>FLUX.1 schnell</strong><small>Cloudflare Workers AI · opcional</small></div></div>
+        <a className="v2-sidebar-link" href="https://github.com/Napse-Digital/napse-foundations/tree/main/creative-studio" target="_blank" rel="noreferrer">Código do Creative Studio <ExternalLink size={13} /></a>
+        <div className="v2-version">NAPSE FOUNDATIONS <span>CREATIVE STUDIO / 0.3</span></div>
       </aside>
 
-      <section className="main-area">
-        <header className="topbar">
-          <div className="breadcrumb"><span>NAPSE</span><span className="slash">/</span><strong>{tab === "generate" ? "Image generation" : tab === "library" ? "Asset library" : "Brand system"}</strong></div>
-          <div className="topbar-right"><span className="system-state"><span className="status-dot" /> SYSTEM READY</span><div className="avatar">N</div></div>
+      <section className="v2-main">
+        <header className="v2-topbar">
+          <div className="v2-breadcrumb"><span>NAPSE</span><i>/</i><strong>{navItems.find((item) => item.id === tab)?.label}</strong></div>
+          <div className="v2-topbar-right"><span className="v2-live"><i /> LOCAL-FIRST WORKSPACE</span><div className="v2-avatar">N</div></div>
         </header>
 
-        <div className="page-content">
-          <>
-              <div className="page-heading">
-                <div><span className="eyebrow">NAPSE / CREATIVE ENGINE</span><h1>{tab === "generate" ? "Image generation" : tab === "library" ? "Your asset library" : "Brand system"}</h1><p>{tab === "generate" ? "Transforme uma direção visual em matéria-prima para a marca." : tab === "library" ? "Ativos gerados, armazenados localmente neste navegador." : "As regras que mantêm cada peça reconhecivelmente Napse."}</p></div>
-                <div className="heading-meta"><span><span className="status-dot" /> {assets.length} ASSETS SAVED</span><span>LOCAL-FIRST WORKSPACE</span></div>
-              </div>
+        <div className="v2-content">
+          <div className="v2-page-heading">
+            <div><span className="v2-overline">NAPSE / CREATIVE OPERATIONS</span><h1>{tab === "campaign" ? "Campaign workspace" : tab === "library" ? "Asset library" : tab === "brand" ? "Visual direction" : "Generation history"}</h1><p>{tab === "campaign" ? "Briefing, direção, produção e revisão em um único fluxo." : tab === "library" ? "Referências, ativos gerados e decisões de aprovação." : tab === "brand" ? "Regras visuais reutilizadas em todos os briefs." : "Rastreabilidade de lotes e requisições registradas localmente."}</p></div>
+            <div className="v2-heading-stats"><span>{assets.length} ATIVOS</span><span>{approvedCount} APROVADOS</span><span>{reviewCount} EM REVISÃO</span></div>
+          </div>
 
-              {error && <div className="alert error"><X size={16} /> {error}<button onClick={() => setError("")} aria-label="Fechar"><X size={14} /></button></div>}
-              {notice && <div className="alert success"><Check size={16} /> {notice}<button onClick={() => setNotice("")} aria-label="Fechar"><X size={14} /></button></div>}
+          {error && <div className="v2-alert error"><X size={15} /><span>{error}</span><button onClick={() => setError("")} aria-label="Fechar"><X size={14} /></button></div>}
+          {notice && <div className="v2-alert success"><CheckCircle2 size={15} /><span>{notice}</span><button onClick={() => setNotice("")} aria-label="Fechar"><X size={14} /></button></div>}
 
-              {tab === "generate" && (
-                <div className="generator-layout">
-                  <section className="control-panel">
-                    <div className="section-top"><div><span className="eyebrow">01 / CREATIVE BRIEF</span><h2>Define the visual.</h2></div><span className="step-chip">STEP 01—03</span></div>
-                    <label className="field-label">Visual family <span>SELECT A DIRECTION</span></label>
-                    <div className="family-grid">
-                      {families.map((item) => <button key={item.id} className={family === item.id ? "family-option chosen" : "family-option"} onClick={() => setFamily(item.id)}><span>{item.title}</span><small>{item.detail}</small>{family === item.id && <Check size={14} />}</button>)}
-                    </div>
-                    <label className="field-label" htmlFor="visual-brief">Visual concept / content note <span>{subject.length}/500</span></label>
-                    <textarea id="visual-brief" maxLength={500} value={subject} onChange={(event) => setSubject(event.target.value)} placeholder="Ex.: Um sistema modular conectando diferentes ferramentas em uma operação coesa..." rows={5} />
-                    <div className="field-hint"><CircleHelp size={13} /> O FLUX interpreta o briefing. O modo offline cria uma composição abstrata baseada na família visual.</div>
-                    <div className="quick-starts">
-                      <div className="quick-start-head"><span className="field-label">Start from a content idea</span><span>FIRST-WEEK SERIES</span></div>
-                      <div className="quick-start-grid">
-                        {quickStarts.map((item) => <button key={item.title} onClick={() => { setFamily(item.family); setSubject(item.subject); }} className="quick-start">{item.title}<ArrowRight size={12} /></button>)}
-                      </div>
-                    </div>
-                    <label className="field-label">Output composition <span>MODEL OUTPUT: 1:1</span></label>
-                    <div className="format-grid">
-                      {formats.map((item) => <button key={item.id} className={format === item.id ? "format-option chosen" : "format-option"} onClick={() => setFormat(item.id)}><span className={`ratio-icon ratio-${item.id}`} /><span><strong>{item.ratio}</strong><small>{item.title}</small></span></button>)}
-                    </div>
-                    <details className="advanced">
-                      <summary><Settings2 size={14} /> Advanced settings <ChevronDown size={14} /></summary>
-                      <label className="field-label" htmlFor="seed">Seed <span>OPTIONAL · REPRODUCIBILITY</span></label>
-                      <input id="seed" className="text-input" inputMode="numeric" value={seed} onChange={(event) => setSeed(event.target.value.replace(/\D/g, "").slice(0, 10))} placeholder="Random" />
-                      <label className="field-label" htmlFor="cloud-password">Cloud generation password <span>REMOTE ONLY</span></label>
-                      <input id="cloud-password" className="text-input" type="password" autoComplete="off" value={password} onChange={(event) => setPassword(event.target.value)} placeholder="STUDIO_ACCESS_PASSWORD" />
-                      <p className="advanced-hint">Usada apenas na chamada remota. Não é enviada ao modelo nem salva na biblioteca.</p>
-                    </details>
-                    <div className="prompt-preview"><div><span className="eyebrow">FLUX PROMPT ASSEMBLY</span><span className="prompt-status"><Check size={12} /> BRAND CONTEXT INJECTED</span></div><p>{promptPreview}</p></div>
-                    <div className="batch-control">
-                      <span className="field-label">Variations per run <span>UP TO 3 REQUESTS</span></span>
-                      <div><button className={batchSize === 1 ? "batch-choice active" : "batch-choice"} onClick={() => setBatchSize(1)}>1 image</button><button className={batchSize === 3 ? "batch-choice active" : "batch-choice"} onClick={() => setBatchSize(3)}>3 variations</button></div>
-                    </div>
-                    <div className="generate-actions">
-                      <button className="generate-button" onClick={handleGenerateOffline} disabled={generating || !subject.trim()}>{generating && generationMode === "offline" ? <><RefreshCw className="spin" size={17} /> Rendering {generationProgress}/{batchSize}...</> : <><Shapes size={17} /> Generate offline vector <span>↗</span></>}</button>
-                      <button className="remote-button" onClick={handleGenerate} disabled={generating || !subject.trim()}>{generating && generationMode === "remote" ? <><RefreshCw className="spin" size={16} /> Generating {generationProgress}/{batchSize}...</> : <><Sparkles size={16} /> Generate with FLUX.1 schnell</>}</button>
-                    </div>
-                    <div className="generation-foot"><span><Zap size={13} /> Offline SVG = no API / no cost</span><span>FLUX = {batchSize} remote request(s)</span></div>
-                    <p className="offline-note">O modo offline cria composições vetoriais abstratas a partir da família visual. Para imagens semânticas baseadas no briefing, use FLUX após configurar as credenciais.</p>
-                  </section>
-
-                  <section className="preview-column">
-                    <div className="preview-toolbar"><div><span className="eyebrow">02 / OUTPUT PREVIEW</span><h2>Visual workspace</h2></div><span className="preview-badge"><span className="status-dot" /> READY</span></div>
-                    <div className={generating ? "preview-stage is-loading" : "preview-stage"}>
-                      {generating ? <div className="loading-state"><div className="loading-orbit"><Aperture size={32} /></div><strong>Building visual matter</strong><span>Applying Napse art direction · Rendering image</span><div className="loading-track"><i /></div></div>
-                        : selectedAsset ? <div className="result-preview"><img src={assetUrls[selectedAsset.id] ?? ""} alt={selectedAsset.title} /><div className="result-overlay"><span>{selectedAsset.family} / GENERATED</span><button onClick={() => handleDownload(selectedAsset, format)}><Download size={14} /> Export {formats.find((item) => item.id === format)?.ratio}</button></div></div>
-                        : <div className="empty-preview"><div className="empty-art"><div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" /><div className="art-core"><Aperture size={44} strokeWidth={1} /></div><div className="art-node node-one" /><div className="art-node node-two" /></div><span className="eyebrow">A CANVAS FOR SYSTEMS THINKING</span><h3>Make the invisible,<br /><em>visible.</em></h3><p>Your next visual asset starts with a clear idea.</p></div>}
-                    </div>
-                    <div className="preview-caption"><span><Layers3 size={14} /> {selectedAsset ? selectedAsset.title : "Creative output / awaiting input"}</span><span>{selectedAsset ? `${selectedAsset.blob.type === "image/svg+xml" ? "1200 × 1200 · SVG source" : "1024 × 1024 · JPEG source"} · ${formatDate(selectedAsset.createdAt)}` : "1200 × 1200 · Awaiting output"}</span></div>
-                    <div className="workflow-strip"><div className="workflow-step active"><span>01</span><div><strong>Direction</strong><small>Brand context</small></div></div><ArrowRight size={14} /><div className="workflow-step"><span>02</span><div><strong>Generation</strong><small>Image model</small></div></div><ArrowRight size={14} /><div className="workflow-step"><span>03</span><div><strong>Selection</strong><small>Human review</small></div></div></div>
-                    <div className="safety-note"><ShieldCheck size={15} /><span><strong>Human approval required.</strong> Generated images are drafts until reviewed. No asset is published automatically.</span></div>
-                  </section>
+          {tab === "campaign" && (
+            <div className="v2-workspace">
+              <section className="v2-panel v2-brief-panel">
+                <div className="v2-panel-heading"><div><span className="v2-overline">01 / CAMPAIGN BRIEF</span><h2>Defina o trabalho.</h2></div><span className="v2-step">BRIEF → DIRECTION → OUTPUT</span></div>
+                <div className="v2-campaign-tools">
+                  <div className="v2-saved-select"><label htmlFor="saved-campaign">Briefings salvos</label><select id="saved-campaign" value={currentCampaignId} onChange={(event) => loadCampaign(event.target.value)}><option value="">Campanha atual</option>{campaigns.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select></div>
+                  <button className="v2-button subtle" type="button" onClick={saveCurrentCampaign}><Check size={14} /> Salvar briefing</button>
                 </div>
-              )}
 
-              {tab === "library" && (
-                <section className="library-panel">
-                  <div className="library-toolbar"><div><span className="eyebrow">LOCAL ASSET STORAGE</span><h2>{assets.length} visual assets</h2></div><div className="search-box"><Search size={15} /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search assets..." /></div><button className="secondary-button" onClick={() => setTab("generate")}><Plus size={15} /> New generation</button></div>
-                  {filteredAssets.length === 0 ? <div className="library-empty"><FolderOpen size={28} /><h3>{assets.length ? "No matching assets" : "Your library is waiting."}</h3><p>{assets.length ? "Try another search term." : "Generate your first visual and it will be saved in this browser."}</p><button className="secondary-button" onClick={() => setTab("generate")}><ImagePlus size={15} /> Create first asset</button></div> :
-                    <div className="asset-grid">{filteredAssets.map((asset) => <article className="asset-card" key={asset.id}><button className="asset-image" onClick={() => setSelectedAsset(asset)}><img src={assetUrls[asset.id] ?? ""} alt={asset.title} /></button><div className="asset-card-info"><div><span className="asset-family">{asset.family}</span><h3>{asset.title}</h3><small><Clock3 size={12} /> {formatDate(asset.createdAt)}</small></div><button className="icon-button" onClick={() => handleDelete(asset)} title="Delete asset"><Trash2 size={15} /></button></div><div className="asset-actions"><button onClick={() => handleDownload(asset, "portrait")}><Download size={13} /> 4:5</button><button onClick={() => handleDownload(asset, "square")}><Download size={13} /> 1:1</button><button onClick={() => handleDownload(asset, "story")}><Download size={13} /> 9:16</button></div></article>)}</div>}
-                  <p className="storage-note"><ShieldCheck size={14} /> Assets are stored in IndexedDB on this device. Clearing browser data may remove them. No cloud storage is configured in this MVP.</p>
+                <div className="v2-form-grid">
+                  <label className="v2-field v2-field-wide"><span>Nome da campanha</span><input value={campaignName} maxLength={90} onChange={(event) => setCampaignName(event.target.value)} placeholder="Ex.: Autoridade Napse / Q1" /></label>
+                  <label className="v2-field"><span>Objetivo</span><select value={objective} onChange={(event) => setObjective(event.target.value)}><option>Construir autoridade</option><option>Explicar uma capacidade</option><option>Gerar demanda</option><option>Educar o mercado</option><option>Fortalecer posicionamento</option><option>Documentar construção</option></select></label>
+                  <label className="v2-field"><span>Canal de publicação</span><select value={channel} onChange={(event) => setChannel(event.target.value)}><option>Instagram + LinkedIn</option><option>Instagram</option><option>LinkedIn</option><option>Website</option><option>Multi-channel</option></select></label>
+                  <label className="v2-field v2-field-wide"><span>Público-alvo</span><textarea rows={2} value={audience} onChange={(event) => setAudience(event.target.value)} placeholder="Quem precisa entender esta mensagem? Em que contexto decide?" /></label>
+                  <label className="v2-field v2-field-wide"><span>Mensagem central</span><textarea rows={2} value={message} onChange={(event) => setMessage(event.target.value)} placeholder="Qual ideia deve permanecer depois do contato?" /></label>
+                  <label className="v2-field"><span>CTA / ação esperada</span><input value={cta} onChange={(event) => setCta(event.target.value)} placeholder="Ex.: Conheça a Napse" /></label>
+                  <label className="v2-field"><span>Conceito da peça</span><input value={concept} onChange={(event) => setConcept(event.target.value)} placeholder="Ex.: Uma arquitetura modular de agentes..." /></label>
+                </div>
+
+                <div className="v2-divider" />
+                <div className="v2-section-label"><span>02 / VISUAL FAMILY</span><small>Escolha a função visual da peça</small></div>
+                <div className="v2-family-grid">
+                  {families.map((item) => (
+                    <button key={item.id} type="button" className={family === item.id ? "v2-family active" : "v2-family"} onClick={() => setFamily(item.id)}>
+                      <span className="v2-family-code">{item.id}</span><strong>{item.title}</strong><small>{item.detail}</small>{family === item.id && <Check size={14} />}
+                    </button>
+                  ))}
+                </div>
+                <div className="v2-selected-family"><strong>{families.find((item) => item.id === family)?.principle}</strong><span>Esta direção será injetada no prompt com o contexto da campanha e as restrições da marca.</span></div>
+
+                <div className="v2-output-options">
+                  <div className="v2-field"><span>Formato principal</span><select value={presetId} onChange={(event) => setPresetId(event.target.value)}>{presets.map((item) => <option key={item.id} value={item.id}>{item.platform} · {item.label} · {item.ratio}</option>)}</select></div>
+                  <div className="v2-batch-field"><span>Variações por lote</span><div>{([1, 3, 4] as const).map((value) => <button type="button" key={value} className={batchSize === value ? "active" : ""} onClick={() => setBatchSize(value)}>{value}</button>)}</div></div>
+                  <label className="v2-field"><span>Seed base <small>· opcional</small></span><input inputMode="numeric" value={seed} onChange={(event) => setSeed(event.target.value.replace(/\D/g, "").slice(0, 10))} placeholder="Aleatória" /></label>
+                </div>
+
+                <div className="v2-prompt-card">
+                  <div className="v2-prompt-head"><div><span className="v2-overline">PROMPT ENGINE</span><strong>Contexto da campanha + identidade Napse</strong></div><button className="v2-copy" type="button" onClick={copyPrompt}><Copy size={13} /> Copiar</button></div>
+                  <p>{promptPreview}</p>
+                  <div className="v2-prompt-foot"><span><CheckCircle2 size={12} /> BRAND CONTEXT INJECTED</span><span>{promptPreview.length}/2048</span></div>
+                </div>
+
+                <details className="v2-advanced"><summary><Shield size={14} /> Credenciais da geração remota <span>FLUX / OPCIONAL</span></summary><label className="v2-field"><span>Senha do workspace</span><input type="password" autoComplete="off" value={password} onChange={(event) => setPassword(event.target.value)} placeholder="STUDIO_ACCESS_PASSWORD" /></label><p>A senha é enviada somente ao endpoint do Studio. Não é salva no briefing nem na biblioteca. O modo offline não usa esta credencial.</p></details>
+
+                <div className="v2-generate-actions">
+                  <button type="button" className="v2-button primary" onClick={() => runGeneration("offline")} disabled={generating || (!concept.trim() && !message.trim())}>
+                    {generating && generationMode === "offline" ? <><RefreshCw className="v2-spin" size={16} /> Gerando {generationProgress}/{batchSize}</> : <><Shapes size={16} /> Gerar composição offline</>}
+                  </button>
+                  <button type="button" className="v2-button remote" onClick={() => runGeneration("remote")} disabled={generating || (!concept.trim() && !message.trim())}>
+                    {generating && generationMode === "remote" ? <><RefreshCw className="v2-spin" size={16} /> Gerando {generationProgress}/{batchSize}</> : <><Sparkles size={16} /> Gerar imagem com FLUX</>}
+                  </button>
+                </div>
+                <p className="v2-cost-note"><Zap size={13} /> Offline: SVG procedural sem API. FLUX: uma requisição por variação; a cota oficial depende da conta Cloudflare.</p>
+              </section>
+
+              <aside className="v2-output-column">
+                <section className="v2-panel v2-preview-panel">
+                  <div className="v2-panel-heading"><div><span className="v2-overline">03 / OUTPUT & REVIEW</span><h2>Visual output</h2></div><span className="v2-live"><i /> {generating ? "RENDERING" : "READY"}</span></div>
+                  <div className={generating ? "v2-canvas loading" : "v2-canvas"}>
+                    {generating ? <div className="v2-loading"><div><Aperture size={34} /></div><strong>Construindo matéria visual</strong><span>Aplicando direção Napse · {generationProgress} de {batchSize}</span><i /></div>
+                      : selectedAsset ? <img src={assetUrls[selectedAsset.id] || ""} alt={selectedAsset.title} />
+                      : <div className="v2-empty-canvas"><div><Aperture size={44} /></div><span>NAPSE / VISUAL FACTORY</span><h3>Da intenção<br /><em>à forma.</em></h3><p>O resultado mais recente aparecerá aqui.</p></div>}
+                  </div>
+                  {selectedAsset && <div className="v2-preview-meta"><div><strong>{selectedAsset.title}</strong><span>{selectedAsset.family} · {statusLabel(selectedAsset.status)} · {formatDate(selectedAsset.createdAt)}</span></div><span>{selectedAsset.provider === "cloudflare-flux" ? "FLUX" : selectedAsset.origin === "reference" ? "REFERENCE" : "OFFLINE SVG"}</span></div>}
+                  <div className="v2-export-box">
+                    <label className="v2-field"><span>Exportação</span><select value={exportPresetId} onChange={(event) => setExportPresetId(event.target.value)}>{presets.map((item) => <option key={item.id} value={item.id}>{item.platform} · {item.label} ({item.ratio})</option>)}</select></label>
+                    <button type="button" className="v2-button primary" disabled={!selectedAsset} onClick={() => selectedAsset && exportAsset(selectedAsset, exportPreset)}><ArrowDownToLine size={15} /> Exportar PNG · {exportPreset.width}×{exportPreset.height}</button>
+                  </div>
+                  <div className="v2-review-actions">
+                    <button type="button" disabled={!selectedAsset || selectedAsset.origin === "reference"} onClick={() => selectedAsset && setAssetStatus(selectedAsset, "approved")}><BadgeCheck size={14} /> Aprovar</button>
+                    <button type="button" disabled={!selectedAsset || selectedAsset.origin === "reference"} onClick={() => selectedAsset && setAssetStatus(selectedAsset, "discarded")}><X size={14} /> Descartar</button>
+                    <button type="button" disabled={!selectedAsset} onClick={() => selectedAsset && setAssetStatus(selectedAsset, "review")}>Reabrir revisão</button>
+                  </div>
                 </section>
-              )}
 
-              {tab === "brand" && (
-                <section className="brand-panel">
-                  <div className="brand-intro"><span className="eyebrow">NAPSE / DESIGN KIT V1</span><h2>One system.<br /><em>Many expressions.</em></h2><p>Uma linguagem visual consistente para comunicar inteligência aplicada, engenharia e capacidade operacional.</p></div>
-                  <div className="palette-grid">{[["Deep Forest","#081715"],["Dark Emerald","#1E443A"],["Forest","#305B4F"],["Muted Green","#556A65"],["Sage","#6D9E8F"],["Mint","#9BC7B8"],["Pale Mint","#B2D6C9"],["Accent","#348C6F"],["Canvas","#F0F4F2"],["White","#FFFFFF"],["Ink","#10201C"],["Body","#53615C"]].map(([name,hex]) => <div className="swatch" key={hex}><div style={{ backgroundColor: hex }} /><strong>{name}</strong><code>{hex}</code></div>)}</div>
-                  <div className="brand-rules"><div><span className="eyebrow">TYPOGRAPHY</span><h3 className="type-display">Manrope</h3><p>Display / Headlines</p><h3 className="type-body">Inter</h3><p>Interface / Body</p></div><div><span className="eyebrow">ART DIRECTION</span><ul><li>Organic systems engineering</li><li>Curves, modular structures and precise grids</li><li>Soft volumetric light, never neon</li><li>One dominant visual element per composition</li><li>Text is typeset separately, not generated in the image</li></ul></div><div><span className="eyebrow">ANTI-DIRECTION</span><ul><li>No purple, violet, pink or electric blue</li><li>No generic robot, brain or circuit clichés</li><li>No fake dashboards or fabricated evidence</li><li>No decorative complexity without a message</li></ul></div></div>
-                  <a className="foundation-link" href="https://github.com/Napse-Digital/napse-foundations/blob/main/creative-engine/design-system.md" target="_blank" rel="noreferrer">Open complete design system <ExternalLink size={14} /></a>
+                <section className="v2-panel v2-queue-panel">
+                  <div className="v2-mini-heading"><div><span className="v2-overline">REVIEW QUEUE</span><strong>Decisões dos ativos</strong></div><button type="button" onClick={() => setTab("library")}>Abrir biblioteca <ArrowRight size={13} /></button></div>
+                  <div className="v2-review-stats"><div><strong>{reviewCount}</strong><span>Em revisão</span></div><div><strong>{approvedCount}</strong><span>Aprovados</span></div><div><strong>{discardedCount}</strong><span>Descartados</span></div></div>
+                  <div className="v2-reference-drop"><div><FileImage size={18} /><span><strong>Biblioteca de referências</strong><small>Adicione imagens de direção, textura ou composição.</small></span></div><label className="v2-upload-button"><Upload size={13} /> Adicionar<input type="file" accept="image/*" multiple onChange={addReferences} /></label></div>
                 </section>
-              )}
-          </>
+              </aside>
+            </div>
+          )}
 
+          {tab === "library" && (
+            <section className="v2-panel v2-library-panel">
+              <div className="v2-library-toolbar"><div><span className="v2-overline">LOCAL ASSET LIBRARY</span><h2>{assets.length} ativos armazenados</h2><p>Ativos e referências permanecem neste navegador.</p></div><div className="v2-library-controls"><label className="v2-search"><Search size={14} /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Buscar ativos..." /></label><label className="v2-filter"><ListFilter size={14} /><select value={libraryFilter} onChange={(event) => setLibraryFilter(event.target.value)}><option value="all">Todos</option><option value="generated">Gerados</option><option value="reference">Referências</option><option value="review">Em revisão</option><option value="approved">Aprovados</option><option value="discarded">Descartados</option></select></label><label className="v2-button subtle v2-upload-button"><Plus size={14} /> Importar<input type="file" accept="image/*" multiple onChange={addReferences} /></label></div></div>
+              {filteredAssets.length ? <div className="v2-asset-grid">{filteredAssets.map((asset) => (
+                <article className={selectedAssetId === asset.id ? "v2-asset-card selected" : "v2-asset-card"} key={asset.id}>
+                  <button type="button" className="v2-asset-image" onClick={() => setSelectedAssetId(asset.id)}><img src={assetUrls[asset.id] || ""} alt={asset.title} /><span className={"v2-status " + (asset.status || "review")}>{statusLabel(asset.status)}</span></button>
+                  <div className="v2-asset-info"><div><span>{asset.origin === "reference" ? "REFERENCE" : asset.family}</span><strong>{asset.title}</strong><small>{asset.campaignName || "Sem campanha"} · {formatDate(asset.createdAt)}</small></div><button type="button" aria-label="Remover ativo" onClick={() => deleteAsset(asset)}><Trash2 size={14} /></button></div>
+                  <div className="v2-asset-actions"><button type="button" onClick={() => setSelectedAssetId(asset.id)}>Selecionar</button>{asset.origin !== "reference" && <><button type="button" onClick={() => setAssetStatus(asset, "approved")}><Check size={12} /> Aprovar</button><button type="button" onClick={() => setAssetStatus(asset, "discarded")}>Descartar</button></>}</div>
+                </article>
+              ))}</div> : <div className="v2-library-empty"><FolderOpen size={30} /><h3>{assets.length ? "Nenhum ativo corresponde ao filtro." : "A biblioteca está vazia."}</h3><p>Gere imagens ou importe referências para começar a construir seu acervo.</p><button type="button" className="v2-button primary" onClick={() => setTab("campaign")}><Plus size={14} /> Nova campanha</button></div>}
+              <div className="v2-storage-note"><Shield size={14} /> IndexedDB local · {referenceCount} referências · sem armazenamento em nuvem nesta versão.</div>
+            </section>
+          )}
+
+          {tab === "brand" && (
+            <div className="v2-brand-layout">
+              <section className="v2-panel v2-brand-intro"><span className="v2-overline">NAPSE / CREATIVE FOUNDATIONS</span><h2>Uma identidade.<br /><em>Múltiplas expressões.</em></h2><p>A direção visual deve comunicar engenharia, inteligência aplicada e capacidade operacional — sem recorrer ao repertório genérico de IA.</p><div className="v2-brand-principles"><div><strong>Clareza antes do efeito</strong><span>Uma ideia dominante por composição.</span></div><div><strong>Estrutura com intenção</strong><span>Grades, sistemas e formas orgânicas controladas.</span></div><div><strong>Prova antes de promessa</strong><span>Não inventar dashboards, números ou resultados.</span></div></div></section>
+              <section className="v2-panel v2-brand-system"><div className="v2-panel-heading"><div><span className="v2-overline">OFFICIAL PALETTE</span><h2>Color system</h2></div></div><div className="v2-palette-grid">{palette.map(([name, hex]) => <div key={hex}><span style={{ backgroundColor: hex }} /><strong>{name}</strong><code>{hex}</code></div>)}</div><div className="v2-brand-rules"><div><span>ART DIRECTION</span><ul><li>Organic systems engineering</li><li>Precisão espacial e grades editoriais</li><li>Luz volumétrica contida, sem neon</li><li>Tipografia aplicada depois da geração</li></ul></div><div><span>ANTI-DIRECTION</span><ul><li>Sem robôs, cérebros ou circuitos clichês</li><li>Sem roxo, rosa ou azul elétrico</li><li>Sem provas ou interfaces fabricadas</li><li>Sem complexidade decorativa gratuita</li></ul></div></div><a href="https://github.com/Napse-Digital/napse-foundations/tree/main/creative-engine" target="_blank" rel="noreferrer">Abrir Creative Engine Foundations <ExternalLink size={13} /></a></section>
+              <section className="v2-panel v2-family-reference"><span className="v2-overline">FAMILY LIBRARY</span><h2>As oito famílias visuais</h2><div>{families.map((item) => <article key={item.id}><span>{item.id}</span><strong>{item.title}</strong><p>{item.principle}</p></article>)}</div></section>
+            </div>
+          )}
+
+          {tab === "history" && (
+            <section className="v2-panel v2-history-panel">
+              <div className="v2-library-toolbar"><div><span className="v2-overline">GENERATION LOG</span><h2>{runs.length} execuções registradas</h2><p>Histórico local de lotes, seeds e chamadas remotas.</p></div></div>
+              <div className="v2-usage-grid"><div><span>REQUISIÇÕES REMOTAS REGISTRADAS</span><strong>{remoteRequests}</strong><small>Contagem local de chamadas enviadas, não saldo oficial da Cloudflare.</small></div><div><span>ATIVOS GERADOS</span><strong>{assets.filter((asset) => asset.origin !== "reference").length}</strong><small>Inclui arquivos ainda em revisão e descartados.</small></div><div><span>REFERÊNCIAS</span><strong>{referenceCount}</strong><small>Arquivos importados manualmente.</small></div><div><span>BRIEFINGS SALVOS</span><strong>{campaigns.length}</strong><small>Reutilizáveis neste navegador.</small></div></div>
+              {runs.length ? <div className="v2-run-list">{runs.map((run) => <article key={run.id}><div className="v2-run-status"><i className={run.status} /><span>{run.status === "success" ? "Concluído" : run.status === "partial" ? "Parcial" : "Falhou"}</span></div><div className="v2-run-main"><strong>{run.campaignName}</strong><p>{run.family} · {run.provider === "remote" ? "FLUX / remoto" : "Offline SVG"} · {run.completed}/{run.requested} variações</p><small>{formatDate(run.startedAt)}{run.seed !== undefined ? " · Seed " + run.seed : " · Seed aleatória"}</small>{run.error && <small className="v2-run-error">{run.error}</small>}</div><div className="v2-run-count"><strong>{run.remoteRequests}</strong><span>requisições remotas</span></div></article>)}</div> : <div className="v2-library-empty"><History size={28} /><h3>Nenhuma execução registrada.</h3><p>Os lotes gerados serão registrados aqui, inclusive os que falharem parcialmente.</p><button type="button" className="v2-button primary" onClick={() => setTab("campaign")}>Abrir campanhas</button></div>}
+            </section>
+          )}
         </div>
-        <footer className="app-footer"><span>NAPSE CREATIVE STUDIO <span className="footer-divider">/</span> INTERNAL TOOLING</span><span>DESIGNED FOR CONTROLLED CREATIVE OUTPUT</span></footer>
+        <footer className="v2-footer"><span>NAPSE CREATIVE OPERATIONS / INTERNAL WORKSPACE</span><span>LOCAL-FIRST · HUMAN REVIEW · NO AUTO-PUBLISHING</span></footer>
       </section>
     </main>
   );
