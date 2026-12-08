@@ -56,6 +56,15 @@ Os registros abaixo foram preservados nos snapshots indicados. Alguns conteúdos
 | Catálogo de Agentes | `37c68944b1d181a79a9bdbb5322a1d0a` | `02-products-verticals-agents.md` |
 | Exemplo de agente | `37368944b1d1813ba1e2d059d37ad860` | `02-products-verticals-agents.md` |
 
+## Linhas comerciais
+
+| Página | ID | Snapshot |
+|---|---|---|
+| Napse Studio | `37268944b1d180f6a0d4dfb3136f22e9` | `07-commercial-lines-studio-agents-academy-labs.md` |
+| Napse Agents | `37268944b1d1809e85efe9e857c95384` | `07-commercial-lines-studio-agents-academy-labs.md` |
+| Napse Academy | `37268944b1d18051ba36c32765baf1e5` | `07-commercial-lines-studio-agents-academy-labs.md` |
+| Napse Labs | `37268944b1d180608784ff2d3631b4a8` | `07-commercial-lines-studio-agents-academy-labs.md` |
+
 ## NAF, memória e control plane
 
 | Página | ID | Snapshot |
