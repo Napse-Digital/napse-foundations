@@ -20,6 +20,7 @@ Preservar o material Notion capturado, confrontá-lo com o estado atual dos repo
 | `source-snapshots/04-knowledge-brand-business-and-databases.md` | Second Brain, glossário, taxonomias, marca, dados corporativos e bases |
 | `source-snapshots/05-databases-execution-and-tracker-references.md` | Páginas de bases, backlog, decisões e referências de execução |
 | `source-snapshots/06-database-schemas-and-query-limitations.md` | Schemas das sete bases e limitações de consulta de linhas |
+| `source-snapshots/07-commercial-lines-studio-agents-academy-labs.md` | Napse Studio, Napse Agents, Napse Academy e Napse Labs |
 | `reconciliation/NOTION-GITHUB-RECONCILIATION-2026-12-08.md` | Divergências, hierarquia, atualização e decisões pendentes |
 | `reconciliation/NAPSE-OPERATING-MODEL-2026-12-08.md` | Modelo operacional reconciliado e limites de validação |
 | `reconciliation/DISPOSITION-REGISTER-2026-12-08.md` | Registro de itens retidos, reclassificados, retirados do uso ativo e não recuperados |
@@ -27,7 +28,7 @@ Preservar o material Notion capturado, confrontá-lo com o estado atual dos repo
 
 ## Resultado e limites
 
-- Sete arquivos de snapshots foram criados nesta branch. Eles preservam o Markdown/XML retornado pelo Notion para páginas e schemas capturados.
+- Oito arquivos de snapshots foram criados nesta branch. Eles preservam o Markdown/XML retornado pelo Notion para páginas e schemas capturados.
 - A página técnica NAF indicada diretamente pelo usuário foi capturada no arquivo `03-naf-runtime-memory-control-plane.md`.
 - Sete bases de dados tiveram sua estrutura/schema recuperada: Documentos, Missões, Backlog, Decisões, Roadmap NAF, Times e Skills.
 - **As linhas/registros internos dessas bases não foram exportados.** As consultas de dados falharam para o workspace externo, apesar de o schema estar acessível. O arquivo `06-database-schemas-and-query-limitations.md` registra a falha; não interpretar bases não consultadas como vazias.
