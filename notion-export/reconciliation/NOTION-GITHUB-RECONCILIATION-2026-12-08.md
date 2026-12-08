@@ -47,9 +47,10 @@ O repositório `napse-foundations` já tem a fundação institucional atual em `
 
 | PR | Conteúdo | Status/limite |
 |---|---|---|
-| #1 | Managed Business Capabilities, Lead Conversion & Recovery, ICP, unit economics, distribuição e prontidão | Draft; Capability Spec v0.1 está DESIGNED, não VALIDATED |
-| #3 | Creative Engine e estúdio vetorial offline de custo zero | Open; proposta não incorporada à main |
-| #4 | Client Experience Engineering e gates | Draft; proposta não incorporada à main |
+| #1 | Managed Business Capabilities, Lead Conversion & Recovery, ICP, unit economics, distribuição e prontidão | Open em draft; Capability Spec v0.1 está DESIGNED, não VALIDATED |
+| #3 | Creative Engine e estúdio vetorial offline | Open, não draft, sem merge; ainda é proposta fora de main |
+| #4 | Client Experience Engineering e gates | Fechada em 2026-12-03 sem merge; não incorporar como política aprovada |
+| #10 | Documentação/ativos offline do Creative Engine | Mergeada em 2026-12-06 (`c44f888`); parte do material Creative Engine já entrou em main |
 
 Essas propostas não foram copiadas para os documentos vigentes como decisões aprovadas. Podem ser adotadas após revisão/merge explícito.
 
@@ -62,3 +63,8 @@ Saúde permanece mercado inicial de validação em materiais recentes, mas não 
 ## Nenhuma exclusão destrutiva
 
 “Descartado” nesta reconciliação significa retirado do uso operacional atual, reclassificado como histórico ou rejeitado como premissa vigente. Não significa arquivo apagado. Os snapshots brutos mantêm o texto original para rastreabilidade.
+
+
+## Atualização adicional de estado de repositórios
+
+O inventário de `MedCortex`, `ClinicCortex`, `landing-page`, `napse-digital-desktop`, `Naf-Sdk` e `napse-foundations`, incluindo branches, PRs e limitações, foi separado em [`REPOSITORY-STATUS-2026-12-08.md`](./REPOSITORY-STATUS-2026-12-08.md). O manifesto de páginas e bases capturadas está em [`../EXPORT-MANIFEST-2026-12-08.md`](../EXPORT-MANIFEST-2026-12-08.md).
