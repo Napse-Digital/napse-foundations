@@ -97,6 +97,8 @@ Os registros abaixo foram preservados nos snapshots indicados. Alguns conteúdos
 | DNA Visual | `37068944b1d1804290adea423db44515` | `04-knowledge-brand-business-and-databases.md` |
 | Corporativo | `37068944b1d18037aec0d237b8e9d0f9` | `04-knowledge-brand-business-and-databases.md` |
 
+| Linear — Workflow Job (página legada) | `37068944b1d180a4ba4ec760fa94dba9` | `05-databases-execution-and-tracker-references.md` |
+
 ## Bases com schema capturado
 
 | Base | ID da página | Estado das linhas |
