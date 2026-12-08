@@ -135,3 +135,8 @@ napse-foundations/
 - Atualizar o README quando novos documentos forem adicionados.
 - Preservar materiais originais e registrar a origem de suas derivações.
 - Não marcar uma etapa como concluída apenas porque existe um arquivo; o conteúdo precisa estar revisado e coerente.
+
+
+## Exportação e reconciliação Notion — 2026-12-08
+
+O pacote [`notion-export/`](./notion-export/README.md) preserva snapshots das páginas Notion capturadas e separa material original da reconciliação com GitHub. Inclui inventário de conteúdo retido/reclassificado e limitações de exportação. Bases sem acesso às linhas e anexos binários não são declarados como exportados integralmente.
