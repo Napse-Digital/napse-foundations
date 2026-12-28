@@ -1,0 +1,35 @@
+name: Branch Cleanup Tests
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/branch-cleanup.yml"
+      - ".github/workflows/branch-cleanup-tests.yml"
+      - "tools/ci/branch_cleanup.py"
+      - "tests/test_branch_cleanup.py"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/branch-cleanup.yml"
+      - ".github/workflows/branch-cleanup-tests.yml"
+      - "tools/ci/branch_cleanup.py"
+      - "tests/test_branch_cleanup.py"
+
+permissions:
+  contents: read
+
+jobs:
+  branch-cleanup-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run branch cleanup safety tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
