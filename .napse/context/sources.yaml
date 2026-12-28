@@ -3,7 +3,7 @@ snapshot:
   generated_on: "2026-12-28"
   repository: "Napse-Digital/napse-foundations"
   branch: "main"
-  commit: "21c49ce70931adac80a335ef18cb213bfd31d71d"
+  commit: "8873edc1bd2cd14f5bf166259a35ad80b1195796"
 sources:
   - id: repository-index
     authority: "índice do repositório"
@@ -51,6 +51,18 @@ sources:
     authority: "planner testado para remoção segura de refs"
     path: "tools/ci/branch_cleanup.py"
     uri: "https://github.com/Napse-Digital/napse-foundations/blob/main/tools/ci/branch_cleanup.py"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: branch-cleanup-tests
+    authority: "testes de regressão das regras fail-closed"
+    path: "tests/test_branch_cleanup.py"
+    uri: "https://github.com/Napse-Digital/napse-foundations/blob/main/tests/test_branch_cleanup.py"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: branch-cleanup-test-workflow
+    authority: "execução automática dos testes de segurança do cleanup"
+    path: ".github/workflows/branch-cleanup-tests.yml"
+    uri: "https://github.com/Napse-Digital/napse-foundations/blob/main/.github/workflows/branch-cleanup-tests.yml"
     ref: "main"
     verified_on: "2026-12-28"
   - id: dedicated-creative-engine
