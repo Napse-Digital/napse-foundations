@@ -40,6 +40,10 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 | [interfaces/wireframes](./interfaces/wireframes/) | Wireframes estruturais desktop e mobile em SVG. |
 | [interfaces/mockups](./interfaces/mockups/) | Mockups de alta fidelidade desktop e mobile em SVG. |
 
+## Continuidade de implementação
+
+- [Cache .napse](https://github.com/Napse-Digital/napse/blob/main/docs/solution-engineering-architecture/implementation-continuity-cache.md) — contexto reconstruível para agentes de implementação. Não é fonte de verdade nem repositório de decisões.
+
 ## Engenharia e governança
 
 - [Status da migração Notion → GitHub](./docs/operations/notion-github-migration-status-2026-12-03.md) — inventário de evidências, bloqueios e critérios de conclusão.
