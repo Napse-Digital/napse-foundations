@@ -1,7 +1,7 @@
 # Handoff de implementação
 
 **Snapshot:** 2026-12-28  
-**Commit-base observado:** b590c58e7176866f36eb678d0921866c5ced122c
+**Commit-base observado:** d0676595d6bdb7adf120f7d3222a3b8044b40038
 
 - Política trunk-only está restrita a este repositório.
 - PRs #1 e #3 foram encerradas sem merge; as hipóteses comerciais e o protótipo de Creative Engine não foram promovidos a decisões vigentes.
