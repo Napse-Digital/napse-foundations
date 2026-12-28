@@ -3,7 +3,7 @@ snapshot:
   generated_on: "2026-12-28"
   repository: "Napse-Digital/napse-foundations"
   branch: "main"
-  commit: "1c7500494a0c2aea580ca8a99845633dc8845fe3"
+  commit: "b590c58e7176866f36eb678d0921866c5ced122c"
 sources:
   - id: repository-index
     authority: "índice do repositório"
@@ -12,7 +12,7 @@ sources:
     ref: "main"
     verified_on: "2026-12-28"
   - id: creative-engineering-spec
-    authority: "especificação criativa normativa"
+    authority: "especificação de engenharia criativa vigente no branch main"
     path: "design/creative-engineering-spec.md"
     uri: "https://github.com/Napse-Digital/napse-foundations/blob/main/design/creative-engineering-spec.md"
     ref: "main"
@@ -30,14 +30,20 @@ sources:
     ref: "main"
     verified_on: "2026-12-28"
   - id: landing-page-handoff
-    authority: "handoff de implementação"
+    authority: "handoff de implementação da landing page"
     path: "references/landing-page-handoff.md"
     uri: "https://github.com/Napse-Digital/napse-foundations/blob/main/references/landing-page-handoff.md"
     ref: "main"
     verified_on: "2026-12-28"
   - id: version-control-policy
-    authority: "política de versionamento específica do repositório napse-foundations"
+    authority: "política trunk-only exclusiva deste repositório"
     path: "docs/engineering/TRUNK-ONLY-VERSION-CONTROL.md"
     uri: "https://github.com/Napse-Digital/napse-foundations/blob/main/docs/engineering/TRUNK-ONLY-VERSION-CONTROL.md"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: dedicated-creative-engine
+    authority: "repositório dedicado do produto Creative Engine"
+    path: "README.md"
+    uri: "https://github.com/Napse-Digital/napse-creative-engine/blob/main/README.md"
     ref: "main"
     verified_on: "2026-12-28"
