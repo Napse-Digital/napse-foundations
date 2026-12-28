@@ -3,7 +3,7 @@
 **Snapshot verificado:** 2026-12-28  
 **Repositório:** Napse-Digital/napse-foundations  
 **Branch:** main  
-**Commit-base observado:** b590c58e7176866f36eb678d0921866c5ced122c
+**Commit-base observado:** d0676595d6bdb7adf120f7d3222a3b8044b40038
 
 ## Propósito
 
@@ -25,7 +25,7 @@ Fundamentos e artefatos de marca, conteúdo, SEO, UX, design e presença digital
 - Seis branches pertencem a PRs já mescladas (#5, #6, #7, #8, #9, #10) e permanecem no remoto.
 - Duas branches sem PR correspondente contêm trabalho exclusivo: design/napse-visual-language-v2 (sistema visual, componentes, motion, ilustrações e assets) e docs/notion-export-reconciliation-2026-12-08 (export e reconciliação histórica do Notion). Não foram apagadas nem promovidas a fontes normativas.
 - Há 11 branches além de main: seis de PRs mescladas, três de PRs fechadas sem merge e duas órfãs sem PR. Nenhuma branch foi fisicamente apagada nesta execução.
-- O responsável confirmou política ativa de limpeza pós-merge. Não foi criada política duplicada. A capacidade disponível nesta conexão GitHub não expõe operação de delete-ref para realizar a remoção manual das referências remanescentes.
+- O responsável confirmou uma política ativa de limpeza pós-merge; não criar duplicata. A automação customizada localizada nesta auditoria é o workflow do Naf-Sdk (PR #28), que é restrito àquele repositório e ao branch `main`; não cobre Foundations. Neste repositório, `delete_branch_on_merge` nativo estava `false` na auditoria de 2026-12-28. Os seis refs de PRs mescladas continuam candidatos a limpeza retroativa; a conexão GitHub disponível não expõe `delete-ref` para removê-los manualmente.
 
 ## Regra de continuidade
 
