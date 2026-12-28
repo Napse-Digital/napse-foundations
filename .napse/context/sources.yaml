@@ -3,7 +3,7 @@ snapshot:
   generated_on: "2026-12-28"
   repository: "Napse-Digital/napse-foundations"
   branch: "main"
-  commit: "81a94de541dbd385d8b3c98789ec1e462713624d"
+  commit: "32e9e807642b0d77c0c13211231c4bf9eb551aa1"
 sources:
   - id: repository-index
     authority: "índice do repositório"
@@ -33,5 +33,11 @@ sources:
     authority: "handoff de implementação"
     path: "references/landing-page-handoff.md"
     uri: "https://github.com/Napse-Digital/napse-foundations/blob/main/references/landing-page-handoff.md"
+    ref: "main"
+    verified_on: "2026-12-28"
+  - id: version-control-policy
+    authority: "política de versionamento específica do repositório napse-foundations"
+    path: "docs/engineering/TRUNK-ONLY-VERSION-CONTROL.md"
+    uri: "https://github.com/Napse-Digital/napse-foundations/blob/main/docs/engineering/TRUNK-ONLY-VERSION-CONTROL.md"
     ref: "main"
     verified_on: "2026-12-28"

@@ -1,7 +1,8 @@
-# Napse Engineering — Política de versionamento e entrega (Trunk-Only)
+# Napse Foundations — Política de versionamento e entrega (Trunk-Only)
 
-**Status:** obrigatória para todos os repositórios da Napse.  
-**Modelo:** commit direto no trunk. Pull Requests e branches de trabalho não fazem parte do fluxo normal.  
+**Escopo:** obrigatória exclusivamente para `Napse-Digital/napse-foundations`.  
+**Limite:** não define uma política universal para a Napse; cada repositório mantém e documenta seu próprio fluxo de integração.  
+**Modelo deste repositório:** commit direto no trunk. Pull Requests e branches de trabalho não fazem parte do fluxo normal.  
 **Trunk padrão:** `main`. Exceções de ambiente precisam estar documentadas e aprovadas.  
 **Coordenação:** GitHub Project #1.  
 **Fonte de verdade:** GitHub. O Vault recebe cópia de documentos duráveis, mas não substitui o repositório.
@@ -28,7 +29,7 @@ O trabalho acontece em sequência no trunk:
 - `main` é o trunk padrão e a linha principal de integração.
 - Trunk deve permanecer funcional e recuperável.
 - Não criar `develop`, `dev`, `staging`, `agent/*`, `codex/*`, `claude/*` ou branches por pessoa/ferramenta.
-- Branches long-lived de ambiente só podem existir por necessidade operacional real e documentada. A branch `homolog` do MedCortex é uma exceção temporária, pois participa de um fluxo de deploy próprio; deve ser migrada para promoção de artefatos/ambientes quando viável.
+- Branches long-lived de ambiente só podem existir neste repositório por necessidade operacional real e documentada, aprovada pelo responsável.
 - Uma branch antiga ou uma PR aberta não altera a regra. O trabalho pendente deve ser revisado, aproveitado e integrado ao trunk por commits diretos, ou encerrado explicitamente.
 
 ## 3. Tamanho e sequência dos commits
@@ -86,11 +87,9 @@ O responsável deve executar os comandos definidos pelo repositório e revisar o
 7. **Commit:** somente depois dos gates anteriores passarem.
 
 O nível de validação depende do risco, nunca pode ser inferior ao baseline do repositório:
-- **NAF SDK / Python:** Ruff format, Ruff lint, Pyright, unit tests, contratos REST↔MCP, integração Docker Compose, testes de EventStore/RLS e health smoke.
-- **Web / TypeScript / Desktop:** instalação determinística pelo lockfile, lint/format, typecheck, unit tests e build de produção; E2E para fluxos críticos.
-- **Foundations / Design tooling:** typecheck/build de ferramentas executáveis, validação de schemas, assets e links/documentação quando aplicável.
-- **MedCortex e sistemas clínicos:** testes de autorização, auditoria, privacidade, segurança, migrações e smoke tests; nunca usar dados clínicos reais em CI.
-- **Sites estáticos:** build, links, referências de assets, acessibilidade básica e preview quando disponível.
+- **Creative Studio / TypeScript:** instalação determinística pelo lockfile, lint/format, typecheck, testes aplicáveis e build de produção; E2E para fluxos críticos.
+- **Foundations / Design tooling:** typecheck/build de ferramentas executáveis, validação de schemas, assets, links e documentação.
+- **Sites estáticos e artefatos web:** build/preview, links, referências de assets e acessibilidade básica.
 
 Se um gate falhar, não publicar. Corrigir a causa ou registrar evidência de falha transitória de infraestrutura e repetir a validação. Não ignorar falha de teste para manter velocidade.
 
@@ -115,7 +114,7 @@ O fluxo direto exige controles de acesso e disciplina operacional:
 - Usar permissões mínimas em GitHub Actions; workflows de validação não recebem segredos de produção.
 - Habilitar secret scanning, push protection e alertas de dependências quando disponíveis.
 - Não colocar segredos, dados de clientes ou dados pessoais em commits, logs ou fixtures.
-- Para mudanças de alto risco (autenticação, autorização, criptografia, dados clínicos, migrações destrutivas, deploy/infraestrutura), exigir revisão independente antes do commit direto. A revisão é um controle humano, não uma PR.
+- Para mudanças de alto risco (autenticação, autorização, criptografia, migrações destrutivas, deploy/infraestrutura), exigir revisão independente antes do commit direto. A revisão é um controle humano, não uma PR.
 
 **Limitação importante:** branch protection que exige PR é incompatível com commit direto. A configuração deve permitir push apenas a mantenedores/automações autorizadas, bloquear force push/exclusão e aplicar controles compatíveis. Não declarar essas configurações ativas sem leitura de confirmação no GitHub.
 

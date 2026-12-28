@@ -48,7 +48,7 @@ Construir uma identidade digital consistente para a Napse, com uma homepage que 
 
 - [Status da migração Notion → GitHub](./docs/operations/notion-github-migration-status-2026-12-03.md) — inventário de evidências, bloqueios e critérios de conclusão.
 
-- [Política de versionamento trunk-only](./docs/engineering/TRUNK-ONLY-VERSION-CONTROL.md) — padrão obrigatório de commits diretos no trunk, validação local, CI, releases e segurança.
+- [Política de versionamento trunk-only](./docs/engineering/TRUNK-ONLY-VERSION-CONTROL.md) — fluxo de commits diretos no trunk aplicável exclusivamente a este repositório; não é política universal da Napse.
 
 ## Napse Core — Client Experience Engineering
 
