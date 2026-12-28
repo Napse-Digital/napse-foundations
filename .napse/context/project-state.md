@@ -3,7 +3,7 @@
 **Snapshot verificado:** 2026-12-28  
 **Repositório:** Napse-Digital/napse-foundations  
 **Branch:** main  
-**Commit-base observado:** c44f8880b765a8bd5d189661c500f6902973e793
+**Commit-base observado:** 81a94de541dbd385d8b3c98789ec1e462713624d
 
 ## Propósito
 

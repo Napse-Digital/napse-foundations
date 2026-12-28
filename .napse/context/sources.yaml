@@ -3,7 +3,7 @@ snapshot:
   generated_on: "2026-12-28"
   repository: "Napse-Digital/napse-foundations"
   branch: "main"
-  commit: "c44f8880b765a8bd5d189661c500f6902973e793"
+  commit: "81a94de541dbd385d8b3c98789ec1e462713624d"
 sources:
   - id: repository-index
     authority: "índice do repositório"
